@@ -1,0 +1,74 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://UI/hud/signal_hud/signal_hud.gd" id="1_hud"]
+
+[sub_resource type="Texture2D" id="2_arrow"]
+width = 48
+height = 48
+format = 3
+
+[sub_resource type="Texture2D" id="3_extract_icon"]
+width = 32
+height = 32
+format = 3
+
+[node name="SignalHUD" type="Control"]
+script = ExtResource("1_hud")
+layout_mode = 3
+anchors_preset = 9
+anchor_right = 1.0
+offset_right = -20.0
+offset_top = 20.0
+grow_horizontal = 1
+grow_vertical = 1
+
+[node name="Container" type="VBoxContainer" parent="."]
+theme_type_variations = ["SignalContainer"]
+custom_constants/separation = 8
+
+[node name="StrengthMeter" type="HBoxContainer" parent="Container"]
+theme_type_variations = ["SignalRow"]
+
+[node name="Label" type="Label" parent="Container/StrengthMeter"]
+text = "SIGNAL"
+theme_type_variations = ["SignalLabel"]
+size_flags_horizontal = 1
+
+[node name="Bar" type="ProgressBar" parent="Container/StrengthMeter"]
+size_flags_horizontal = 3
+custom_constants/width = 120
+min_value = 0.0
+max_value = 100.0
+step = 1.0
+
+[node name="DirectionArrow" type="TextureRect" parent="Container"]
+texture = SubResource("2_arrow")
+texture_filter = 3
+size = Vector2(48, 48)
+expand_mode = 2
+stretch_mode = 1
+
+[node name="Info" type="VBoxContainer" parent="Container"]
+theme_type_variations = ["SignalInfo"]
+custom_constants/separation = 2
+
+[node name="RadiusLabel" type="Label" parent="Container/Info"]
+text = "RADIUS: 500m"
+theme_type_variations = ["SignalInfoLabel"]
+
+[node name="TerminalsLabel" type="Label" parent="Container/Info"]
+text = "TERMINALS: 0/3"
+theme_type_variations = ["SignalInfoLabel"]
+
+[node name="ExtractDistance" type="Label" parent="Container/Info"]
+text = "EXTRACT: ---"
+theme_type_variations = ["SignalInfoLabel"]
+visible = false
+
+[node name="ExtractIndicator" type="TextureRect" parent="Container"]
+texture = SubResource("3_extract_icon")
+texture_filter = 3
+size = Vector2(32, 32)
+expand_mode = 2
+stretch_mode = 1
+visible = false

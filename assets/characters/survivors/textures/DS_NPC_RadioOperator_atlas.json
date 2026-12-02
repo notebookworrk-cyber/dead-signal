@@ -1,0 +1,105 @@
+{
+  "id": "DS_NPC_RadioOperator",
+  "size": [
+    1024,
+    512
+  ],
+  "layout": "4x2 cells: skin, hair, eye, jacket, trousers, leather, canvas, metal",
+  "regions": {
+    "skin": [
+      0,
+      0.5,
+      0.25,
+      0.5
+    ],
+    "hair": [
+      0.25,
+      0.5,
+      0.25,
+      0.5
+    ],
+    "eye": [
+      0.5,
+      0.5,
+      0.25,
+      0.5
+    ],
+    "jacket": [
+      0.75,
+      0.5,
+      0.25,
+      0.5
+    ],
+    "trousers": [
+      0,
+      0,
+      0.25,
+      0.5
+    ],
+    "leather": [
+      0.25,
+      0,
+      0.25,
+      0.5
+    ],
+    "canvas": [
+      0.5,
+      0,
+      0.25,
+      0.5
+    ],
+    "metal": [
+      0.75,
+      0,
+      0.25,
+      0.5
+    ]
+  },
+  "averageColor": {
+    "skin": [
+      136,
+      99,
+      76
+    ],
+    "hair": [
+      44,
+      41,
+      38
+    ],
+    "eye": [
+      198,
+      191,
+      183
+    ],
+    "jacket": [
+      57,
+      66,
+      58
+    ],
+    "trousers": [
+      52,
+      54,
+      56
+    ],
+    "leather": [
+      63,
+      48,
+      38
+    ],
+    "canvas": [
+      89,
+      87,
+      72
+    ],
+    "metal": [
+      114,
+      118,
+      120
+    ]
+  },
+  "files": {
+    "basecolor": "DS_NPC_RadioOperator_BaseColor.png",
+    "normal": "DS_NPC_RadioOperator_Normal.png",
+    "orm": "DS_NPC_RadioOperator_ORM.png"
+  }
+}

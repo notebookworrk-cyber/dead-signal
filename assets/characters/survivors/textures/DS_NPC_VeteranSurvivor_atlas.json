@@ -1,0 +1,105 @@
+{
+  "id": "DS_NPC_VeteranSurvivor",
+  "size": [
+    1024,
+    512
+  ],
+  "layout": "4x2 cells: skin, hair, eye, jacket, trousers, leather, canvas, metal",
+  "regions": {
+    "skin": [
+      0,
+      0.5,
+      0.25,
+      0.5
+    ],
+    "hair": [
+      0.25,
+      0.5,
+      0.25,
+      0.5
+    ],
+    "eye": [
+      0.5,
+      0.5,
+      0.25,
+      0.5
+    ],
+    "jacket": [
+      0.75,
+      0.5,
+      0.25,
+      0.5
+    ],
+    "trousers": [
+      0,
+      0,
+      0.25,
+      0.5
+    ],
+    "leather": [
+      0.25,
+      0,
+      0.25,
+      0.5
+    ],
+    "canvas": [
+      0.5,
+      0,
+      0.25,
+      0.5
+    ],
+    "metal": [
+      0.75,
+      0,
+      0.25,
+      0.5
+    ]
+  },
+  "averageColor": {
+    "skin": [
+      176,
+      141,
+      119
+    ],
+    "hair": [
+      181,
+      178,
+      170
+    ],
+    "eye": [
+      199,
+      192,
+      183
+    ],
+    "jacket": [
+      53,
+      49,
+      43
+    ],
+    "trousers": [
+      55,
+      52,
+      48
+    ],
+    "leather": [
+      62,
+      47,
+      35
+    ],
+    "canvas": [
+      86,
+      79,
+      64
+    ],
+    "metal": [
+      108,
+      108,
+      104
+    ]
+  },
+  "files": {
+    "basecolor": "DS_NPC_VeteranSurvivor_BaseColor.png",
+    "normal": "DS_NPC_VeteranSurvivor_Normal.png",
+    "orm": "DS_NPC_VeteranSurvivor_ORM.png"
+  }
+}

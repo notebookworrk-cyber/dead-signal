@@ -1,0 +1,40 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://systems/combat/health_pickup.gd" id="1_pickup"]
+[ext_resource type="PackedScene" path="res://assets/survival/SURV_MEDKIT_01.glb" id="2_medkit"]
+
+[sub_resource type="SphereShape3D" id="shape_trigger"]
+radius = 0.95
+
+[node name="MedkitPickup" type="Area3D" groups=["health_pickups"]]
+collision_layer = 32
+collision_mask = 2
+monitorable = false
+script = ExtResource("1_pickup")
+
+[node name="Collision" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8, 0)
+shape = SubResource("shape_trigger")
+
+[node name="Visual" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.34, 0)
+
+[node name="Medkit" parent="Visual" instance=ExtResource("2_medkit")]
+transform = Transform3D(1.7, 0, 0, 0, 1.7, 0, 0, 0, 1.7, 0, 0, 0)
+
+[node name="Glow" type="OmniLight3D" parent="Visual"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.55, 0)
+light_color = Color(0.36, 1, 0.55, 1)
+light_energy = 0.9
+omni_range = 2.4
+shadow_enabled = false
+
+[node name="Tag" type="Label3D" parent="Visual"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.05, 0)
+billboard = 1
+no_depth_test = true
+modulate = Color(0.55, 1, 0.68, 1)
+outline_modulate = Color(0, 0, 0, 1)
+text = "MEDKIT"
+font_size = 48
+pixel_size = 0.004

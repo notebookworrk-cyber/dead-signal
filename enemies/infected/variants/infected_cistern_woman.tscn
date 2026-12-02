@@ -1,0 +1,49 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="Script" path="res://enemies/infected/infected.gd" id="1_infected"]
+[ext_resource type="Script" path="res://enemies/infected/infected_model.gd" id="2_model"]
+[ext_resource type="PackedScene" path="res://assets/characters/psx/zombie_woman.glb" id="3_character"]
+[ext_resource type="Script" path="res://systems/combat/health.gd" id="4_health"]
+
+[sub_resource type="CapsuleShape3D" id="shape_capsule"]
+radius = 0.36
+height = 1.74
+
+[node name="InfectedCisternWoman" type="CharacterBody3D" groups=["infected"]]
+collision_layer = 128
+collision_mask = 3
+floor_snap_length = 0.4
+script = ExtResource("1_infected")
+archetype = "cistern_woman"
+walk_speed = 0.8
+chase_speed = 2.2
+acceleration = 6
+turn_speed = 5
+sight_range = 15
+attack_range = 1.9
+attack_damage = 11
+attack_cooldown = 1.5
+
+[node name="Collision" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.87, 0)
+shape = SubResource("shape_capsule")
+
+[node name="Model" type="Node3D" parent="."]
+script = ExtResource("2_model")
+idle_clip = &"idle"
+walk_clip = &"walk"
+run_clip = &"walk"
+alert_clip = &"idle"
+stagger_clip = &"hit"
+hit_clip = &"hit"
+death_clip = &"death"
+attack_clips = Array[StringName]([&"attack"])
+loop_clips = Array[StringName]([&"idle", &"walk"])
+merge_combat_library = false
+
+[node name="Character" parent="Model" instance=ExtResource("3_character")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+
+[node name="Health" type="Node" parent="."]
+script = ExtResource("4_health")
+max_health = 90

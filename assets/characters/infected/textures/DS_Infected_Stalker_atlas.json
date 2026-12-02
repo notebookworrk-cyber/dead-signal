@@ -1,0 +1,105 @@
+{
+  "id": "DS_Infected_Stalker",
+  "size": [
+    1024,
+    512
+  ],
+  "layout": "4x2 cells: skin, hair, eye, jacket, trousers, leather, canvas, metal",
+  "regions": {
+    "skin": [
+      0,
+      0.5,
+      0.25,
+      0.5
+    ],
+    "hair": [
+      0.25,
+      0.5,
+      0.25,
+      0.5
+    ],
+    "eye": [
+      0.5,
+      0.5,
+      0.25,
+      0.5
+    ],
+    "jacket": [
+      0.75,
+      0.5,
+      0.25,
+      0.5
+    ],
+    "trousers": [
+      0,
+      0,
+      0.25,
+      0.5
+    ],
+    "leather": [
+      0.25,
+      0,
+      0.25,
+      0.5
+    ],
+    "canvas": [
+      0.5,
+      0,
+      0.25,
+      0.5
+    ],
+    "metal": [
+      0.75,
+      0,
+      0.25,
+      0.5
+    ]
+  },
+  "averageColor": {
+    "skin": [
+      121,
+      125,
+      107
+    ],
+    "hair": [
+      35,
+      35,
+      34
+    ],
+    "eye": [
+      210,
+      203,
+      195
+    ],
+    "jacket": [
+      37,
+      37,
+      39
+    ],
+    "trousers": [
+      36,
+      36,
+      37
+    ],
+    "leather": [
+      48,
+      42,
+      36
+    ],
+    "canvas": [
+      56,
+      54,
+      50
+    ],
+    "metal": [
+      82,
+      82,
+      84
+    ]
+  },
+  "files": {
+    "basecolor": "DS_Infected_Stalker_BaseColor.png",
+    "normal": "DS_Infected_Stalker_Normal.png",
+    "orm": "DS_Infected_Stalker_ORM.png"
+  }
+}

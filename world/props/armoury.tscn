@@ -1,0 +1,24 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://world/props/industrial_hall.gd" id="1_hall"]
+
+[node name="Armoury" type="Node3D"]
+script = ExtResource("1_hall")
+hall_width = 18.0
+hall_depth = 14.0
+hall_height = 5.0
+light_energy = 2.2
+hall_group = &"armoury"
+required_flag = &""
+sign_text = "ARMOURY"
+open_prompt = "OPEN ARMOURY"
+locked_prompt = "SEALED â€” DISTRICT POWER REQUIRED"
+open_message = "ARMOURY OPEN"
+closed_message = "ARMOURY SEALED"
+terminal_id = "armoury_terminal"
+log_title = "ARMOURY INVENTORY"
+log_body = "Every piece on these walls came out of the same locker: a collector who bought antiques and prototypes and never fired any of them. Twenty-one wall pieces, all display. Four are stripped and working, laid out on the pedestals.
+
+Pump shotgun, compact SMG, six-shot revolver, bolt-action rifle. Take what you can carry. The rest stays as the record of a man who was waiting for a war that had already started."
+log_flag = "armoury_log"
+rack_scenes = PackedStringArray("res://assets/library/guns/belt_fed_light_machine_gun.glb", "res://assets/library/guns/blunderbuss.glb", "res://assets/library/guns/bullpup_rifle.glb", "res://assets/library/guns/compact_polymer_pistol.glb", "res://assets/library/guns/drum_magazine_submachine_gun.glb", "res://assets/library/guns/flare_gun.glb", "res://assets/library/guns/flintlock_musket.glb", "res://assets/library/guns/flintlock_pistol.glb", "res://assets/library/guns/handheld_flamethrower.glb", "res://assets/library/guns/handheld_minigun.glb", "res://assets/library/guns/lever_action_rifle.glb", "res://assets/library/guns/modern_tactical_carbine.glb", "res://assets/library/guns/plasma_rifle.glb", "res://assets/library/guns/railgun_sniper.glb", "res://assets/library/guns/retro_ray_gun.glb", "res://assets/library/guns/revolving_grenade_launcher.glb", "res://assets/library/guns/rocket_launcher.glb", "res://assets/library/guns/sawed_off_double_barrel.glb", "res://assets/library/guns/sci_fi_blaster_pistol.glb", "res://assets/library/guns/scrap_pipe_pistol.glb", "res://assets/library/guns/wood_furniture_assault_rifle.glb")

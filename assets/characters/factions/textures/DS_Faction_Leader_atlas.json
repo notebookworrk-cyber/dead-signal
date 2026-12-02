@@ -1,0 +1,105 @@
+{
+  "id": "DS_Faction_Leader",
+  "size": [
+    1024,
+    512
+  ],
+  "layout": "4x2 cells: skin, hair, eye, jacket, trousers, leather, canvas, metal",
+  "regions": {
+    "skin": [
+      0,
+      0.5,
+      0.25,
+      0.5
+    ],
+    "hair": [
+      0.25,
+      0.5,
+      0.25,
+      0.5
+    ],
+    "eye": [
+      0.5,
+      0.5,
+      0.25,
+      0.5
+    ],
+    "jacket": [
+      0.75,
+      0.5,
+      0.25,
+      0.5
+    ],
+    "trousers": [
+      0,
+      0,
+      0.25,
+      0.5
+    ],
+    "leather": [
+      0.25,
+      0,
+      0.25,
+      0.5
+    ],
+    "canvas": [
+      0.5,
+      0,
+      0.25,
+      0.5
+    ],
+    "metal": [
+      0.75,
+      0,
+      0.25,
+      0.5
+    ]
+  },
+  "averageColor": {
+    "skin": [
+      163,
+      122,
+      97
+    ],
+    "hair": [
+      69,
+      50,
+      41
+    ],
+    "eye": [
+      199,
+      193,
+      185
+    ],
+    "jacket": [
+      73,
+      39,
+      43
+    ],
+    "trousers": [
+      50,
+      48,
+      48
+    ],
+    "leather": [
+      61,
+      45,
+      37
+    ],
+    "canvas": [
+      82,
+      76,
+      65
+    ],
+    "metal": [
+      122,
+      118,
+      110
+    ]
+  },
+  "files": {
+    "basecolor": "DS_Faction_Leader_BaseColor.png",
+    "normal": "DS_Faction_Leader_Normal.png",
+    "orm": "DS_Faction_Leader_ORM.png"
+  }
+}

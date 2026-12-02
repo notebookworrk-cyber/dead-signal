@@ -1,0 +1,57 @@
+[gd_scene load_steps=8 format=3]
+
+[ext_resource type="Script" path="res://drone/controller/scout_drone.gd" id="1_controller"]
+[ext_resource type="PackedScene" path="res://assets/models/drone/drone.glb" id="2_model"]
+[ext_resource type="Script" path="res://drone/camera/drone_camera.gd" id="3_camera"]
+[ext_resource type="Script" path="res://drone/scanning/drone_scanner.gd" id="4_scanner"]
+[ext_resource type="Script" path="res://drone/battery/drone_battery.gd" id="5_battery"]
+[ext_resource type="AudioStream" path="res://assets/audio/motor_loop.wav" id="6_motor"]
+
+[sub_resource type="SphereShape3D" id="shape_drone"]
+radius = 0.3
+
+[node name="ScoutDrone" type="CharacterBody3D"]
+collision_layer = 4
+collision_mask = 1
+script = ExtResource("1_controller")
+model_path = NodePath("Model")
+camera_rig_path = NodePath("CameraRig")
+motor_path = NodePath("Motor")
+
+[node name="Collision" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.06, 0)
+shape = SubResource("shape_drone")
+
+[node name="Model" parent="." instance=ExtResource("2_model")]
+
+[node name="CameraRig" type="Node3D" parent="."]
+top_level = true
+script = ExtResource("3_camera")
+spring_arm_path = NodePath("SpringArm")
+camera_path = NodePath("SpringArm/Camera")
+spring_length = 2.5
+default_fov = 82.0
+
+[node name="SpringArm" type="SpringArm3D" parent="CameraRig"]
+collision_mask = 1
+spring_length = 2.5
+margin = 0.12
+
+[node name="Camera" type="Camera3D" parent="CameraRig/SpringArm"]
+current = false
+fov = 82.0
+near = 0.05
+far = 600.0
+
+[node name="Scanner" type="Node3D" parent="."]
+script = ExtResource("4_scanner")
+camera_path = NodePath("../CameraRig/SpringArm/Camera")
+
+[node name="Battery" type="Node" parent="."]
+script = ExtResource("5_battery")
+
+[node name="Motor" type="AudioStreamPlayer3D" parent="."]
+stream = ExtResource("6_motor")
+volume_db = -9.0
+max_distance = 55.0
+bus = &"SFX"

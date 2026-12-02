@@ -1,0 +1,105 @@
+{
+  "id": "DS_Player_Female",
+  "size": [
+    1024,
+    512
+  ],
+  "layout": "4x2 cells: skin, hair, eye, jacket, trousers, leather, canvas, metal",
+  "regions": {
+    "skin": [
+      0,
+      0.5,
+      0.25,
+      0.5
+    ],
+    "hair": [
+      0.25,
+      0.5,
+      0.25,
+      0.5
+    ],
+    "eye": [
+      0.5,
+      0.5,
+      0.25,
+      0.5
+    ],
+    "jacket": [
+      0.75,
+      0.5,
+      0.25,
+      0.5
+    ],
+    "trousers": [
+      0,
+      0,
+      0.25,
+      0.5
+    ],
+    "leather": [
+      0.25,
+      0,
+      0.25,
+      0.5
+    ],
+    "canvas": [
+      0.5,
+      0,
+      0.25,
+      0.5
+    ],
+    "metal": [
+      0.75,
+      0,
+      0.25,
+      0.5
+    ]
+  },
+  "averageColor": {
+    "skin": [
+      200,
+      159,
+      132
+    ],
+    "hair": [
+      82,
+      50,
+      37
+    ],
+    "eye": [
+      200,
+      194,
+      185
+    ],
+    "jacket": [
+      70,
+      66,
+      59
+    ],
+    "trousers": [
+      62,
+      54,
+      48
+    ],
+    "leather": [
+      75,
+      56,
+      42
+    ],
+    "canvas": [
+      108,
+      98,
+      81
+    ],
+    "metal": [
+      115,
+      119,
+      121
+    ]
+  },
+  "files": {
+    "basecolor": "DS_Player_Female_BaseColor.png",
+    "normal": "DS_Player_Female_Normal.png",
+    "orm": "DS_Player_Female_ORM.png"
+  }
+}

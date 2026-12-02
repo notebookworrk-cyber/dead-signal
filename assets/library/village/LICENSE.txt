@@ -1,0 +1,48 @@
+ABANDONED KOREAN VILLAGE — Low-Poly Rural Horror Kit
+Asset License (Royalty-Free) — v1.0
+
+Copyright (c) 2026 the ABANDONED KOREAN VILLAGE author. All rights reserved except as granted below.
+
+By downloading, purchasing or using this asset pack ("the Assets") you agree to these terms.
+(If you obtained the Assets on a marketplace that applies its own standard license — for
+example the Fab Standard License — that marketplace license governs your use instead.)
+
+YOU MAY
+  1. Use the Assets in an unlimited number of personal and commercial projects: video games,
+     apps, VR/AR, films, animations, renders, illustrations, videos, streams, prototypes,
+     architectural/educational visualisations, and advertising for those projects.
+  2. Modify, recolour, re-texture, combine, cut apart and otherwise adapt the Assets.
+  3. Distribute the Assets as an integrated, non-extractable part of your project
+     (e.g. compiled into a game build, rendered into images or video).
+  4. Use the Assets in client work, provided the client is bound by these same terms.
+
+YOU MAY NOT
+  1. Sell, resell, give away, sublicense, share or redistribute the Assets themselves (source
+     files, models, textures, painted artwork) — modified or unmodified, alone or bundled — e.g. as
+     an asset pack, template, model library, mod kit, marketplace item or free download.
+  2. Use the Assets, or renders of them, as items for sale in user-generated-content stores
+     (e.g. selling them as stand-alone Roblox/Minecraft/Second Life items or NFTs).
+  3. Use the Assets to train, fine-tune or evaluate machine-learning / generative-AI models, or
+     include them in datasets for that purpose.
+  4. Claim the Assets as your own original creation, or register them as trademarks.
+
+TRADEMARKS & NAMES
+  The village (운무군 적막면 안개실 / Angaesil), its store (안개실상회), its newspaper (운무일보) and every
+  brand, poster, label and notice in the textures are fictional. Generic words (담배, 정류장, 마을회관) are
+  common words. Any resemblance to a real place, business or person is coincidental.
+
+FOLK BELIEF
+  The Assets include Korean folk-religious objects (서낭당, 장승, 금줄, 솟대, 당집, a shaman's flag pole,
+  graves). They are shown as part of village life. Please use them with respect: do not use them to mock
+  Korean folk religion or shamanism.
+
+FONTS
+  Lettering baked into textures was rendered from Black Han Sans, Noto Sans CJK KR and Pretendard (all SIL
+  Open Font License 1.1). No font files are included. See CREDITS.txt.
+
+CREDIT
+  Not required, but appreciated: "ABANDONED KOREAN VILLAGE asset kit".
+
+WARRANTY
+  The Assets are provided "as is", without warranty of any kind. In no event shall the author be
+  liable for any claim, damages or other liability arising from the use of the Assets.

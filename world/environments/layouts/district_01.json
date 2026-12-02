@@ -1,0 +1,1918 @@
+[
+  {
+    "kind": "line",
+    "scene": "res://world/props/road_tile.tscn",
+    "from": [
+      0,
+      0.02,
+      -136
+    ],
+    "to": [
+      0,
+      0.02,
+      136
+    ],
+    "step": 8,
+    "offset_y": 0.02,
+    "batch": true
+  },
+  {
+    "kind": "line",
+    "scene": "res://world/props/road_tile.tscn",
+    "from": [
+      -136,
+      0.02,
+      30
+    ],
+    "to": [
+      136,
+      0.02,
+      30
+    ],
+    "step": 8,
+    "offset_y": 0.02,
+    "batch": true
+  },
+  {
+    "kind": "line",
+    "scene": "res://world/props/road_tile.tscn",
+    "from": [
+      8,
+      0.02,
+      -5
+    ],
+    "to": [
+      48,
+      0.02,
+      -5
+    ],
+    "step": 8,
+    "offset_y": 0.02,
+    "batch": true
+  },
+  {
+    "kind": "line",
+    "scene": "res://world/props/road_tile.tscn",
+    "from": [
+      -38,
+      0.02,
+      -8
+    ],
+    "to": [
+      -8,
+      0.02,
+      -8
+    ],
+    "step": 8,
+    "offset_y": 0.02,
+    "batch": true
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/buildings_hero/warehouse_large_01.glb",
+    "pos": [
+      70,
+      0,
+      -5
+    ],
+    "rot": 90,
+    "collide": true
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/buildings_hero/industrial_factory_01.glb",
+    "pos": [
+      -72,
+      0,
+      -8
+    ],
+    "rot": 0,
+    "collide": true
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/buildings_hero/concrete_plant_01.glb",
+    "pos": [
+      -50,
+      0,
+      -78
+    ],
+    "rot": 0,
+    "collide": true
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/buildings_hero/substation_01.glb",
+    "pos": [
+      12,
+      0,
+      -105
+    ],
+    "rot": 0,
+    "collide": true
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/buildings_hero/utility_building_metal_01.glb",
+    "pos": [
+      -45,
+      0,
+      48
+    ],
+    "rot": 0,
+    "collide": true
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/buildings_hero/workshop_small_01.glb",
+    "pos": [
+      42,
+      0,
+      52
+    ],
+    "rot": 0,
+    "collide": true
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/buildings_hero/storage_depot_office_01.glb",
+    "pos": [
+      0,
+      0,
+      82
+    ],
+    "rot": 0,
+    "collide": true
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/buildings_hero/water_tower_01.glb",
+    "pos": [
+      -22,
+      0,
+      -40
+    ],
+    "rot": 0,
+    "collide": true
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/infrastructure/radio_tower_01.glb",
+    "pos": [
+      48,
+      0,
+      -95
+    ],
+    "rot": 15,
+    "collide": true
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/drone/DRONE_PAD_01.glb",
+    "pos": [
+      0,
+      0.03,
+      53
+    ],
+    "rot": 0,
+    "collide": false
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/drone/DRONE_DOCK_01.glb",
+    "pos": [
+      2.6,
+      0,
+      53.2
+    ],
+    "rot": -90,
+    "collide": true,
+    "tint": [
+      0.24,
+      0.25,
+      0.25
+    ]
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/props/cargo_container_20ft_01.glb",
+    "pos": [
+      44,
+      0,
+      12
+    ],
+    "rot": 0,
+    "collide": true
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/props/cargo_container_20ft_02.glb",
+    "pos": [
+      44,
+      0,
+      15.6
+    ],
+    "rot": 0,
+    "collide": true
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/props/cargo_container_20ft_03.glb",
+    "pos": [
+      44,
+      2.62,
+      12
+    ],
+    "rot": 0,
+    "collide": true
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/props/cargo_container_20ft_01.glb",
+    "pos": [
+      44,
+      0,
+      20.6
+    ],
+    "rot": 90,
+    "collide": true
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/props/cargo_container_40ft_01.glb",
+    "pos": [
+      -30,
+      0,
+      18
+    ],
+    "rot": 90,
+    "collide": true
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/props/cargo_container_20ft_02.glb",
+    "pos": [
+      10,
+      0,
+      62
+    ],
+    "rot": 18,
+    "collide": true
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/props/cargo_container_20ft_03.glb",
+    "pos": [
+      16.5,
+      0,
+      63.5
+    ],
+    "rot": 8,
+    "collide": true
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/environment/ENV_VAN_01.glb",
+    "pos": [
+      -25,
+      0,
+      33
+    ],
+    "rot": 5,
+    "collide": true,
+    "tint": [
+      0.34,
+      0.35,
+      0.32
+    ]
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/environment/ENV_CAR_SEDAN_01.glb",
+    "pos": [
+      30,
+      0,
+      26
+    ],
+    "rot": -100,
+    "collide": true,
+    "tint": [
+      0.26,
+      0.29,
+      0.32
+    ]
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/environment/ENV_CAR_SEDAN_01.glb",
+    "pos": [
+      62,
+      0,
+      -58
+    ],
+    "rot": 22,
+    "collide": true,
+    "tint": [
+      0.32,
+      0.24,
+      0.19
+    ]
+  },
+  {
+    "kind": "line",
+    "scene": "res://assets/environment/ENV_BARRIER_01.glb",
+    "from": [
+      -36,
+      0,
+      12
+    ],
+    "to": [
+      -36,
+      0,
+      50
+    ],
+    "step": 2,
+    "rot": 90,
+    "collide": true
+  },
+  {
+    "kind": "line",
+    "scene": "res://assets/environment/ENV_BARRIER_01.glb",
+    "from": [
+      30,
+      0,
+      36
+    ],
+    "to": [
+      58,
+      0,
+      36
+    ],
+    "step": 2,
+    "rot": 0,
+    "collide": true
+  },
+  {
+    "kind": "line",
+    "scene": "res://assets/environment/ENV_STREETLIGHT_01.glb",
+    "from": [
+      5.6,
+      0,
+      -96
+    ],
+    "to": [
+      5.6,
+      0,
+      120
+    ],
+    "step": 36,
+    "rot": 90,
+    "collide": false
+  },
+  {
+    "kind": "line",
+    "scene": "res://assets/environment/ENV_STREETLIGHT_01.glb",
+    "from": [
+      -5.6,
+      0,
+      -60
+    ],
+    "to": [
+      -5.6,
+      0,
+      120
+    ],
+    "step": 36,
+    "rot": -90,
+    "collide": false
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/architecture/MOD_WATER_TANK_01.glb",
+    "pos": [
+      30,
+      0,
+      -30
+    ],
+    "rot": 0,
+    "collide": true
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/survival/SURV_GENERATOR_01.glb",
+    "pos": [
+      46,
+      0,
+      44
+    ],
+    "rot": 180,
+    "collide": true
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/survival/SURV_TERMINAL_01.glb",
+    "pos": [
+      40.5,
+      0,
+      47.4
+    ],
+    "rot": 0,
+    "collide": true
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/survival/SURV_RADIO_01.glb",
+    "pos": [
+      38.6,
+      0,
+      49.2
+    ],
+    "rot": 25,
+    "collide": false
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/survival/SURV_LOCKER_01.glb",
+    "pos": [
+      36.4,
+      0,
+      47.2
+    ],
+    "rot": 0,
+    "collide": true
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/survival/SURV_CRATE_01.glb",
+    "pos": [
+      9.2,
+      0,
+      60.4
+    ],
+    "rot": 12,
+    "collide": true
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/survival/SURV_CRATE_01.glb",
+    "pos": [
+      10.1,
+      0,
+      61.5
+    ],
+    "rot": -20,
+    "collide": true
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/rocks/concrete_rubble_01.glb",
+    "pos": [
+      5,
+      0,
+      -30
+    ],
+    "rot": 20,
+    "collide": true
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/rocks/concrete_rubble_02.glb",
+    "pos": [
+      -18,
+      0,
+      15
+    ],
+    "rot": -12,
+    "collide": true
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/rocks/gravel_pile_01.glb",
+    "pos": [
+      55,
+      0,
+      42
+    ],
+    "rot": 65,
+    "collide": true
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/rocks/gravel_pile_02.glb",
+    "pos": [
+      -52,
+      0,
+      -48
+    ],
+    "rot": 30,
+    "collide": true
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/rocks/boulder_large_01.glb",
+    "pos": [
+      -100,
+      0,
+      62
+    ],
+    "rot": 40,
+    "collide": true
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/rocks/boulder_large_02.glb",
+    "pos": [
+      94,
+      0,
+      34
+    ],
+    "rot": 100,
+    "collide": true
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/rocks/boulder_large_03.glb",
+    "pos": [
+      82,
+      0,
+      -102
+    ],
+    "rot": -25,
+    "collide": true
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/rocks/rock_cluster_01.glb",
+    "pos": [
+      -84,
+      0,
+      104
+    ],
+    "rot": 15,
+    "collide": true
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/props/roadside_debris_01.glb",
+    "pos": [
+      -9,
+      0,
+      24
+    ],
+    "rot": 0,
+    "collide": false
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/props/roadside_debris_02.glb",
+    "pos": [
+      18,
+      0,
+      31
+    ],
+    "rot": 45,
+    "collide": false
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/trees/dead_tree_01.glb",
+    "pos": [
+      -118,
+      0,
+      -58
+    ],
+    "rot": 12,
+    "collide": false
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/trees/dead_tree_02.glb",
+    "pos": [
+      -112,
+      0,
+      -34
+    ],
+    "rot": 70,
+    "collide": false
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/trees/pine_tree_tall_01.glb",
+    "pos": [
+      -118,
+      0,
+      22
+    ],
+    "rot": 0,
+    "collide": false
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/trees/pine_tree_tall_02.glb",
+    "pos": [
+      -110,
+      0,
+      78
+    ],
+    "rot": 40,
+    "collide": false
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/trees/broadleaf_tree_01.glb",
+    "pos": [
+      -104,
+      0,
+      112
+    ],
+    "rot": 130,
+    "collide": false
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/trees/pine_tree_tall_03.glb",
+    "pos": [
+      -58,
+      0,
+      112
+    ],
+    "rot": 0,
+    "collide": false
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/trees/dead_tree_03.glb",
+    "pos": [
+      -20,
+      0,
+      116
+    ],
+    "rot": 55,
+    "collide": false
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/trees/broadleaf_tree_02.glb",
+    "pos": [
+      24,
+      0,
+      118
+    ],
+    "rot": 0,
+    "collide": false
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/trees/pine_tree_tall_01.glb",
+    "pos": [
+      72,
+      0,
+      110
+    ],
+    "rot": 25,
+    "collide": false
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/trees/broadleaf_tree_03.glb",
+    "pos": [
+      112,
+      0,
+      82
+    ],
+    "rot": 0,
+    "collide": false
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/trees/dead_tree_02.glb",
+    "pos": [
+      116,
+      0,
+      40
+    ],
+    "rot": 0,
+    "collide": false
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/trees/pine_tree_tall_02.glb",
+    "pos": [
+      112,
+      0,
+      -18
+    ],
+    "rot": 15,
+    "collide": false
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/trees/broadleaf_tree_01.glb",
+    "pos": [
+      100,
+      0,
+      -72
+    ],
+    "rot": 0,
+    "collide": false
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/trees/dead_tree_01.glb",
+    "pos": [
+      64,
+      0,
+      -112
+    ],
+    "rot": 0,
+    "collide": false
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/trees/pine_tree_tall_03.glb",
+    "pos": [
+      -96,
+      0,
+      -112
+    ],
+    "rot": 0,
+    "collide": false
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/trees/landmark_tree_01.glb",
+    "pos": [
+      -108,
+      0,
+      130
+    ],
+    "rot": 0,
+    "collide": false
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/vegetation/bush_small_01.glb",
+    "pos": [
+      -34,
+      0,
+      12
+    ],
+    "rot": 0,
+    "collide": false
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/vegetation/bush_small_02.glb",
+    "pos": [
+      -29,
+      0,
+      -12
+    ],
+    "rot": 30,
+    "collide": false
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/vegetation/grass_dry_clump_01.glb",
+    "pos": [
+      22,
+      0,
+      44
+    ],
+    "rot": 0,
+    "collide": false
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/vegetation/grass_dry_clump_02.glb",
+    "pos": [
+      26,
+      0,
+      48
+    ],
+    "rot": 0,
+    "collide": false
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/vegetation/fern_cluster_01.glb",
+    "pos": [
+      -44,
+      0,
+      34
+    ],
+    "rot": 0,
+    "collide": false
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/vegetation/undergrowth_forest_01.glb",
+    "pos": [
+      58,
+      0,
+      62
+    ],
+    "rot": 0,
+    "collide": false
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/vegetation/undergrowth_forest_02.glb",
+    "pos": [
+      -60,
+      0,
+      66
+    ],
+    "rot": 0,
+    "collide": false
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/vegetation/shrub_dense_01.glb",
+    "pos": [
+      -12,
+      0,
+      -46
+    ],
+    "rot": 0,
+    "collide": false
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/vegetation/shrub_dense_02.glb",
+    "pos": [
+      8,
+      0,
+      -52
+    ],
+    "rot": 0,
+    "collide": false
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/vegetation/small_plants_01.glb",
+    "pos": [
+      46,
+      0,
+      30
+    ],
+    "rot": 0,
+    "collide": false
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/vegetation/grass_dry_clump_03.glb",
+    "pos": [
+      48,
+      0,
+      32
+    ],
+    "rot": 0,
+    "collide": false
+  },
+  {
+    "kind": "ring",
+    "scene": "res://assets/trees/forest_tree_dense_01.glb",
+    "center": [
+      0,
+      0,
+      0
+    ],
+    "radius": 170,
+    "count": 40,
+    "seed": 7,
+    "radius_jitter": 16,
+    "scale_min": 1,
+    "scale_max": 1.5,
+    "collide": false,
+    "batch": true,
+    "lod_scene": "res://assets/trees/forest_tree_dense_01_lod1.glb",
+    "lod_distance": 130,
+    "visibility_end": 380
+  },
+  {
+    "kind": "ring",
+    "scene": "res://assets/trees/forest_tree_dense_02.glb",
+    "center": [
+      0,
+      0,
+      0
+    ],
+    "radius": 190,
+    "count": 30,
+    "seed": 11,
+    "radius_jitter": 12,
+    "scale_min": 1.1,
+    "scale_max": 1.7,
+    "collide": false,
+    "batch": true,
+    "lod_scene": "res://assets/trees/forest_tree_dense_02_lod1.glb",
+    "lod_distance": 140,
+    "visibility_end": 420
+  },
+  {
+    "kind": "ring",
+    "scene": "res://assets/trees/dead_tree_03.glb",
+    "center": [
+      0,
+      0,
+      0
+    ],
+    "radius": 150,
+    "count": 26,
+    "seed": 23,
+    "radius_jitter": 10,
+    "scale_min": 0.9,
+    "scale_max": 1.4,
+    "collide": false,
+    "batch": true,
+    "lod_scene": "res://assets/trees/dead_tree_03_lod1.glb",
+    "lod_distance": 110,
+    "visibility_end": 340
+  },
+  {
+    "kind": "scatter",
+    "scene": "res://assets/vegetation/grass_dry_clump_01.glb",
+    "center": [
+      -20,
+      0,
+      44
+    ],
+    "radius": 16,
+    "count": 22,
+    "seed": 3,
+    "scale_min": 0.8,
+    "scale_max": 1.4,
+    "collide": false,
+    "batch": true,
+    "visibility_end": 70
+  },
+  {
+    "kind": "scatter",
+    "scene": "res://assets/vegetation/grass_dry_clump_02.glb",
+    "center": [
+      26,
+      0,
+      66
+    ],
+    "radius": 18,
+    "count": 20,
+    "seed": 5,
+    "scale_min": 0.8,
+    "scale_max": 1.5,
+    "collide": false,
+    "batch": true,
+    "visibility_end": 70
+  },
+  {
+    "kind": "scatter",
+    "scene": "res://assets/vegetation/bush_small_01.glb",
+    "center": [
+      -52,
+      0,
+      30
+    ],
+    "radius": 12,
+    "count": 8,
+    "seed": 13,
+    "scale_min": 0.9,
+    "scale_max": 1.5,
+    "collide": false,
+    "batch": true,
+    "visibility_end": 90
+  },
+  {
+    "kind": "scatter",
+    "scene": "res://assets/vegetation/undergrowth_forest_01.glb",
+    "center": [
+      -90,
+      0,
+      60
+    ],
+    "radius": 24,
+    "count": 16,
+    "seed": 17,
+    "scale_min": 1,
+    "scale_max": 1.8,
+    "collide": false,
+    "batch": true,
+    "visibility_end": 100
+  },
+  {
+    "kind": "scatter",
+    "scene": "res://assets/props/roadside_debris_01.glb",
+    "center": [
+      -14,
+      0,
+      20
+    ],
+    "radius": 10,
+    "count": 6,
+    "seed": 31,
+    "scale_min": 0.7,
+    "scale_max": 1.2,
+    "collide": false,
+    "batch": true,
+    "visibility_end": 130
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/environment/ENV_PUDDLE_01.glb",
+    "pos": [
+      -6,
+      0.012,
+      46
+    ],
+    "rot": -42,
+    "scale": 1.2,
+    "collide": false,
+    "tint": [
+      0.09,
+      0.11,
+      0.125
+    ],
+    "tint_roughness": 0.12,
+    "tint_metallic": 0.35
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/environment/ENV_PUDDLE_01.glb",
+    "pos": [
+      9,
+      0.012,
+      49
+    ],
+    "rot": 63,
+    "scale": 0.9,
+    "collide": false,
+    "tint": [
+      0.09,
+      0.11,
+      0.125
+    ],
+    "tint_roughness": 0.12,
+    "tint_metallic": 0.35
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/environment/ENV_PUDDLE_01.glb",
+    "pos": [
+      -15,
+      0.012,
+      36
+    ],
+    "rot": -105,
+    "scale": 1,
+    "collide": false,
+    "tint": [
+      0.09,
+      0.11,
+      0.125
+    ],
+    "tint_roughness": 0.12,
+    "tint_metallic": 0.35
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/environment/ENV_PUDDLE_01.glb",
+    "pos": [
+      3,
+      0.012,
+      20
+    ],
+    "rot": 21,
+    "scale": 1.4,
+    "collide": false,
+    "tint": [
+      0.09,
+      0.11,
+      0.125
+    ],
+    "tint_roughness": 0.12,
+    "tint_metallic": 0.35
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/environment/ENV_PUDDLE_01.glb",
+    "pos": [
+      18,
+      0.012,
+      8
+    ],
+    "rot": 126,
+    "scale": 0.8,
+    "collide": false,
+    "tint": [
+      0.09,
+      0.11,
+      0.125
+    ],
+    "tint_roughness": 0.12,
+    "tint_metallic": 0.35
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/environment/ENV_PUDDLE_01.glb",
+    "pos": [
+      -2,
+      0.012,
+      -20
+    ],
+    "rot": -14,
+    "scale": 1.1,
+    "collide": false,
+    "tint": [
+      0.09,
+      0.11,
+      0.125
+    ],
+    "tint_roughness": 0.12,
+    "tint_metallic": 0.35
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/environment/ENV_PUDDLE_01.glb",
+    "pos": [
+      26,
+      0.012,
+      44
+    ],
+    "rot": 2,
+    "scale": 1,
+    "collide": false,
+    "tint": [
+      0.09,
+      0.11,
+      0.125
+    ],
+    "tint_roughness": 0.12,
+    "tint_metallic": 0.35
+  },
+  {
+    "kind": "patch",
+    "pos": [
+      -46,
+      0.003,
+      20
+    ],
+    "size": [
+      18,
+      12
+    ],
+    "color": [
+      0.175,
+      0.169,
+      0.155
+    ]
+  },
+  {
+    "kind": "patch",
+    "pos": [
+      52,
+      0.003,
+      44
+    ],
+    "size": [
+      14,
+      10
+    ],
+    "color": [
+      0.175,
+      0.169,
+      0.155
+    ]
+  },
+  {
+    "kind": "patch",
+    "pos": [
+      -8,
+      0.003,
+      -42
+    ],
+    "size": [
+      20,
+      14
+    ],
+    "color": [
+      0.175,
+      0.169,
+      0.155
+    ]
+  },
+  {
+    "kind": "patch",
+    "pos": [
+      30,
+      0.003,
+      -16
+    ],
+    "size": [
+      12,
+      9
+    ],
+    "color": [
+      0.175,
+      0.169,
+      0.155
+    ]
+  },
+  {
+    "kind": "line",
+    "scene": "res://assets/models/roads/electricity-pole.glb",
+    "from": [
+      -7.4,
+      0,
+      -96
+    ],
+    "to": [
+      -7.4,
+      0,
+      120
+    ],
+    "step": 27,
+    "rot": 0,
+    "collide": false
+  },
+  {
+    "kind": "line",
+    "scene": "res://assets/architecture/MOD_RAILING_01.glb",
+    "from": [
+      -38,
+      0,
+      14
+    ],
+    "to": [
+      -38,
+      0,
+      44
+    ],
+    "step": 4,
+    "rot": 90,
+    "collide": false
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/architecture/MOD_VENT_DUCT_01.glb",
+    "pos": [
+      31.6,
+      0,
+      50.5
+    ],
+    "rot": 0,
+    "collide": false
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/architecture/MOD_VENT_DUCT_01.glb",
+    "pos": [
+      31.6,
+      0,
+      53.4
+    ],
+    "rot": 0,
+    "collide": false
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/architecture/MOD_ELECTRIC_BOX_01.glb",
+    "pos": [
+      31.9,
+      0,
+      47.8
+    ],
+    "rot": 0,
+    "collide": false
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/architecture/MOD_ELECTRIC_BOX_01.glb",
+    "pos": [
+      -59.6,
+      0,
+      40.2
+    ],
+    "rot": 90,
+    "collide": false
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/trees/dead_tree_01.glb",
+    "pos": [
+      -36,
+      0,
+      -24
+    ],
+    "rot": 35,
+    "collide": false
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/trees/dead_tree_02.glb",
+    "pos": [
+      34,
+      0,
+      -14
+    ],
+    "rot": 110,
+    "collide": false
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/trees/dead_tree_03.glb",
+    "pos": [
+      22,
+      0,
+      72
+    ],
+    "rot": 0,
+    "collide": false
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/survival/SURV_CRATE_01.glb",
+    "pos": [
+      39.2,
+      0,
+      10.4
+    ],
+    "rot": 24,
+    "collide": true
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/survival/SURV_CRATE_01.glb",
+    "pos": [
+      38.5,
+      0,
+      11.6
+    ],
+    "rot": -14,
+    "collide": true
+  },
+  {
+    "kind": "line",
+    "scene": "res://assets/architecture/MOD_WALL_STRAIGHT_01.glb",
+    "from": [
+      8,
+      0,
+      -82
+    ],
+    "to": [
+      20,
+      0,
+      -82
+    ],
+    "step": 4,
+    "collide": true
+  },
+  {
+    "kind": "line",
+    "scene": "res://assets/architecture/MOD_WALL_STRAIGHT_01.glb",
+    "from": [
+      8,
+      0,
+      -90
+    ],
+    "to": [
+      20,
+      0,
+      -90
+    ],
+    "step": 4,
+    "collide": true
+  },
+  {
+    "kind": "line",
+    "scene": "res://assets/architecture/MOD_WALL_STRAIGHT_01.glb",
+    "from": [
+      6,
+      0,
+      -88
+    ],
+    "to": [
+      6,
+      0,
+      -84
+    ],
+    "step": 4,
+    "rot": 90,
+    "collide": true
+  },
+  {
+    "kind": "line",
+    "scene": "res://assets/architecture/MOD_WALL_STRAIGHT_01.glb",
+    "from": [
+      22,
+      0,
+      -88
+    ],
+    "to": [
+      22,
+      0,
+      -84
+    ],
+    "step": 4,
+    "rot": 90,
+    "collide": true
+  },
+  {
+    "kind": "patch",
+    "pos": [
+      14,
+      0.035,
+      -86
+    ],
+    "size": [
+      15.4,
+      7.4
+    ],
+    "color": [
+      0.145,
+      0.15,
+      0.145
+    ]
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/survival/SURV_GENERATOR_01.glb",
+    "pos": [
+      9.2,
+      0,
+      -86.4
+    ],
+    "rot": 90,
+    "collide": true,
+    "tint": [
+      0.3,
+      0.32,
+      0.31
+    ]
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/architecture/MOD_ELECTRIC_BOX_01.glb",
+    "pos": [
+      19.6,
+      0,
+      -86
+    ],
+    "rot": -90,
+    "collide": true,
+    "tint": [
+      0.34,
+      0.36,
+      0.35
+    ]
+  },
+  {
+    "kind": "model",
+    "scene": "res://world/props/relay_shed.tscn",
+    "pos": [
+      12,
+      0,
+      -60
+    ],
+    "rot": 0,
+    "collide": false
+  },
+  {
+    "kind": "model",
+    "scene": "res://world/props/pump_house.tscn",
+    "pos": [
+      -46,
+      0,
+      14
+    ],
+    "rot": 0,
+    "collide": false
+  },
+  {
+    "kind": "model",
+    "scene": "res://world/props/factory_hall.tscn",
+    "pos": [
+      -80,
+      0,
+      15.37
+    ],
+    "rot": 0,
+    "collide": false
+  },
+  {
+    "kind": "model",
+    "scene": "res://world/props/warehouse_bay.tscn",
+    "pos": [
+      70,
+      0,
+      44.8
+    ],
+    "rot": 0,
+    "collide": false
+  },
+  {
+    "kind": "line",
+    "scene": "res://world/props/road_tile.tscn",
+    "from": [8, 0.02, 100],
+    "to": [56, 0.02, 100],
+    "step": 8,
+    "offset_y": 0.02,
+    "batch": true
+  },
+  {
+    "kind": "patch",
+    "pos": [85, 0.004, 117],
+    "size": [64, 38],
+    "color": [0.17, 0.16, 0.145]
+  },
+  {
+    "kind": "line",
+    "scene": "res://assets/environment/ENV_BARRIER_01.glb",
+    "from": [64, 0, 99],
+    "to": [114, 0, 99],
+    "step": 2,
+    "collide": true
+  },
+  {
+    "kind": "line",
+    "scene": "res://assets/environment/ENV_BARRIER_01.glb",
+    "from": [57, 0, 136],
+    "to": [114, 0, 136],
+    "step": 2,
+    "collide": true
+  },
+  {
+    "kind": "line",
+    "scene": "res://assets/environment/ENV_BARRIER_01.glb",
+    "from": [116, 0, 100],
+    "to": [116, 0, 134],
+    "rot": 90,
+    "step": 2,
+    "collide": true
+  },
+  {
+    "kind": "line",
+    "scene": "res://assets/environment/ENV_STREETLIGHT_01.glb",
+    "from": [60, 0, 103],
+    "to": [60, 0, 131],
+    "rot": 90,
+    "step": 14
+  },
+  {
+    "kind": "line",
+    "scene": "res://assets/environment/ENV_STREETLIGHT_01.glb",
+    "from": [112, 0, 103],
+    "to": [112, 0, 131],
+    "rot": 90,
+    "step": 14
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/props/cargo_container_40ft_01.glb",
+    "pos": [70, 0, 126],
+    "rot": 0,
+    "collide": true
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/props/cargo_container_20ft_01.glb",
+    "pos": [76.5, 0, 126],
+    "rot": 0,
+    "collide": true
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/props/cargo_container_20ft_02.glb",
+    "pos": [76.5, 2.62, 126],
+    "rot": 0,
+    "collide": true
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/props/cargo_container_20ft_03.glb",
+    "pos": [82.5, 0, 126],
+    "rot": 0,
+    "collide": true
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/props/cargo_container_20ft_01.glb",
+    "pos": [110, 0, 108],
+    "rot": 90,
+    "collide": true
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/props/cargo_container_20ft_02.glb",
+    "pos": [110, 0, 114.5],
+    "rot": 90,
+    "collide": true
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/buildings_hero/workshop_small_01.glb",
+    "pos": [98, 0, 117],
+    "rot": 180,
+    "collide": true
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/survival/SURV_GENERATOR_01.glb",
+    "pos": [64, 0, 120],
+    "rot": 90,
+    "collide": true
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/survival/SURV_LOCKER_01.glb",
+    "pos": [66.5, 0, 116],
+    "rot": 0,
+    "collide": true
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/survival/SURV_TERMINAL_01.glb",
+    "pos": [68.5, 0, 113.5],
+    "rot": 90,
+    "collide": true
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/survival/SURV_RADIO_01.glb",
+    "pos": [66.2, 0, 112.6],
+    "rot": 20
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/survival/SURV_CRATE_01.glb",
+    "pos": [72, 0, 104],
+    "rot": 18,
+    "collide": true
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/survival/SURV_CRATE_01.glb",
+    "pos": [73.1, 0, 105.1],
+    "rot": -20,
+    "collide": true
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/survival/SURV_CRATE_01.glb",
+    "pos": [70.9, 0, 105.4],
+    "rot": 64,
+    "collide": true
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/rocks/gravel_pile_01.glb",
+    "pos": [110, 0, 128],
+    "rot": 20,
+    "collide": true
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/rocks/concrete_rubble_01.glb",
+    "pos": [88, 0, 106],
+    "rot": 60,
+    "collide": true
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/environment/ENV_VAN_01.glb",
+    "pos": [66, 0, 130],
+    "rot": 8,
+    "collide": true
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/architecture/MOD_ELECTRIC_BOX_01.glb",
+    "pos": [62.5, 0, 133],
+    "rot": 90
+  },
+
+  
+  {
+    "kind": "model",
+    "scene": "res://assets/props/roadside_debris_01.glb",
+    "pos": [0, 0, -20],
+    "rot": 10
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/props/roadside_debris_02.glb",
+    "pos": [0, 0, -40],
+    "rot": -30
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/props/roadside_debris_01.glb",
+    "pos": [6, 0, 10],
+    "rot": 45
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/props/roadside_debris_02.glb",
+    "pos": [0, 0, 60],
+    "rot": 180
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/props/roadside_debris_01.glb",
+    "pos": [0, 0, 80],
+    "rot": -60
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/props/roadside_debris_02.glb",
+    "pos": [0, 0, 100],
+    "rot": 90
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/props/roadside_debris_01.glb",
+    "pos": [0, 0, 120],
+    "rot": 15
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/props/roadside_debris_02.glb",
+    "pos": [0, 0, -100],
+    "rot": -45
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/props/roadside_debris_01.glb",
+    "pos": [0, 0, -120],
+    "rot": 120
+  },
+
+  
+  {
+    "kind": "model",
+    "scene": "res://assets/props/roadside_debris_01.glb",
+    "pos": [-68, 0, 10],
+    "rot": 80
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/props/roadside_debris_02.glb",
+    "pos": [-62, 0, 5],
+    "rot": -20
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/props/roadside_debris_01.glb",
+    "pos": [-75, 0, 0],
+    "rot": 160
+  },
+
+  
+  {
+    "kind": "model",
+    "scene": "res://assets/props/roadside_debris_02.glb",
+    "pos": [72, 0, 15],
+    "rot": -50
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/props/roadside_debris_01.glb",
+    "pos": [68, 0, 22],
+    "rot": 110
+  },
+
+  
+  {
+    "kind": "model",
+    "scene": "res://assets/props/roadside_debris_01.glb",
+    "pos": [32, 0, 28],
+    "rot": 70
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/props/roadside_debris_02.glb",
+    "pos": [64, 0, -56],
+    "rot": -80
+  },
+
+  
+  {
+    "kind": "model",
+    "scene": "res://assets/library/survival/jerry_can_with_nozzle.glb",
+    "pos": [12, 0, -50],
+    "rot": 25
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/library/survival/sleeping_bag.glb",
+    "pos": [-15, 0, -65],
+    "rot": 140
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/library/survival/medpack_1.glb",
+    "pos": [25, 0.5, -70],
+    "rot": 10
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/library/survival/small_bottle_1.glb",
+    "pos": [20, 0.5, 55],
+    "rot": 0
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/library/survival/small_bottle_2.glb",
+    "pos": [20.5, 0.5, 55.5],
+    "rot": 0
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/library/survival/sharpened_stick.glb",
+    "pos": [-30, 0, 40],
+    "rot": 45
+  },
+
+  
+  {
+    "kind": "model",
+    "scene": "res://assets/rocks/concrete_rubble_01.glb",
+    "pos": [40, 0, -20],
+    "rot": 30,
+    "collide": true
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/rocks/concrete_rubble_02.glb",
+    "pos": [-40, 0, 20],
+    "rot": -45,
+    "collide": true
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/rocks/gravel_pile_01.glb",
+    "pos": [50, 0, -10],
+    "rot": 60
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/rocks/gravel_pile_02.glb",
+    "pos": [-50, 0, -30],
+    "rot": -30
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/rocks/boulder_large_01.glb",
+    "pos": [80, 0, -60],
+    "rot": 20
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/rocks/boulder_large_02.glb",
+    "pos": [-80, 0, 60],
+    "rot": 100
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/rocks/rock_cluster_01.glb",
+    "pos": [90, 0, 90],
+    "rot": 40
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/rocks/rock_cluster_01.glb",
+    "pos": [-90, 0, -90],
+    "rot": 120
+  },
+
+  
+  {
+    "kind": "model",
+    "scene": "res://assets/environment/ENV_PUDDLE_01.glb",
+    "pos": [-10, 0.012, -30],
+    "rot": 45
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/environment/ENV_PUDDLE_01.glb",
+    "pos": [15, 0.012, 50],
+    "rot": -60
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/environment/ENV_PUDDLE_01.glb",
+    "pos": [-20, 0.012, 70],
+    "rot": 120
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/environment/ENV_PUDDLE_01.glb",
+    "pos": [30, 0.012, -40],
+    "rot": -30
+  },
+  {
+    "kind": "model",
+    "scene": "res://assets/environment/ENV_PUDDLE_01.glb",
+    "pos": [-40, 0.012, -50],
+    "rot": 90
+  }
+]
+

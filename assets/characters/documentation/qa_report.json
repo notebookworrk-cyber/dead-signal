@@ -1,0 +1,996 @@
+{
+  "generated": "2026-11-08T10:10:01.248Z",
+  "count": 23,
+  "failures": [],
+  "assets": [
+    {
+      "id": "DS_Player_Male",
+      "file": "characters/player/male/DS_Player_Male.glb",
+      "category": "player",
+      "triangles": 18638,
+      "vertices": 10370,
+      "bones": 22,
+      "materials": 9,
+      "primitives": 8,
+      "images": 3,
+      "textures": "1024x512",
+      "animations": 16,
+      "unboundVertices": 0,
+      "weightNormalisationError": 0,
+      "triangleBudget": 25000,
+      "withinBudget": true,
+      "groundY": -0.001,
+      "heightM": 1.828,
+      "lod": [
+        {
+          "lod": "LOD0",
+          "triangles": 18638,
+          "bytes": 3257544
+        },
+        {
+          "lod": "LOD1",
+          "triangles": 11236,
+          "bytes": 629284
+        },
+        {
+          "lod": "LOD2",
+          "triangles": 8714,
+          "bytes": 499564
+        }
+      ],
+      "validator": {
+        "errors": 0,
+        "warnings": 0,
+        "infos": 1,
+        "messages": []
+      },
+      "ms": 3090
+    },
+    {
+      "id": "DS_Player_Female",
+      "file": "characters/player/female/DS_Player_Female.glb",
+      "category": "player",
+      "triangles": 18786,
+      "vertices": 10460,
+      "bones": 22,
+      "materials": 9,
+      "primitives": 8,
+      "images": 3,
+      "textures": "1024x512",
+      "animations": 16,
+      "unboundVertices": 0,
+      "weightNormalisationError": 0,
+      "triangleBudget": 25000,
+      "withinBudget": true,
+      "groundY": -0.0009,
+      "heightM": 1.711,
+      "lod": [
+        {
+          "lod": "LOD0",
+          "triangles": 18786,
+          "bytes": 3263904
+        },
+        {
+          "lod": "LOD1",
+          "triangles": 11384,
+          "bytes": 637748
+        },
+        {
+          "lod": "LOD2",
+          "triangles": 8862,
+          "bytes": 508028
+        }
+      ],
+      "validator": {
+        "errors": 0,
+        "warnings": 0,
+        "infos": 1,
+        "messages": []
+      },
+      "ms": 3230
+    },
+    {
+      "id": "DS_NPC_Engineer",
+      "file": "characters/survivors/DS_NPC_Engineer.glb",
+      "category": "survivors",
+      "triangles": 11908,
+      "vertices": 6799,
+      "bones": 22,
+      "materials": 9,
+      "primitives": 8,
+      "images": 3,
+      "textures": "1024x512",
+      "animations": 16,
+      "unboundVertices": 0,
+      "weightNormalisationError": 0,
+      "triangleBudget": 15000,
+      "withinBudget": true,
+      "groundY": -0.001,
+      "heightM": 1.778,
+      "lod": [
+        {
+          "lod": "LOD0",
+          "triangles": 11908,
+          "bytes": 2907504
+        },
+        {
+          "lod": "LOD1",
+          "triangles": 8210,
+          "bytes": 470316
+        },
+        {
+          "lod": "LOD2",
+          "triangles": 7676,
+          "bytes": 443260
+        }
+      ],
+      "validator": {
+        "errors": 0,
+        "warnings": 0,
+        "infos": 1,
+        "messages": []
+      },
+      "ms": 1864
+    },
+    {
+      "id": "DS_NPC_Medic",
+      "file": "characters/survivors/DS_NPC_Medic.glb",
+      "category": "survivors",
+      "triangles": 12724,
+      "vertices": 7251,
+      "bones": 22,
+      "materials": 9,
+      "primitives": 8,
+      "images": 3,
+      "textures": "1024x512",
+      "animations": 16,
+      "unboundVertices": 0,
+      "weightNormalisationError": 0,
+      "triangleBudget": 15000,
+      "withinBudget": true,
+      "groundY": -0.0009,
+      "heightM": 1.667,
+      "lod": [
+        {
+          "lod": "LOD0",
+          "triangles": 12724,
+          "bytes": 3001716
+        },
+        {
+          "lod": "LOD1",
+          "triangles": 8890,
+          "bytes": 508216
+        },
+        {
+          "lod": "LOD2",
+          "triangles": 8336,
+          "bytes": 480108
+        }
+      ],
+      "validator": {
+        "errors": 0,
+        "warnings": 0,
+        "infos": 1,
+        "messages": []
+      },
+      "ms": 1804
+    },
+    {
+      "id": "DS_NPC_Scientist",
+      "file": "characters/survivors/DS_NPC_Scientist.glb",
+      "category": "survivors",
+      "triangles": 11552,
+      "vertices": 6547,
+      "bones": 22,
+      "materials": 9,
+      "primitives": 8,
+      "images": 3,
+      "textures": "1024x512",
+      "animations": 16,
+      "unboundVertices": 0,
+      "weightNormalisationError": 0,
+      "triangleBudget": 15000,
+      "withinBudget": true,
+      "groundY": -0.001,
+      "heightM": 1.731,
+      "lod": [
+        {
+          "lod": "LOD0",
+          "triangles": 11552,
+          "bytes": 2931460
+        },
+        {
+          "lod": "LOD1",
+          "triangles": 7896,
+          "bytes": 451540
+        },
+        {
+          "lod": "LOD2",
+          "triangles": 7358,
+          "bytes": 424288
+        }
+      ],
+      "validator": {
+        "errors": 0,
+        "warnings": 0,
+        "infos": 1,
+        "messages": []
+      },
+      "ms": 1840
+    },
+    {
+      "id": "DS_NPC_RadioOperator",
+      "file": "characters/survivors/DS_NPC_RadioOperator.glb",
+      "category": "survivors",
+      "triangles": 13248,
+      "vertices": 7595,
+      "bones": 22,
+      "materials": 9,
+      "primitives": 8,
+      "images": 3,
+      "textures": "1024x512",
+      "animations": 16,
+      "unboundVertices": 0,
+      "weightNormalisationError": 0,
+      "triangleBudget": 15000,
+      "withinBudget": true,
+      "groundY": -0.001,
+      "heightM": 1.86,
+      "lod": [
+        {
+          "lod": "LOD0",
+          "triangles": 13248,
+          "bytes": 2949560
+        },
+        {
+          "lod": "LOD1",
+          "triangles": 9526,
+          "bytes": 546348
+        },
+        {
+          "lod": "LOD2",
+          "triangles": 8988,
+          "bytes": 519092
+        }
+      ],
+      "validator": {
+        "errors": 0,
+        "warnings": 0,
+        "infos": 1,
+        "messages": []
+      },
+      "ms": 1968
+    },
+    {
+      "id": "DS_NPC_Scavenger",
+      "file": "characters/survivors/DS_NPC_Scavenger.glb",
+      "category": "survivors",
+      "triangles": 12308,
+      "vertices": 6983,
+      "bones": 22,
+      "materials": 9,
+      "primitives": 8,
+      "images": 3,
+      "textures": "1024x512",
+      "animations": 16,
+      "unboundVertices": 0,
+      "weightNormalisationError": 0,
+      "triangleBudget": 15000,
+      "withinBudget": true,
+      "groundY": -0.001,
+      "heightM": 1.738,
+      "lod": [
+        {
+          "lod": "LOD0",
+          "triangles": 12308,
+          "bytes": 2936960
+        },
+        {
+          "lod": "LOD1",
+          "triangles": 8652,
+          "bytes": 492600
+        },
+        {
+          "lod": "LOD2",
+          "triangles": 8114,
+          "bytes": 465352
+        }
+      ],
+      "validator": {
+        "errors": 0,
+        "warnings": 0,
+        "infos": 1,
+        "messages": []
+      },
+      "ms": 2140
+    },
+    {
+      "id": "DS_NPC_VeteranSurvivor",
+      "file": "characters/survivors/DS_NPC_VeteranSurvivor.glb",
+      "category": "survivors",
+      "triangles": 12192,
+      "vertices": 6931,
+      "bones": 22,
+      "materials": 9,
+      "primitives": 8,
+      "images": 3,
+      "textures": "1024x512",
+      "animations": 16,
+      "unboundVertices": 0,
+      "weightNormalisationError": 0,
+      "triangleBudget": 15000,
+      "withinBudget": true,
+      "groundY": -0.0009,
+      "heightM": 1.671,
+      "lod": [
+        {
+          "lod": "LOD0",
+          "triangles": 12192,
+          "bytes": 2882512
+        },
+        {
+          "lod": "LOD1",
+          "triangles": 8536,
+          "bytes": 487712
+        },
+        {
+          "lod": "LOD2",
+          "triangles": 7998,
+          "bytes": 460456
+        }
+      ],
+      "validator": {
+        "errors": 0,
+        "warnings": 0,
+        "infos": 1,
+        "messages": []
+      },
+      "ms": 2424
+    },
+    {
+      "id": "DS_Faction_Scout",
+      "file": "characters/factions/DS_Faction_Scout.glb",
+      "category": "factions",
+      "triangles": 12780,
+      "vertices": 7295,
+      "bones": 22,
+      "materials": 9,
+      "primitives": 8,
+      "images": 3,
+      "textures": "1024x512",
+      "animations": 16,
+      "unboundVertices": 0,
+      "weightNormalisationError": 0,
+      "triangleBudget": 16000,
+      "withinBudget": true,
+      "groundY": -0.001,
+      "heightM": 1.718,
+      "lod": [
+        {
+          "lod": "LOD0",
+          "triangles": 12780,
+          "bytes": 2928384
+        },
+        {
+          "lod": "LOD1",
+          "triangles": 9058,
+          "bytes": 518236
+        },
+        {
+          "lod": "LOD2",
+          "triangles": 8520,
+          "bytes": 490980
+        }
+      ],
+      "validator": {
+        "errors": 0,
+        "warnings": 0,
+        "infos": 1,
+        "messages": []
+      },
+      "ms": 1775
+    },
+    {
+      "id": "DS_Faction_Patrol",
+      "file": "characters/factions/DS_Faction_Patrol.glb",
+      "category": "factions",
+      "triangles": 12820,
+      "vertices": 7335,
+      "bones": 22,
+      "materials": 9,
+      "primitives": 8,
+      "images": 3,
+      "textures": "1024x512",
+      "animations": 16,
+      "unboundVertices": 0,
+      "weightNormalisationError": 0,
+      "triangleBudget": 16000,
+      "withinBudget": true,
+      "groundY": -0.001,
+      "heightM": 1.808,
+      "lod": [
+        {
+          "lod": "LOD0",
+          "triangles": 12820,
+          "bytes": 2928416
+        },
+        {
+          "lod": "LOD1",
+          "triangles": 9122,
+          "bytes": 520840
+        },
+        {
+          "lod": "LOD2",
+          "triangles": 8588,
+          "bytes": 493780
+        }
+      ],
+      "validator": {
+        "errors": 0,
+        "warnings": 0,
+        "infos": 1,
+        "messages": []
+      },
+      "ms": 1919
+    },
+    {
+      "id": "DS_Faction_Heavy",
+      "file": "characters/factions/DS_Faction_Heavy.glb",
+      "category": "factions",
+      "triangles": 12872,
+      "vertices": 7339,
+      "bones": 22,
+      "materials": 9,
+      "primitives": 8,
+      "images": 3,
+      "textures": "1024x512",
+      "animations": 16,
+      "unboundVertices": 0,
+      "weightNormalisationError": 0,
+      "triangleBudget": 16000,
+      "withinBudget": true,
+      "groundY": -0.0011,
+      "heightM": 1.928,
+      "lod": [
+        {
+          "lod": "LOD0",
+          "triangles": 12872,
+          "bytes": 2889292
+        },
+        {
+          "lod": "LOD1",
+          "triangles": 9222,
+          "bytes": 524744
+        },
+        {
+          "lod": "LOD2",
+          "triangles": 8688,
+          "bytes": 497680
+        }
+      ],
+      "validator": {
+        "errors": 0,
+        "warnings": 0,
+        "infos": 1,
+        "messages": []
+      },
+      "ms": 2001
+    },
+    {
+      "id": "DS_Faction_Leader",
+      "file": "characters/factions/DS_Faction_Leader.glb",
+      "category": "factions",
+      "triangles": 13116,
+      "vertices": 7485,
+      "bones": 22,
+      "materials": 9,
+      "primitives": 8,
+      "images": 3,
+      "textures": "1024x512",
+      "animations": 16,
+      "unboundVertices": 0,
+      "weightNormalisationError": 0,
+      "triangleBudget": 16000,
+      "withinBudget": true,
+      "groundY": -0.001,
+      "heightM": 1.797,
+      "lod": [
+        {
+          "lod": "LOD0",
+          "triangles": 13116,
+          "bytes": 2958872
+        },
+        {
+          "lod": "LOD1",
+          "triangles": 9282,
+          "bytes": 530240
+        },
+        {
+          "lod": "LOD2",
+          "triangles": 8728,
+          "bytes": 502132
+        }
+      ],
+      "validator": {
+        "errors": 0,
+        "warnings": 0,
+        "infos": 1,
+        "messages": []
+      },
+      "ms": 1818
+    },
+    {
+      "id": "DS_Infected_Drifter",
+      "file": "characters/infected/DS_Infected_Drifter.glb",
+      "category": "infected",
+      "triangles": 11168,
+      "vertices": 6311,
+      "bones": 22,
+      "materials": 9,
+      "primitives": 8,
+      "images": 3,
+      "textures": "1024x512",
+      "animations": 10,
+      "unboundVertices": 0,
+      "weightNormalisationError": 0,
+      "triangleBudget": 18000,
+      "withinBudget": true,
+      "groundY": -0.001,
+      "heightM": 1.777,
+      "lod": [
+        {
+          "lod": "LOD0",
+          "triangles": 11168,
+          "bytes": 2840248
+        },
+        {
+          "lod": "LOD1",
+          "triangles": 7560,
+          "bytes": 432744
+        },
+        {
+          "lod": "LOD2",
+          "triangles": 7022,
+          "bytes": 405492
+        }
+      ],
+      "validator": {
+        "errors": 0,
+        "warnings": 0,
+        "infos": 1,
+        "messages": []
+      },
+      "ms": 2868
+    },
+    {
+      "id": "DS_Infected_Runner",
+      "file": "characters/infected/DS_Infected_Runner.glb",
+      "category": "infected",
+      "triangles": 11168,
+      "vertices": 6311,
+      "bones": 22,
+      "materials": 9,
+      "primitives": 8,
+      "images": 3,
+      "textures": "1024x512",
+      "animations": 10,
+      "unboundVertices": 0,
+      "weightNormalisationError": 0,
+      "triangleBudget": 18000,
+      "withinBudget": true,
+      "groundY": -0.001,
+      "heightM": 1.746,
+      "lod": [
+        {
+          "lod": "LOD0",
+          "triangles": 11168,
+          "bytes": 2799972
+        },
+        {
+          "lod": "LOD1",
+          "triangles": 7560,
+          "bytes": 432716
+        },
+        {
+          "lod": "LOD2",
+          "triangles": 7022,
+          "bytes": 405464
+        }
+      ],
+      "validator": {
+        "errors": 0,
+        "warnings": 0,
+        "infos": 1,
+        "messages": []
+      },
+      "ms": 2079
+    },
+    {
+      "id": "DS_Infected_Crawler",
+      "file": "characters/infected/DS_Infected_Crawler.glb",
+      "category": "infected",
+      "triangles": 11518,
+      "vertices": 6521,
+      "bones": 22,
+      "materials": 9,
+      "primitives": 9,
+      "images": 3,
+      "textures": "1024x512",
+      "animations": 10,
+      "unboundVertices": 0,
+      "weightNormalisationError": 0,
+      "triangleBudget": 18000,
+      "withinBudget": true,
+      "groundY": -0.0009,
+      "heightM": 1.576,
+      "lod": [
+        {
+          "lod": "LOD0",
+          "triangles": 11518,
+          "bytes": 2855592
+        },
+        {
+          "lod": "LOD1",
+          "triangles": 7910,
+          "bytes": 453836
+        },
+        {
+          "lod": "LOD2",
+          "triangles": 7372,
+          "bytes": 426584
+        }
+      ],
+      "validator": {
+        "errors": 0,
+        "warnings": 0,
+        "infos": 0,
+        "messages": []
+      },
+      "ms": 1940
+    },
+    {
+      "id": "DS_Infected_Brute",
+      "file": "characters/infected/DS_Infected_Brute.glb",
+      "category": "infected",
+      "triangles": 11430,
+      "vertices": 6489,
+      "bones": 22,
+      "materials": 9,
+      "primitives": 9,
+      "images": 3,
+      "textures": "1024x512",
+      "animations": 10,
+      "unboundVertices": 0,
+      "weightNormalisationError": 0,
+      "triangleBudget": 18000,
+      "withinBudget": true,
+      "groundY": -0.0011,
+      "heightM": 2.012,
+      "lod": [
+        {
+          "lod": "LOD0",
+          "triangles": 11430,
+          "bytes": 2828968
+        },
+        {
+          "lod": "LOD1",
+          "triangles": 7846,
+          "bytes": 449492
+        },
+        {
+          "lod": "LOD2",
+          "triangles": 7312,
+          "bytes": 422428
+        }
+      ],
+      "validator": {
+        "errors": 0,
+        "warnings": 0,
+        "infos": 0,
+        "messages": []
+      },
+      "ms": 1928
+    },
+    {
+      "id": "DS_Infected_Stalker",
+      "file": "characters/infected/DS_Infected_Stalker.glb",
+      "category": "infected",
+      "triangles": 11072,
+      "vertices": 6251,
+      "bones": 22,
+      "materials": 9,
+      "primitives": 8,
+      "images": 3,
+      "textures": "1024x512",
+      "animations": 10,
+      "unboundVertices": 0,
+      "weightNormalisationError": 0,
+      "triangleBudget": 18000,
+      "withinBudget": true,
+      "groundY": -0.0011,
+      "heightM": 1.933,
+      "lod": [
+        {
+          "lod": "LOD0",
+          "triangles": 11072,
+          "bytes": 2774292
+        },
+        {
+          "lod": "LOD1",
+          "triangles": 7464,
+          "bytes": 427140
+        },
+        {
+          "lod": "LOD2",
+          "triangles": 6926,
+          "bytes": 399884
+        }
+      ],
+      "validator": {
+        "errors": 0,
+        "warnings": 0,
+        "infos": 1,
+        "messages": []
+      },
+      "ms": 1745
+    },
+    {
+      "id": "DS_Infected_Overgrown",
+      "file": "characters/infected/DS_Infected_Overgrown.glb",
+      "category": "infected",
+      "triangles": 11588,
+      "vertices": 6563,
+      "bones": 22,
+      "materials": 9,
+      "primitives": 9,
+      "images": 3,
+      "textures": "1024x512",
+      "animations": 10,
+      "unboundVertices": 0,
+      "weightNormalisationError": 0,
+      "triangleBudget": 18000,
+      "withinBudget": true,
+      "groundY": -0.001,
+      "heightM": 1.818,
+      "lod": [
+        {
+          "lod": "LOD0",
+          "triangles": 11588,
+          "bytes": 2941920
+        },
+        {
+          "lod": "LOD1",
+          "triangles": 7980,
+          "bytes": 457820
+        },
+        {
+          "lod": "LOD2",
+          "triangles": 7442,
+          "bytes": 430568
+        }
+      ],
+      "validator": {
+        "errors": 0,
+        "warnings": 0,
+        "infos": 0,
+        "messages": []
+      },
+      "ms": 3041
+    },
+    {
+      "id": "DS_Animal_Dog",
+      "file": "characters/animals/DS_Animal_Dog.glb",
+      "category": "animals",
+      "triangles": 8576,
+      "vertices": 4664,
+      "bones": 21,
+      "materials": 3,
+      "primitives": 3,
+      "images": 3,
+      "textures": "512x256",
+      "animations": 6,
+      "unboundVertices": 0,
+      "weightNormalisationError": 0,
+      "triangleBudget": 12000,
+      "withinBudget": true,
+      "groundY": 0,
+      "heightM": 0.734,
+      "lod": [
+        {
+          "lod": "LOD0",
+          "triangles": 8576,
+          "bytes": 966820
+        },
+        {
+          "lod": "LOD1",
+          "triangles": 3828,
+          "bytes": 214268
+        },
+        {
+          "lod": "LOD2",
+          "triangles": 2076,
+          "bytes": 123348
+        }
+      ],
+      "validator": {
+        "errors": 0,
+        "warnings": 0,
+        "infos": 0,
+        "messages": []
+      },
+      "ms": 604
+    },
+    {
+      "id": "DS_Animal_Deer",
+      "file": "characters/animals/DS_Animal_Deer.glb",
+      "category": "animals",
+      "triangles": 8884,
+      "vertices": 4858,
+      "bones": 21,
+      "materials": 3,
+      "primitives": 3,
+      "images": 3,
+      "textures": "512x256",
+      "animations": 6,
+      "unboundVertices": 0,
+      "weightNormalisationError": 0,
+      "triangleBudget": 12000,
+      "withinBudget": true,
+      "groundY": 0,
+      "heightM": 1.145,
+      "lod": [
+        {
+          "lod": "LOD0",
+          "triangles": 8884,
+          "bytes": 984160
+        },
+        {
+          "lod": "LOD1",
+          "triangles": 4136,
+          "bytes": 232420
+        },
+        {
+          "lod": "LOD2",
+          "triangles": 2384,
+          "bytes": 141484
+        }
+      ],
+      "validator": {
+        "errors": 0,
+        "warnings": 0,
+        "infos": 0,
+        "messages": []
+      },
+      "ms": 487
+    },
+    {
+      "id": "DS_Animal_Crow",
+      "file": "characters/animals/DS_Animal_Crow.glb",
+      "category": "animals",
+      "triangles": 7976,
+      "vertices": 4489,
+      "bones": 18,
+      "materials": 3,
+      "primitives": 3,
+      "images": 3,
+      "textures": "512x256",
+      "animations": 6,
+      "unboundVertices": 0,
+      "weightNormalisationError": 0,
+      "triangleBudget": 12000,
+      "withinBudget": true,
+      "groundY": 0.0011,
+      "heightM": 0.222,
+      "lod": [
+        {
+          "lod": "LOD0",
+          "triangles": 7976,
+          "bytes": 904600
+        },
+        {
+          "lod": "LOD1",
+          "triangles": 3747,
+          "bytes": 215656
+        },
+        {
+          "lod": "LOD2",
+          "triangles": 1821,
+          "bytes": 113184
+        }
+      ],
+      "validator": {
+        "errors": 0,
+        "warnings": 0,
+        "infos": 0,
+        "messages": []
+      },
+      "ms": 489
+    },
+    {
+      "id": "DS_Animal_Rat",
+      "file": "characters/animals/DS_Animal_Rat.glb",
+      "category": "animals",
+      "triangles": 8524,
+      "vertices": 4636,
+      "bones": 21,
+      "materials": 3,
+      "primitives": 3,
+      "images": 3,
+      "textures": "512x256",
+      "animations": 6,
+      "unboundVertices": 0,
+      "weightNormalisationError": 0,
+      "triangleBudget": 12000,
+      "withinBudget": true,
+      "groundY": 0,
+      "heightM": 0.355,
+      "lod": [
+        {
+          "lod": "LOD0",
+          "triangles": 8524,
+          "bytes": 961296
+        },
+        {
+          "lod": "LOD1",
+          "triangles": 3776,
+          "bytes": 211592
+        },
+        {
+          "lod": "LOD2",
+          "triangles": 2024,
+          "bytes": 120672
+        }
+      ],
+      "validator": {
+        "errors": 0,
+        "warnings": 0,
+        "infos": 0,
+        "messages": []
+      },
+      "ms": 594
+    },
+    {
+      "id": "DS_Animal_Fox",
+      "file": "characters/animals/DS_Animal_Fox.glb",
+      "category": "animals",
+      "triangles": 8524,
+      "vertices": 4636,
+      "bones": 21,
+      "materials": 3,
+      "primitives": 3,
+      "images": 3,
+      "textures": "512x256",
+      "animations": 6,
+      "unboundVertices": 0,
+      "weightNormalisationError": 0,
+      "triangleBudget": 12000,
+      "withinBudget": true,
+      "groundY": 0,
+      "heightM": 0.665,
+      "lod": [
+        {
+          "lod": "LOD0",
+          "triangles": 8524,
+          "bytes": 971172
+        },
+        {
+          "lod": "LOD1",
+          "triangles": 3776,
+          "bytes": 211600
+        },
+        {
+          "lod": "LOD2",
+          "triangles": 2024,
+          "bytes": 120672
+        }
+      ],
+      "validator": {
+        "errors": 0,
+        "warnings": 0,
+        "infos": 0,
+        "messages": []
+      },
+      "ms": 445
+    }
+  ]
+}

@@ -1,0 +1,320 @@
+[gd_scene load_steps=36 format=3]
+
+[ext_resource type="Script" path="res://world/main.gd" id="1_world"]
+[ext_resource type="PackedScene" path="res://player/player.tscn" id="2_player"]
+[ext_resource type="Script" path="res://world/environments/district_builder.gd" id="3_district"]
+[ext_resource type="PackedScene" path="res://UI/hud/dev_hud.tscn" id="4_hud"]
+[ext_resource type="Shader" path="res://shaders/ground.gdshader" id="5_ground"]
+[ext_resource type="Script" path="res://drone/drone_system.gd" id="6_drone_system"]
+[ext_resource type="PackedScene" path="res://drone/scout_drone.tscn" id="7_drone"]
+[ext_resource type="PackedScene" path="res://drone/scanning/scan_target.tscn" id="8_scan_target"]
+[ext_resource type="PackedScene" path="res://UI/hud/game_hud.tscn" id="9_game_hud"]
+[ext_resource type="PackedScene" path="res://systems/interactions/data_terminal.tscn" id="10_terminal"]
+[ext_resource type="PackedScene" path="res://systems/interactions/powered_light.tscn" id="11_light"]
+[ext_resource type="Script" path="res://world/weather/weather_system.gd" id="12_weather"]
+[ext_resource type="Script" path="res://world/audio/world_audio.gd" id="13_world_audio"]
+[ext_resource type="Script" path="res://world/props/streetlight_bank.gd" id="14_streetlights"]
+[ext_resource type="Script" path="res://world/enemies/encounter.gd" id="15_encounter"]
+[ext_resource type="PackedScene" path="res://world/props/medkit_pickup.tscn" id="16_medkit"]
+[ext_resource type="Script" path="res://world/ambient/ambient_population.gd" id="17_ambient"]
+[ext_resource type="PackedScene" path="res://enemies/infected/variants/infected_runner.tscn" id="18_runner"]
+[ext_resource type="PackedScene" path="res://enemies/infected/variants/infected_brute.tscn" id="19_brute"]
+[ext_resource type="PackedScene" path="res://enemies/infected/variants/infected_stalker.tscn" id="20_stalker"]
+[ext_resource type="PackedScene" path="res://enemies/infected/variants/infected_shambler_patient.tscn" id="21_shambler"]
+[ext_resource type="PackedScene" path="res://enemies/infected/variants/infected_hound_black.tscn" id="22_hound"]
+[ext_resource type="PackedScene" path="res://enemies/infected/variants/infected_overgrown.tscn" id="23_overgrown"]
+[ext_resource type="PackedScene" path="res://enemies/infected/variants/infected_crawler.tscn" id="24_crawler"]
+[ext_resource type="PackedScene" path="res://enemies/infected/variants/infected_shambler_worker.tscn" id="25_worker"]
+[ext_resource type="PackedScene" path="res://enemies/infected/variants/infected_hound_flayed.tscn" id="26_flayed"]
+[ext_resource type="Script" path="res://world/props/perimeter_wall.gd" id="27_perimeter"]
+[ext_resource type="PackedScene" path="res://assets/architecture/MOD_WALL_STRAIGHT_01.glb" id="28_wall_panel"]
+[ext_resource type="PackedScene" path="res://assets/architecture/MOD_PILLAR_CONCRETE_01.glb" id="29_wall_pillar"]
+[ext_resource type="PackedScene" path="res://world/props/armoury.tscn" id="30_armoury"]
+[ext_resource type="PackedScene" path="res://world/props/field_clinic.tscn" id="31_clinic"]
+[ext_resource type="PackedScene" path="res://world/props/weapon_pickup.tscn" id="32_weapon_pickup"]
+[ext_resource type="Script" path="res://world/props/ground_plane.gd" id="33_ground_plane"]
+[ext_resource type="PackedScene" path="res://world/props/cistern.tscn" id="34_cistern"]
+[ext_resource type="PackedScene" path="res://enemies/infected/variants/infected_cistern_woman.tscn" id="35_cistern_woman"]
+[ext_resource type="PackedScene" path="res://systems/interactions/signal_terminal/signal_terminal.tscn" id="36_signal_terminal"]
+
+[sub_resource type="ProceduralSkyMaterial" id="sky_material"]
+sky_top_color = Color(0.10, 0.14, 0.20, 1)
+sky_horizon_color = Color(0.35, 0.40, 0.45, 1)
+sky_curve = 0.15
+ground_bottom_color = Color(0.15, 0.18, 0.22, 1)
+ground_horizon_color = Color(0.30, 0.35, 0.40, 1)
+sun_angle_max = 20.0
+sun_curve = 0.10
+energy_multiplier = 1.3
+
+[sub_resource type="Sky" id="sky"]
+sky_material = SubResource("sky_material")
+
+[sub_resource type="Environment" id="environment"]
+background_mode = 2
+sky = SubResource("sky")
+ambient_light_source = 3
+ambient_light_energy = 0.55
+tonemap_mode = 3
+tonemap_exposure = 1.0
+tonemap_white = 5.0
+glow_enabled = true
+glow_intensity = 0.7
+glow_bloom = 0.08
+glow_hdr_threshold = 0.9
+glow_blend_mode = 2
+fog_enabled = true
+fog_light_color = Color(0.40, 0.45, 0.50, 1)
+fog_light_energy = 1.2
+fog_density = 0.0035
+fog_sky_affect = 0.6
+fog_aerial_perspective = 0.5
+adjustment_enabled = true
+adjustment_brightness = 1.02
+adjustment_contrast = 1.15
+adjustment_saturation = 0.88
+ssao_enabled = true
+ssao_radius = 1.8
+ssao_intensity = 0.85
+ssao_blur = 2
+
+[sub_resource type="ShaderMaterial" id="mat_ground"]
+shader = ExtResource("5_ground")
+
+[node name="Main" type="Node3D"]
+script = ExtResource("1_world")
+player_path = NodePath("Player")
+spawn_path = NodePath("PlayerSpawn")
+dev_hud_path = NodePath("DevHUD")
+weather_path = NodePath("Weather")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("environment")
+
+[node name="Sun" type="DirectionalLight3D" parent="."]
+transform = Transform3D(-0.8192, 0, 0.5736, 0.3688, 0.766, 0.5268, -0.4394, 0.643, -0.6275, 0, 30, 0)
+light_color = Color(1, 0.941, 0.851, 1)
+light_energy = 1.02
+light_angular_distance = 0.5
+shadow_enabled = true
+shadow_bias = 0.04
+shadow_normal_bias = 1.4
+shadow_blur = 1.3
+directional_shadow_max_distance = 85.0
+
+[node name="FillLight" type="DirectionalLight3D" parent="."]
+transform = Transform3D(-0.7374, 0, -0.6755, -0.3239, 0.8776, 0.3535, 0.5928, 0.4794, -0.6472, 0, 20, 0)
+light_color = Color(0.55, 0.647, 0.78, 1)
+light_energy = 0.28
+shadow_enabled = false
+sky_mode = 1
+
+[node name="Ground" type="StaticBody3D" parent="."]
+script = ExtResource("33_ground_plane")
+plane_size = Vector2(2000, 2000)
+material = SubResource("mat_ground")
+hole_center = Vector2(-54.85, 12.05)
+hole_size = Vector2(2.7, 4.1)
+thickness = 0.4
+
+[node name="Perimeter" type="Node3D" parent="."]
+script = ExtResource("27_perimeter")
+half_extent = 145.0
+panel_scene = ExtResource("28_wall_panel")
+pillar_scene = ExtResource("29_wall_pillar")
+
+[node name="District" type="Node3D" parent="."]
+script = ExtResource("3_district")
+layout_path = "res://world/environments/layouts/district_01.json"
+
+[node name="LibraryDistrict" type="Node3D" parent="."]
+script = ExtResource("3_district")
+layout_path = "res://world/environments/layouts/district_library.json"
+
+[node name="Armoury" parent="." instance=ExtResource("30_armoury")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -105, 0, -95)
+
+[node name="FieldClinic" parent="." instance=ExtResource("31_clinic")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -30, 0, -115)
+
+[node name="Cistern" parent="." instance=ExtResource("34_cistern")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -48, 0, 24)
+
+[node name="WeaponPickupShotgun" parent="." instance=ExtResource("32_weapon_pickup")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -111, 0, -94.5)
+weapon_id = &"pump_shotgun"
+
+[node name="WeaponPickupSmg" parent="." instance=ExtResource("32_weapon_pickup")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -101.5, 0, -94.5)
+weapon_id = &"compact_smg"
+
+[node name="WeaponPickupRevolver" parent="." instance=ExtResource("32_weapon_pickup")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -111, 0, -99)
+weapon_id = &"revolver"
+
+[node name="WeaponPickupRifle" parent="." instance=ExtResource("32_weapon_pickup")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -101.5, 0, -99)
+weapon_id = &"bolt_rifle"
+
+[node name="PlayerSpawn" type="Marker3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.15, 58)
+
+[node name="Player" parent="." instance=ExtResource("2_player")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.15, 58)
+
+[node name="GameHUD" parent="." instance=ExtResource("9_game_hud")]
+
+[node name="DevHUD" parent="." instance=ExtResource("4_hud")]
+
+[node name="Encounter" type="Node3D" parent="."]
+script = ExtResource("15_encounter")
+spawn_center = Vector3(0, 0, 0)
+spawn_radius = 14.0
+wave_size = 6
+variant_scenes = [ExtResource("24_crawler"), ExtResource("25_worker"), ExtResource("26_flayed"), ExtResource("18_runner"), ExtResource("23_overgrown")]
+
+[node name="SouthYardEncounter" type="Node3D" parent="."]
+script = ExtResource("15_encounter")
+spawn_center = Vector3(86, 0, 116)
+spawn_radius = 11.0
+wave_size = 5
+variant_scenes = [ExtResource("19_brute"), ExtResource("20_stalker"), ExtResource("21_shambler"), ExtResource("22_hound")]
+
+[node name="CisternEncounter" type="Node3D" parent="."]
+script = ExtResource("15_encounter")
+spawn_center = Vector3(-53, -3, 17)
+spawn_radius = 3.5
+wave_size = 3
+variant_scenes = [ExtResource("35_cistern_woman"), ExtResource("21_shambler"), ExtResource("26_flayed")]
+
+[node name="Ambient" type="Node3D" parent="."]
+script = ExtResource("17_ambient")
+
+[node name="MedkitDock" parent="." instance=ExtResource("16_medkit")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.5, 0, 51.5)
+
+[node name="MedkitRelay" parent="." instance=ExtResource("16_medkit")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.5, 0, -62)
+
+[node name="MedkitFactory" parent="." instance=ExtResource("16_medkit")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -80, 0, 25)
+
+[node name="MedkitSouthYard" parent="." instance=ExtResource("16_medkit")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 74, 0, 108)
+
+[node name="SouthYardSign" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 58.5, 2.8, 98.5)
+billboard = 1
+modulate = Color(1, 0.72, 0.32, 1)
+outline_modulate = Color(0.08, 0.05, 0.02, 1)
+text = "SOUTH YARD  //  QUARANTINE"
+font_size = 96
+pixel_size = 0.006
+
+[node name="DroneDockMarker" type="Marker3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.6, 0.62, 53.2)
+
+[node name="DockTerminal" parent="." instance=ExtResource("10_terminal")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.4, 0, 54.2)
+terminal_id = "dock_terminal"
+log_title = "EVACUATION NOTICE"
+log_body = "02:14. District feed lost across all sectors. Relay shed 07 is the last node on the closed loop; its keypad is still on the old maintenance code.
+
+Keypad code: 4-4-1-7.
+
+The feeder map is stamped on the substation breaker. The transformer pen was sealed after the evacuation, so the scout has to go in and scan it. Bring the map back before touching the relay cabinet."
+sets_flags = PackedStringArray("shed_code_known")
+hold_seconds = 1.0
+prompt_text = "READ DOCK TERMINAL"
+
+[node name="DockPowerLight" parent="." instance=ExtResource("11_light")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.6, 5.72, 46.9)
+omni_range = 14.0
+on_energy = 1.35
+
+[node name="ScanTargets" type="Node3D" parent="."]
+
+[node name="PadRelay" parent="ScanTargets" instance=ExtResource("8_scan_target")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.6, 1.2, 53)
+title = "PAD RELAY"
+detail = "A dockside relay is still repeating the old evacuation tone. The charge cradle answers to it."
+signal_code = "DS-01"
+
+[node name="SubstationBreaker" parent="ScanTargets" instance=ExtResource("8_scan_target")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 0.4, -86)
+title = "SUBSTATION BREAKER"
+detail = "Breaker 4 is still closed inside a sealed transformer pen. Whoever cut the district feed left the substation on standby."
+signal_code = "DS-07"
+progress_flags = PackedStringArray("feeder_map")
+progress_log_title = "FEEDER MAP"
+progress_log_body = "Closed-loop feeder 07 trips in order 3 Ã¢â€ â€™ 1 Ã¢â€ â€™ 4 Ã¢â€ â€™ 2. Reset it from the relay cabinet on the south wall of relay shed 07, off the main road.
+
+The drone logged the plate without opening the pen."
+
+[node name="TowerTransmitter" parent="ScanTargets" instance=ExtResource("8_scan_target")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 48, 1.8, -89)
+title = "TOWER TRANSMITTER"
+detail = "The radio tower is broadcasting on a dead carrier. A voice underneath repeats the same six numbers."
+signal_code = "DS-13"
+
+[node name="ContainerManifest" parent="ScanTargets" instance=ExtResource("8_scan_target")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 44, 3.4, 12)
+title = "CONTAINER MANIFEST"
+detail = "A cargo manifest sealed on top of the container. The shipment never entered the district log."
+signal_code = "DS-04"
+
+[node name="SignalTerminalArmoury" parent="." instance=ExtResource("36_signal_terminal")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 45.2, 8.0, -12.3)
+sector_id = &"armoury_comms"
+log_id = &"armoury_comms_log"
+
+[node name="SignalTerminalClinic" parent="." instance=ExtResource("36_signal_terminal")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -78.5, 4.0, 34.1)
+sector_id = &"clinic_basement"
+log_id = &"clinic_basement_log"
+
+[node name="SignalTerminalCistern" parent="." instance=ExtResource("36_signal_terminal")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.0, -6.0, -156.0)
+sector_id = &"cistern_pump"
+log_id = &"cistern_pump_log"
+
+[node name="SignalTerminalVillage" parent="." instance=ExtResource("36_signal_terminal")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -134.0, 18.0, 89.0)
+sector_id = &"village_bell"
+log_id = &"village_bell_log"
+
+[node name="SignalTerminalFuel" parent="." instance=ExtResource("36_signal_terminal")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 210.0, 5.0, -45.0)
+sector_id = &"fuel_depot_manifest"
+log_id = &"fuel_depot_manifest_log"
+
+[node name="Drone" parent="." instance=ExtResource("7_drone")]
+visible = false
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 50)
+
+[node name="DroneSystem" type="Node3D" parent="."]
+script = ExtResource("6_drone_system")
+player_path = NodePath("../Player")
+drone_path = NodePath("../Drone")
+dock_path = NodePath("../DroneDockMarker")
+hud_path = NodePath("../GameHUD")
+player_camera_path = NodePath("../Player/CameraRig/SpringArm/Camera")
+
+[node name="Weather" type="Node3D" parent="."]
+script = ExtResource("12_weather")
+environment_path = NodePath("../WorldEnvironment")
+sun_path = NodePath("../Sun")
+fill_path = NodePath("../FillLight")
+camera_path = NodePath("../Player/CameraRig/SpringArm/Camera")
+
+[node name="WorldAudio" type="Node" parent="."]
+script = ExtResource("13_world_audio")
+weather_path = NodePath("../Weather")
+player_path = NodePath("../Player")
+
+[node name="StreetLights" type="Node3D" parent="."]
+script = ExtResource("14_streetlights")
+district_path = NodePath("../District")
+
+
+

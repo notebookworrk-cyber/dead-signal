@@ -1,0 +1,105 @@
+{
+  "id": "DS_NPC_Scientist",
+  "size": [
+    1024,
+    512
+  ],
+  "layout": "4x2 cells: skin, hair, eye, jacket, trousers, leather, canvas, metal",
+  "regions": {
+    "skin": [
+      0,
+      0.5,
+      0.25,
+      0.5
+    ],
+    "hair": [
+      0.25,
+      0.5,
+      0.25,
+      0.5
+    ],
+    "eye": [
+      0.5,
+      0.5,
+      0.25,
+      0.5
+    ],
+    "jacket": [
+      0.75,
+      0.5,
+      0.25,
+      0.5
+    ],
+    "trousers": [
+      0,
+      0,
+      0.25,
+      0.5
+    ],
+    "leather": [
+      0.25,
+      0,
+      0.25,
+      0.5
+    ],
+    "canvas": [
+      0.5,
+      0,
+      0.25,
+      0.5
+    ],
+    "metal": [
+      0.75,
+      0,
+      0.25,
+      0.5
+    ]
+  },
+  "averageColor": {
+    "skin": [
+      189,
+      158,
+      140
+    ],
+    "hair": [
+      168,
+      166,
+      160
+    ],
+    "eye": [
+      199,
+      193,
+      186
+    ],
+    "jacket": [
+      157,
+      158,
+      151
+    ],
+    "trousers": [
+      60,
+      62,
+      65
+    ],
+    "leather": [
+      75,
+      58,
+      44
+    ],
+    "canvas": [
+      140,
+      135,
+      122
+    ],
+    "metal": [
+      131,
+      135,
+      137
+    ]
+  },
+  "files": {
+    "basecolor": "DS_NPC_Scientist_BaseColor.png",
+    "normal": "DS_NPC_Scientist_Normal.png",
+    "orm": "DS_NPC_Scientist_ORM.png"
+  }
+}

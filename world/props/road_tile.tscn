@@ -1,0 +1,35 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="Shader" path="res://shaders/ground.gdshader" id="1_ground"]
+
+[sub_resource type="ShaderMaterial" id="mat_asphalt"]
+shader = ExtResource("1_ground")
+shader_parameter/asphalt_color = Color(0.086, 0.089, 0.09, 1)
+shader_parameter/dirt_color = Color(0.105, 0.104, 0.098, 1)
+shader_parameter/moss_color = Color(0.075, 0.085, 0.072, 1)
+shader_parameter/noise_scale = 0.35
+shader_parameter/detail_scale = 2.4
+
+[sub_resource type="PlaneMesh" id="mesh_surface"]
+material = SubResource("mat_asphalt")
+size = Vector2(8, 8)
+
+[sub_resource type="StandardMaterial3D" id="mat_paint"]
+albedo_color = Color(0.52, 0.517, 0.48, 1)
+roughness = 0.9
+metallic_specular = 0.15
+
+[sub_resource type="PlaneMesh" id="mesh_dash"]
+material = SubResource("mat_paint")
+size = Vector2(0.17, 2.8)
+
+[node name="RoadTile" type="Node3D"]
+
+[node name="Surface" type="MeshInstance3D" parent="."]
+cast_shadow = 0
+mesh = SubResource("mesh_surface")
+
+[node name="Dash" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.006, 0)
+cast_shadow = 0
+mesh = SubResource("mesh_dash")

@@ -1,0 +1,23 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://world/props/industrial_hall.gd" id="1_hall"]
+
+[node name="FactoryHall" type="Node3D"]
+script = ExtResource("1_hall")
+hall_width = 24.0
+hall_depth = 16.0
+hall_height = 6.0
+hall_group = &"factory_floor"
+sign_text = "FACTORY FLOOR"
+open_prompt = "OPEN FACTORY FLOOR"
+locked_prompt = "SEALED — DISTRICT POWER REQUIRED"
+open_message = "FACTORY FLOOR UNLOCKED"
+closed_message = "FACTORY FLOOR SEALED"
+terminal_id = "factory_floor_terminal"
+log_title = "FACTORY FLOOR LOG"
+log_body = "Shift 3 ran the line until the feeders tripped, then the standby bus carried the presses for six hours. Nobody came back for the night crew.
+
+Maintenance note, scratched into the bezel: the annex sump is still under load. Once the relay shed closes the loop, bring the pump annex online before anyone walks the lower gallery.
+
+Bay 3 manifest never left the warehouse terminal. Start there."
+log_flag = "factory_floor_log"

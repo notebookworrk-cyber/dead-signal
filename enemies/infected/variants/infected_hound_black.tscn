@@ -1,0 +1,39 @@
+[gd_scene load_steps=6 format=3]
+
+[ext_resource type="Script" path="res://enemies/infected/infected.gd" id="1_infected"]
+[ext_resource type="Script" path="res://enemies/infected/infected_model.gd" id="2_model"]
+[ext_resource type="PackedScene" path="res://assets/characters/infected/psx_monsters/hound_black.glb" id="3_character"]
+[ext_resource type="Script" path="res://systems/combat/health.gd" id="4_health"]
+
+[sub_resource type="CapsuleShape3D" id="shape_capsule"]
+radius = 0.45
+height = 1.1
+
+[node name="InfectedHoundBlack" type="CharacterBody3D" groups=["infected"]]
+collision_layer = 128
+collision_mask = 3
+floor_snap_length = 0.4
+script = ExtResource("1_infected")
+archetype = "hound_black"
+walk_speed = 1.4
+chase_speed = 5
+acceleration = 13
+turn_speed = 13
+sight_range = 26
+attack_range = 1.8
+attack_damage = 8
+attack_cooldown = 1
+
+[node name="Collision" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.55, 0)
+shape = SubResource("shape_capsule")
+
+[node name="Model" type="Node3D" parent="."]
+script = ExtResource("2_model")
+
+[node name="Character" parent="Model" instance=ExtResource("3_character")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
+
+[node name="Health" type="Node" parent="."]
+script = ExtResource("4_health")
+max_health = 65

@@ -1,0 +1,4802 @@
+{
+  "res://assets/architecture/architecture/MOD_AC_UNIT_01.glb": {
+    "origin": [
+      -0.449999988079071,
+      0.0,
+      -0.239999994635582
+    ],
+    "size": [
+      0.899999976158142,
+      0.730000019073486,
+      0.535000026226044
+    ]
+  },
+  "res://assets/architecture/architecture/MOD_BALCONY_01.glb": {
+    "origin": [
+      -2.01250004768372,
+      -0.239999994635582,
+      -0.800000011920929
+    ],
+    "size": [
+      4.02500009536743,
+      1.32000005245209,
+      1.61000001430511
+    ]
+  },
+  "res://assets/architecture/architecture/MOD_BEAM_01.glb": {
+    "origin": [
+      -2.0,
+      -0.189999997615814,
+      -0.109999999403954
+    ],
+    "size": [
+      4.0,
+      0.379999995231628,
+      0.219999998807907
+    ]
+  },
+  "res://assets/architecture/architecture/MOD_CEILING_01.glb": {
+    "origin": [
+      -2.0,
+      -0.119999997317791,
+      -2.0
+    ],
+    "size": [
+      4.0,
+      0.119999997317791,
+      4.0
+    ]
+  },
+  "res://assets/architecture/architecture/MOD_DOORFRAME_01.glb": {
+    "origin": [
+      -0.569999992847443,
+      -0.0299999993294477,
+      -0.115000002086163
+    ],
+    "size": [
+      1.13999998569489,
+      2.20000004768372,
+      0.230000004172325
+    ]
+  },
+  "res://assets/architecture/architecture/MOD_DRAIN_PIPE_01.glb": {
+    "origin": [
+      -0.0549999997019768,
+      0.0,
+      -0.0549999997019768
+    ],
+    "size": [
+      0.109999999403954,
+      3.0,
+      0.109999999403954
+    ]
+  },
+  "res://assets/architecture/architecture/MOD_ELECTRIC_BOX_01.glb": {
+    "origin": [
+      -0.219999998807907,
+      0.0,
+      0.0
+    ],
+    "size": [
+      0.439999997615814,
+      1.80999994277954,
+      0.219999998807907
+    ]
+  },
+  "res://assets/architecture/architecture/MOD_FACADE_01.glb": {
+    "origin": [
+      -2.0,
+      0.0,
+      -0.150000005960464
+    ],
+    "size": [
+      4.0,
+      3.0,
+      0.379999995231628
+    ]
+  },
+  "res://assets/architecture/architecture/MOD_FIRE_ESCAPE_01.glb": {
+    "origin": [
+      -1.3125,
+      0.0,
+      -0.649999976158142
+    ],
+    "size": [
+      2.625,
+      3.10999989509583,
+      1.29999995231628
+    ]
+  },
+  "res://assets/architecture/architecture/MOD_FLOOR_4x4_01.glb": {
+    "origin": [
+      -2.0,
+      -0.300000011920929,
+      -2.0
+    ],
+    "size": [
+      4.0,
+      0.314999997615814,
+      4.0
+    ]
+  },
+  "res://assets/architecture/architecture/MOD_FOUNDATION_01.glb": {
+    "origin": [
+      -2.0,
+      -0.600000023841858,
+      -2.0
+    ],
+    "size": [
+      4.0,
+      0.600000023841858,
+      4.0
+    ]
+  },
+  "res://assets/architecture/architecture/MOD_LADDER_01.glb": {
+    "origin": [
+      -0.259999990463257,
+      0.0,
+      -0.025000000372529
+    ],
+    "size": [
+      0.519999980926514,
+      3.0,
+      0.0500000007450581
+    ]
+  },
+  "res://assets/architecture/architecture/MOD_LANDING_01.glb": {
+    "origin": [
+      -0.712499976158142,
+      -0.200000002980232,
+      -0.610000014305115
+    ],
+    "size": [
+      1.42499995231628,
+      1.28000009059906,
+      1.21000003814697
+    ]
+  },
+  "res://assets/architecture/architecture/MOD_MAILBOXES_01.glb": {
+    "origin": [
+      -0.600000023841858,
+      0.75,
+      -0.0599999986588955
+    ],
+    "size": [
+      1.20000004768372,
+      1.0,
+      0.360000014305115
+    ]
+  },
+  "res://assets/architecture/architecture/MOD_PARAPET_01.glb": {
+    "origin": [
+      -2.0,
+      0.0,
+      -0.165000006556511
+    ],
+    "size": [
+      4.0,
+      0.970000028610229,
+      0.330000013113022
+    ]
+  },
+  "res://assets/architecture/architecture/MOD_PILLAR_CONCRETE_01.glb": {
+    "origin": [
+      -0.239999994635582,
+      0.0,
+      -0.239999994635582
+    ],
+    "size": [
+      0.479999989271164,
+      3.0,
+      0.479999989271164
+    ]
+  },
+  "res://assets/architecture/architecture/MOD_PILLAR_METAL_01.glb": {
+    "origin": [
+      -0.200000002980232,
+      0.0,
+      -0.200000002980232
+    ],
+    "size": [
+      0.400000005960464,
+      3.0,
+      0.400000005960464
+    ]
+  },
+  "res://assets/architecture/architecture/MOD_PIPE_01.glb": {
+    "origin": [
+      -0.100000001490116,
+      0.0,
+      -0.0713292360305786
+    ],
+    "size": [
+      0.200000002980232,
+      3.0,
+      0.201329231262207
+    ]
+  },
+  "res://assets/architecture/architecture/MOD_RAILING_01.glb": {
+    "origin": [
+      -2.01250004768372,
+      0.0,
+      -0.0299999993294477
+    ],
+    "size": [
+      4.02500009536743,
+      1.12999999523163,
+      0.0599999986588955
+    ]
+  },
+  "res://assets/architecture/architecture/MOD_ROOF_01.glb": {
+    "origin": [
+      -2.0,
+      -0.360000014305115,
+      -2.0
+    ],
+    "size": [
+      4.0,
+      0.370000004768372,
+      4.0
+    ]
+  },
+  "res://assets/architecture/architecture/MOD_SIGN_01.glb": {
+    "origin": [
+      -0.600000023841858,
+      2.09999990463257,
+      -0.025000000372529
+    ],
+    "size": [
+      1.20000004768372,
+      0.600000143051147,
+      0.129999995231628
+    ]
+  },
+  "res://assets/architecture/architecture/MOD_STAIR_01.glb": {
+    "origin": [
+      0.0,
+      0.0,
+      -0.600000023841858
+    ],
+    "size": [
+      4.48000001907349,
+      3.03999996185303,
+      1.23000001907349
+    ]
+  },
+  "res://assets/architecture/architecture/MOD_TRUSS_01.glb": {
+    "origin": [
+      -2.03500008583069,
+      -0.490000009536743,
+      -0.0500000007450581
+    ],
+    "size": [
+      4.07000017166138,
+      0.980000019073486,
+      0.100000001490116
+    ]
+  },
+  "res://assets/architecture/architecture/MOD_VENT_DUCT_01.glb": {
+    "origin": [
+      -1.0,
+      2.28999996185303,
+      -0.28999999165535
+    ],
+    "size": [
+      2.0,
+      0.600000143051147,
+      0.579999983310699
+    ]
+  },
+  "res://assets/architecture/architecture/MOD_VENT_OPENING_01.glb": {
+    "origin": [
+      -0.310000002384186,
+      -0.209999993443489,
+      -0.025000000372529
+    ],
+    "size": [
+      0.620000004768372,
+      0.419999986886978,
+      0.0649999976158142
+    ]
+  },
+  "res://assets/architecture/architecture/MOD_WALL_BRICK_01.glb": {
+    "origin": [
+      -2.0,
+      0.0,
+      -0.109999999403954
+    ],
+    "size": [
+      4.0,
+      3.0,
+      0.219999998807907
+    ]
+  },
+  "res://assets/architecture/architecture/MOD_WALL_CORNER_01.glb": {
+    "origin": [
+      -0.109999999403954,
+      0.0,
+      -0.109999999403954
+    ],
+    "size": [
+      4.1100001335144,
+      3.0,
+      4.1100001335144
+    ]
+  },
+  "res://assets/architecture/architecture/MOD_WALL_DAMAGED_01.glb": {
+    "origin": [
+      -2.0,
+      -0.0837719589471817,
+      -0.109999999403954
+    ],
+    "size": [
+      4.0,
+      3.08377194404602,
+      0.545753419399261
+    ]
+  },
+  "res://assets/architecture/architecture/MOD_WALL_GLASS_01.glb": {
+    "origin": [
+      -2.0,
+      0.0,
+      -0.100000001490116
+    ],
+    "size": [
+      4.0,
+      3.0,
+      0.200000002980232
+    ]
+  },
+  "res://assets/architecture/architecture/MOD_WALL_HALF_01.glb": {
+    "origin": [
+      -2.0,
+      0.0,
+      -0.119999997317791
+    ],
+    "size": [
+      4.0,
+      1.14499998092651,
+      0.239999994635582
+    ]
+  },
+  "res://assets/architecture/architecture/MOD_WALL_PARTITION_01.glb": {
+    "origin": [
+      -2.0,
+      0.0,
+      -0.0649999976158142
+    ],
+    "size": [
+      4.0,
+      2.8199999332428,
+      0.129999995231628
+    ]
+  },
+  "res://assets/architecture/architecture/MOD_WALL_STRAIGHT_01.glb": {
+    "origin": [
+      -2.0,
+      0.0,
+      -0.109999999403954
+    ],
+    "size": [
+      4.0,
+      3.0,
+      0.219999998807907
+    ]
+  },
+  "res://assets/architecture/architecture/MOD_WATER_TANK_01.glb": {
+    "origin": [
+      -1.04999995231628,
+      0.0,
+      -1.02367424964905
+    ],
+    "size": [
+      2.09999990463257,
+      3.0699999332428,
+      2.0473484992981
+    ]
+  },
+  "res://assets/architecture/architecture/MOD_WINDOW_01.glb": {
+    "origin": [
+      -0.779999971389771,
+      0.964999973773956,
+      -0.0399999991059303
+    ],
+    "size": [
+      1.55999994277954,
+      1.37000012397766,
+      0.279999971389771
+    ]
+  },
+  "res://assets/architecture/architecture/MOD_WINDOW_BROKEN_01.glb": {
+    "origin": [
+      -0.759999990463257,
+      0.964999973773956,
+      -0.0399999991059303
+    ],
+    "size": [
+      1.51999998092651,
+      1.37000012397766,
+      0.270000010728836
+    ]
+  },
+  "res://assets/architecture/architecture/MOD_WINDOW_SHUTTER_01.glb": {
+    "origin": [
+      -0.360000014305115,
+      0.980000019073486,
+      -0.025000000372529
+    ],
+    "size": [
+      0.720000028610229,
+      1.33999991416931,
+      0.0700000002980232
+    ]
+  },
+  "res://assets/architecture/architecture/doors/PROP_DOOR_APARTMENT_FRAME.glb": {
+    "origin": [
+      -0.569999992847443,
+      -0.00999999977648258,
+      -0.119999997317791
+    ],
+    "size": [
+      1.13999998569489,
+      2.20000004768372,
+      0.239999994635582
+    ]
+  },
+  "res://assets/architecture/architecture/doors/PROP_DOOR_APARTMENT_LEAF.glb": {
+    "origin": [
+      0.0,
+      0.0,
+      -0.0850000008940697
+    ],
+    "size": [
+      0.980000019073486,
+      2.07999992370605,
+      0.170000001788139
+    ]
+  },
+  "res://assets/architecture/architecture/doors/PROP_DOOR_BARRICADED.glb": {
+    "origin": [
+      -0.654185593128204,
+      -0.00999999977648258,
+      -0.109999999403954
+    ],
+    "size": [
+      1.30837118625641,
+      2.20000004768372,
+      0.314999997615814
+    ]
+  },
+  "res://assets/architecture/architecture/doors/PROP_DOOR_BROKEN_LEAF.glb": {
+    "origin": [
+      0.0,
+      0.0199999995529652,
+      -0.0850000008940697
+    ],
+    "size": [
+      0.984172940254211,
+      2.07999992370605,
+      0.170000001788139
+    ]
+  },
+  "res://assets/architecture/architecture/doors/PROP_DOOR_DOUBLE_FRAME.glb": {
+    "origin": [
+      -0.930000007152557,
+      0.0,
+      -0.129999995231628
+    ],
+    "size": [
+      1.86000001430511,
+      2.1800000667572,
+      0.259999990463257
+    ]
+  },
+  "res://assets/architecture/architecture/doors/PROP_DOOR_DOUBLE_LEAF.glb": {
+    "origin": [
+      0.0,
+      0.0,
+      -0.0299999993294477
+    ],
+    "size": [
+      0.839999973773956,
+      2.06500005722046,
+      0.100000001490116
+    ]
+  },
+  "res://assets/architecture/architecture/doors/PROP_DOOR_HOSPITAL_LEAF.glb": {
+    "origin": [
+      0.0,
+      0.0,
+      -0.0850000008940697
+    ],
+    "size": [
+      0.980000019073486,
+      2.07999992370605,
+      0.170000001788139
+    ]
+  },
+  "res://assets/architecture/architecture/doors/PROP_DOOR_METAL_FRAME.glb": {
+    "origin": [
+      -0.589999973773956,
+      -0.00999999977648258,
+      -0.129999995231628
+    ],
+    "size": [
+      1.17999994754791,
+      2.22000002861023,
+      0.259999990463257
+    ]
+  },
+  "res://assets/architecture/architecture/doors/PROP_DOOR_METAL_LEAF.glb": {
+    "origin": [
+      0.0,
+      0.0,
+      -0.0900000035762787
+    ],
+    "size": [
+      0.980000019073486,
+      2.07999992370605,
+      0.180000007152557
+    ]
+  },
+  "res://assets/architecture/architecture/doors/PROP_DOOR_SLIDE_FRAME.glb": {
+    "origin": [
+      -1.16999995708466,
+      0.0,
+      -0.0700000002980232
+    ],
+    "size": [
+      2.33999991416931,
+      2.25999999046326,
+      0.140000000596046
+    ]
+  },
+  "res://assets/architecture/architecture/doors/PROP_DOOR_SLIDE_LEAF.glb": {
+    "origin": [
+      0.0,
+      0.0199999995529652,
+      -0.0299999993294477
+    ],
+    "size": [
+      2.09999990463257,
+      2.12000012397766,
+      0.0599999986588955
+    ]
+  },
+  "res://assets/architecture/architecture/doors/PROP_DOOR_WAREHOUSE.glb": {
+    "origin": [
+      -1.5,
+      0.0,
+      -0.0599999986588955
+    ],
+    "size": [
+      3.0,
+      2.5,
+      0.240000009536743
+    ]
+  },
+  "res://assets/buildings/buildings/apartment_01/BLD_APARTMENT_01_F0_SHELL.glb": {
+    "origin": [
+      0.0,
+      -0.300000011920929,
+      0.0
+    ],
+    "size": [
+      18.0,
+      3.29999995231628,
+      16.0
+    ]
+  },
+  "res://assets/buildings/buildings/apartment_01/BLD_APARTMENT_01_ROOF_SHELL.glb": {
+    "origin": [
+      0.0,
+      -0.300000011920929,
+      0.0
+    ],
+    "size": [
+      18.0,
+      2.8199999332428,
+      16.0
+    ]
+  },
+  "res://assets/buildings/buildings/apartment_01/BLD_APARTMENT_01_UPPER_SHELL.glb": {
+    "origin": [
+      0.0,
+      -0.300000011920929,
+      0.0
+    ],
+    "size": [
+      18.0,
+      3.29999995231628,
+      16.0
+    ]
+  },
+  "res://assets/buildings_hero/concrete_plant_01.glb": {
+    "origin": [
+      -27.0,
+      0.0,
+      -18.5
+    ],
+    "size": [
+      54.0,
+      20.7999992370605,
+      37.0
+    ]
+  },
+  "res://assets/buildings_hero/concrete_plant_01_lod1.glb": {
+    "origin": [
+      -27.0,
+      0.0,
+      -18.5
+    ],
+    "size": [
+      54.0,
+      20.7999992370605,
+      37.0
+    ]
+  },
+  "res://assets/buildings_hero/industrial_factory_01.glb": {
+    "origin": [
+      -33.2999992370605,
+      0.0,
+      -15.3699998855591
+    ],
+    "size": [
+      66.5999984741211,
+      31.2000007629395,
+      30.7399997711182
+    ]
+  },
+  "res://assets/buildings_hero/industrial_factory_01_lod1.glb": {
+    "origin": [
+      -33.2999992370605,
+      0.0,
+      -15.3299999237061
+    ],
+    "size": [
+      66.5999984741211,
+      31.2000007629395,
+      29.0
+    ]
+  },
+  "res://assets/buildings_hero/storage_depot_office_01.glb": {
+    "origin": [
+      -23.4500007629395,
+      0.0,
+      -14.3500003814697
+    ],
+    "size": [
+      46.9000015258789,
+      8.85000038146973,
+      28.7000007629395
+    ]
+  },
+  "res://assets/buildings_hero/storage_depot_office_01_lod1.glb": {
+    "origin": [
+      -23.4500007629395,
+      0.0,
+      -14.3500003814697
+    ],
+    "size": [
+      44.5999984741211,
+      8.85000038146973,
+      26.6000003814697
+    ]
+  },
+  "res://assets/buildings_hero/substation_01.glb": {
+    "origin": [
+      -18.8500003814697,
+      0.0,
+      -14.2566747665405
+    ],
+    "size": [
+      37.7000045776367,
+      15.0,
+      28.5133476257324
+    ]
+  },
+  "res://assets/buildings_hero/substation_01_lod1.glb": {
+    "origin": [
+      -18.8500003814697,
+      0.0,
+      -14.2566747665405
+    ],
+    "size": [
+      37.7000045776367,
+      15.0,
+      27.2000007629395
+    ]
+  },
+  "res://assets/buildings_hero/utility_building_metal_01.glb": {
+    "origin": [
+      -14.4200000762939,
+      0.0,
+      -10.2749996185303
+    ],
+    "size": [
+      28.8400001525879,
+      14.789999961853,
+      20.5499992370605
+    ]
+  },
+  "res://assets/buildings_hero/utility_building_metal_01_lod1.glb": {
+    "origin": [
+      -12.2200002670288,
+      0.0,
+      -10.2749996185303
+    ],
+    "size": [
+      26.6000003814697,
+      11.1171426773071,
+      20.5499992370605
+    ]
+  },
+  "res://assets/buildings_hero/warehouse_large_01.glb": {
+    "origin": [
+      -41.8106231689453,
+      0.0,
+      -19.2999992370605
+    ],
+    "size": [
+      83.6212463378906,
+      12.0299997329712,
+      38.5999984741211
+    ]
+  },
+  "res://assets/buildings_hero/warehouse_large_01_lod1.glb": {
+    "origin": [
+      -39.789379119873,
+      0.0,
+      -19.2999992370605
+    ],
+    "size": [
+      81.6000061035156,
+      12.0299997329712,
+      38.5999984741211
+    ]
+  },
+  "res://assets/buildings_hero/water_tower_01.glb": {
+    "origin": [
+      -7.5,
+      0.0,
+      -7.5
+    ],
+    "size": [
+      15.0,
+      30.2000007629395,
+      15.0
+    ]
+  },
+  "res://assets/buildings_hero/water_tower_01_lod1.glb": {
+    "origin": [
+      -7.5,
+      0.0,
+      -7.5
+    ],
+    "size": [
+      15.0,
+      30.2000007629395,
+      15.0
+    ]
+  },
+  "res://assets/buildings_hero/workshop_small_01.glb": {
+    "origin": [
+      -9.52499961853027,
+      0.0,
+      -4.94999980926514
+    ],
+    "size": [
+      19.0499992370605,
+      7.34999990463257,
+      9.89999961853027
+    ]
+  },
+  "res://assets/buildings_hero/workshop_small_01_lod1.glb": {
+    "origin": [
+      -9.52499961853027,
+      0.0,
+      -4.94999980926514
+    ],
+    "size": [
+      14.8999996185303,
+      5.58500003814697,
+      9.89999961853027
+    ]
+  },
+  "res://assets/drone/drone/DRONE_BODY_01.glb": {
+    "origin": [
+      -0.430000007152557,
+      -0.140000000596046,
+      -0.379999995231628
+    ],
+    "size": [
+      0.860000014305115,
+      0.269999980926514,
+      0.759999990463257
+    ]
+  },
+  "res://assets/drone/drone/DRONE_DOCK_01.glb": {
+    "origin": [
+      -0.600000023841858,
+      0.0,
+      -0.615000009536743
+    ],
+    "size": [
+      1.20000004768372,
+      0.620000004768372,
+      1.2150000333786
+    ]
+  },
+  "res://assets/drone/drone/DRONE_PAD_01.glb": {
+    "origin": [
+      -1.10000002384186,
+      0.0,
+      -1.10000002384186
+    ],
+    "size": [
+      2.20000004768372,
+      0.0700000002980232,
+      2.20000004768372
+    ]
+  },
+  "res://assets/environment/environment/ENV_BARRIER_01.glb": {
+    "origin": [
+      -0.949999988079071,
+      0.0,
+      -0.209999993443489
+    ],
+    "size": [
+      1.89999997615814,
+      0.899999976158142,
+      0.419999986886978
+    ]
+  },
+  "res://assets/environment/environment/ENV_BENCH_01.glb": {
+    "origin": [
+      -0.800000011920929,
+      0.0,
+      -0.254999995231628
+    ],
+    "size": [
+      1.60000002384186,
+      0.879999995231628,
+      0.485000014305115
+    ]
+  },
+  "res://assets/environment/environment/ENV_BIN_PUBLIC_01.glb": {
+    "origin": [
+      -0.319999992847443,
+      0.0,
+      -0.319999992847443
+    ],
+    "size": [
+      0.639999985694885,
+      0.889999985694885,
+      0.639999985694885
+    ]
+  },
+  "res://assets/environment/environment/ENV_BUSH_01.glb": {
+    "origin": [
+      -0.486562192440033,
+      0.130338326096535,
+      -0.308399766683578
+    ],
+    "size": [
+      1.01334929466248,
+      0.549661695957184,
+      0.654381096363068
+    ]
+  },
+  "res://assets/environment/environment/ENV_BUS_STOP_01.glb": {
+    "origin": [
+      -1.89999997615814,
+      0.0,
+      -1.60000002384186
+    ],
+    "size": [
+      3.54999995231628,
+      2.75,
+      2.42000007629395
+    ]
+  },
+  "res://assets/environment/environment/ENV_CAR_SEDAN_01.glb": {
+    "origin": [
+      -0.970000028610229,
+      0.0,
+      -2.09999990463257
+    ],
+    "size": [
+      1.94000005722046,
+      1.34999990463257,
+      4.19999980926514
+    ]
+  },
+  "res://assets/environment/environment/ENV_CURB_4_01.glb": {
+    "origin": [
+      -2.0,
+      0.0,
+      -0.129999995231628
+    ],
+    "size": [
+      4.0,
+      0.209999993443489,
+      0.259999990463257
+    ]
+  },
+  "res://assets/environment/environment/ENV_DEBRIS_01.glb": {
+    "origin": [
+      -0.879999995231628,
+      -0.0624703727662563,
+      -0.633779525756836
+    ],
+    "size": [
+      1.7776997089386,
+      0.348940759897232,
+      1.34478569030762
+    ]
+  },
+  "res://assets/environment/environment/ENV_PUDDLE_01.glb": {
+    "origin": [
+      -0.850000023841858,
+      0.00100000004749745,
+      -0.828688740730286
+    ],
+    "size": [
+      1.70000004768372,
+      0.0199999995529652,
+      1.65737748146057
+    ]
+  },
+  "res://assets/environment/environment/ENV_ROAD_8x8_01.glb": {
+    "origin": [
+      -4.0,
+      -0.200000002980232,
+      -4.0
+    ],
+    "size": [
+      8.0,
+      0.217000007629395,
+      8.0
+    ]
+  },
+  "res://assets/environment/environment/ENV_SIDEWALK_4x4_01.glb": {
+    "origin": [
+      -2.0,
+      -0.0500000007450581,
+      -2.0
+    ],
+    "size": [
+      4.0,
+      0.234999999403954,
+      4.0
+    ]
+  },
+  "res://assets/environment/environment/ENV_STREETLIGHT_01.glb": {
+    "origin": [
+      -0.140000000596046,
+      0.0,
+      -0.170000001788139
+    ],
+    "size": [
+      1.49000000953674,
+      6.09999990463257,
+      0.340000003576279
+    ]
+  },
+  "res://assets/environment/environment/ENV_TRAFFIC_LIGHT_01.glb": {
+    "origin": [
+      -0.180000007152557,
+      0.0,
+      -0.123637348413467
+    ],
+    "size": [
+      0.360000014305115,
+      4.07499980926514,
+      0.398637354373932
+    ]
+  },
+  "res://assets/environment/environment/ENV_TRAFFIC_SIGN_01.glb": {
+    "origin": [
+      -0.494974732398987,
+      0.0,
+      -0.0350000001490116
+    ],
+    "size": [
+      0.989949464797974,
+      2.54497480392456,
+      0.0999999940395355
+    ]
+  },
+  "res://assets/environment/environment/ENV_TREE_DEAD_01.glb": {
+    "origin": [
+      -0.341377109289169,
+      0.0,
+      -0.427438378334045
+    ],
+    "size": [
+      0.970697164535522,
+      3.68901634216309,
+      0.854100465774536
+    ]
+  },
+  "res://assets/environment/environment/ENV_VAN_01.glb": {
+    "origin": [
+      -1.12999999523163,
+      0.0,
+      -2.90000009536743
+    ],
+    "size": [
+      2.25999999046326,
+      2.25,
+      5.8200101852417
+    ]
+  },
+  "res://assets/environment/environment/buildings/concrete_plant_01.glb": {
+    "origin": [
+      -27.0,
+      0.0,
+      -18.5
+    ],
+    "size": [
+      54.0,
+      20.7999992370605,
+      37.0
+    ]
+  },
+  "res://assets/environment/environment/buildings/concrete_plant_01_lod1.glb": {
+    "origin": [
+      -27.0,
+      0.0,
+      -18.5
+    ],
+    "size": [
+      54.0,
+      20.7999992370605,
+      37.0
+    ]
+  },
+  "res://assets/environment/environment/buildings/industrial_factory_01.glb": {
+    "origin": [
+      -33.2999992370605,
+      0.0,
+      -15.3699998855591
+    ],
+    "size": [
+      66.5999984741211,
+      31.2000007629395,
+      30.7399997711182
+    ]
+  },
+  "res://assets/environment/environment/buildings/industrial_factory_01_lod1.glb": {
+    "origin": [
+      -33.2999992370605,
+      0.0,
+      -15.3299999237061
+    ],
+    "size": [
+      66.5999984741211,
+      31.2000007629395,
+      29.0
+    ]
+  },
+  "res://assets/environment/environment/buildings/storage_depot_office_01.glb": {
+    "origin": [
+      -23.4500007629395,
+      0.0,
+      -14.3500003814697
+    ],
+    "size": [
+      46.9000015258789,
+      8.85000038146973,
+      28.7000007629395
+    ]
+  },
+  "res://assets/environment/environment/buildings/storage_depot_office_01_lod1.glb": {
+    "origin": [
+      -23.4500007629395,
+      0.0,
+      -14.3500003814697
+    ],
+    "size": [
+      44.5999984741211,
+      8.85000038146973,
+      26.6000003814697
+    ]
+  },
+  "res://assets/environment/environment/buildings/substation_01.glb": {
+    "origin": [
+      -18.8500003814697,
+      0.0,
+      -14.2566747665405
+    ],
+    "size": [
+      37.7000045776367,
+      15.0,
+      28.5133476257324
+    ]
+  },
+  "res://assets/environment/environment/buildings/substation_01_lod1.glb": {
+    "origin": [
+      -18.8500003814697,
+      0.0,
+      -14.2566747665405
+    ],
+    "size": [
+      37.7000045776367,
+      15.0,
+      27.2000007629395
+    ]
+  },
+  "res://assets/environment/environment/buildings/utility_building_metal_01.glb": {
+    "origin": [
+      -14.4200000762939,
+      0.0,
+      -10.2749996185303
+    ],
+    "size": [
+      28.8400001525879,
+      14.789999961853,
+      20.5499992370605
+    ]
+  },
+  "res://assets/environment/environment/buildings/utility_building_metal_01_lod1.glb": {
+    "origin": [
+      -12.2200002670288,
+      0.0,
+      -10.2749996185303
+    ],
+    "size": [
+      26.6000003814697,
+      11.1171426773071,
+      20.5499992370605
+    ]
+  },
+  "res://assets/environment/environment/buildings/warehouse_large_01.glb": {
+    "origin": [
+      -41.8106231689453,
+      0.0,
+      -19.2999992370605
+    ],
+    "size": [
+      83.6212463378906,
+      12.0299997329712,
+      38.5999984741211
+    ]
+  },
+  "res://assets/environment/environment/buildings/warehouse_large_01_lod1.glb": {
+    "origin": [
+      -39.789379119873,
+      0.0,
+      -19.2999992370605
+    ],
+    "size": [
+      81.6000061035156,
+      12.0299997329712,
+      38.5999984741211
+    ]
+  },
+  "res://assets/environment/environment/buildings/water_tower_01.glb": {
+    "origin": [
+      -7.5,
+      0.0,
+      -7.5
+    ],
+    "size": [
+      15.0,
+      30.2000007629395,
+      15.0
+    ]
+  },
+  "res://assets/environment/environment/buildings/water_tower_01_lod1.glb": {
+    "origin": [
+      -7.5,
+      0.0,
+      -7.5
+    ],
+    "size": [
+      15.0,
+      30.2000007629395,
+      15.0
+    ]
+  },
+  "res://assets/environment/environment/buildings/workshop_small_01.glb": {
+    "origin": [
+      -9.52499961853027,
+      0.0,
+      -4.94999980926514
+    ],
+    "size": [
+      19.0499992370605,
+      7.34999990463257,
+      9.89999961853027
+    ]
+  },
+  "res://assets/environment/environment/buildings/workshop_small_01_lod1.glb": {
+    "origin": [
+      -9.52499961853027,
+      0.0,
+      -4.94999980926514
+    ],
+    "size": [
+      14.8999996185303,
+      5.58500003814697,
+      9.89999961853027
+    ]
+  },
+  "res://assets/environment/environment/infrastructure/radio_tower_01.glb": {
+    "origin": [
+      -5.0,
+      0.0,
+      -5.0
+    ],
+    "size": [
+      14.5,
+      41.0,
+      10.0
+    ]
+  },
+  "res://assets/environment/environment/infrastructure/radio_tower_01_lod1.glb": {
+    "origin": [
+      -5.0,
+      0.0,
+      -5.0
+    ],
+    "size": [
+      14.5,
+      41.0,
+      10.0
+    ]
+  },
+  "res://assets/environment/environment/props/cargo_container_20ft_01.glb": {
+    "origin": [
+      -3.10400009155273,
+      0.0,
+      -1.24899995326996
+    ],
+    "size": [
+      6.20800018310547,
+      2.59100008010864,
+      2.49799990653992
+    ]
+  },
+  "res://assets/environment/environment/props/cargo_container_20ft_02.glb": {
+    "origin": [
+      -3.10400009155273,
+      0.0,
+      -1.24899995326996
+    ],
+    "size": [
+      6.20800018310547,
+      2.59100008010864,
+      2.49799990653992
+    ]
+  },
+  "res://assets/environment/environment/props/cargo_container_20ft_03.glb": {
+    "origin": [
+      -3.10400009155273,
+      0.0,
+      -1.24899995326996
+    ],
+    "size": [
+      6.20800018310547,
+      2.59100008010864,
+      2.49799990653992
+    ]
+  },
+  "res://assets/environment/environment/props/cargo_container_40ft_01.glb": {
+    "origin": [
+      -6.1710000038147,
+      0.0,
+      -1.24899995326996
+    ],
+    "size": [
+      12.3420000076294,
+      2.59100008010864,
+      2.49799990653992
+    ]
+  },
+  "res://assets/environment/environment/props/cargo_container_40ft_02.glb": {
+    "origin": [
+      -6.1710000038147,
+      0.0,
+      -1.24899995326996
+    ],
+    "size": [
+      12.3420000076294,
+      2.59100008010864,
+      2.49799990653992
+    ]
+  },
+  "res://assets/environment/environment/props/props/roadside_debris_01.glb": {
+    "origin": [
+      -1.41465961933136,
+      0.0,
+      -1.38737905025482
+    ],
+    "size": [
+      2.8293194770813,
+      0.610000014305115,
+      2.77475810050964
+    ]
+  },
+  "res://assets/environment/environment/props/props/roadside_debris_02.glb": {
+    "origin": [
+      -1.8731769323349,
+      0.0,
+      -1.17741560935974
+    ],
+    "size": [
+      3.7463538646698,
+      0.469021171331406,
+      2.35483121871948
+    ]
+  },
+  "res://assets/environment/environment/rocks/boulder_large_01.glb": {
+    "origin": [
+      -2.28621077537537,
+      0.0,
+      -1.75918471813202
+    ],
+    "size": [
+      4.57242155075073,
+      1.74572038650513,
+      3.51836943626404
+    ]
+  },
+  "res://assets/environment/environment/rocks/boulder_large_02.glb": {
+    "origin": [
+      -2.72178363800049,
+      0.0,
+      -2.12627410888672
+    ],
+    "size": [
+      5.44356727600098,
+      1.38142228126526,
+      4.25254821777344
+    ]
+  },
+  "res://assets/environment/environment/rocks/boulder_large_03.glb": {
+    "origin": [
+      -1.79833650588989,
+      0.0,
+      -1.56571066379547
+    ],
+    "size": [
+      3.59667301177979,
+      2.66127681732178,
+      3.13142132759094
+    ]
+  },
+  "res://assets/environment/environment/rocks/concrete_rubble_01.glb": {
+    "origin": [
+      -1.9049117565155,
+      0.0,
+      -1.70894229412079
+    ],
+    "size": [
+      3.80982351303101,
+      1.51590001583099,
+      3.41788458824158
+    ]
+  },
+  "res://assets/environment/environment/rocks/concrete_rubble_02.glb": {
+    "origin": [
+      -2.31247973442078,
+      0.0,
+      -1.40945637226105
+    ],
+    "size": [
+      4.62495946884155,
+      1.52881598472595,
+      2.81891274452209
+    ]
+  },
+  "res://assets/environment/environment/rocks/fallen_log_01.glb": {
+    "origin": [
+      -2.6264922618866,
+      0.0,
+      -0.548654615879059
+    ],
+    "size": [
+      5.25298452377319,
+      1.17323505878448,
+      1.09730923175812
+    ]
+  },
+  "res://assets/environment/environment/rocks/fallen_log_02.glb": {
+    "origin": [
+      -2.16701745986938,
+      0.0,
+      -0.756213247776031
+    ],
+    "size": [
+      4.33403491973877,
+      1.14029037952423,
+      1.51242649555206
+    ]
+  },
+  "res://assets/environment/environment/rocks/gravel_pile_01.glb": {
+    "origin": [
+      -2.17292904853821,
+      0.0,
+      -2.11318588256836
+    ],
+    "size": [
+      4.34585809707642,
+      1.4414336681366,
+      4.22637176513672
+    ]
+  },
+  "res://assets/environment/environment/rocks/gravel_pile_02.glb": {
+    "origin": [
+      -3.20907950401306,
+      0.0,
+      -1.40566539764404
+    ],
+    "size": [
+      6.41815900802612,
+      1.07372391223907,
+      2.81133079528809
+    ]
+  },
+  "res://assets/environment/environment/rocks/rock_cluster_01.glb": {
+    "origin": [
+      -2.30076837539673,
+      0.0,
+      -2.04976630210876
+    ],
+    "size": [
+      4.60153675079346,
+      0.906702637672424,
+      4.09953260421753
+    ]
+  },
+  "res://assets/environment/environment/rocks/rock_cluster_02.glb": {
+    "origin": [
+      -2.57127046585083,
+      0.0,
+      -1.7711945772171
+    ],
+    "size": [
+      5.14254093170166,
+      0.970324397087097,
+      3.5423891544342
+    ]
+  },
+  "res://assets/environment/environment/rocks/rock_small_01.glb": {
+    "origin": [
+      -0.547170698642731,
+      0.0,
+      -0.410342633724213
+    ],
+    "size": [
+      1.09434139728546,
+      0.346819311380386,
+      0.820685267448425
+    ]
+  },
+  "res://assets/environment/environment/rocks/rock_small_02.glb": {
+    "origin": [
+      -0.56472772359848,
+      0.0,
+      -0.435739368200302
+    ],
+    "size": [
+      1.12945544719696,
+      0.262576252222061,
+      0.871478796005249
+    ]
+  },
+  "res://assets/environment/environment/rocks/rock_small_03.glb": {
+    "origin": [
+      -0.410444557666779,
+      0.0,
+      -0.357708275318146
+    ],
+    "size": [
+      0.820889115333557,
+      0.463066548109055,
+      0.715416550636292
+    ]
+  },
+  "res://assets/environment/environment/trees/broadleaf_tree_01.glb": {
+    "origin": [
+      -4.90359449386597,
+      0.0,
+      -4.19961595535278
+    ],
+    "size": [
+      9.94068908691406,
+      12.5551624298096,
+      8.77116966247559
+    ]
+  },
+  "res://assets/environment/environment/trees/broadleaf_tree_01_lod1.glb": {
+    "origin": [
+      -4.62202835083008,
+      0.0,
+      -2.95230627059937
+    ],
+    "size": [
+      9.06189727783203,
+      12.5551624298096,
+      5.67591428756714
+    ]
+  },
+  "res://assets/environment/environment/trees/broadleaf_tree_02.glb": {
+    "origin": [
+      -7.69374990463257,
+      0.0,
+      -7.83837747573853
+    ],
+    "size": [
+      15.7820739746094,
+      9.07463073730469,
+      15.1805057525635
+    ]
+  },
+  "res://assets/environment/environment/trees/broadleaf_tree_02_lod1.glb": {
+    "origin": [
+      -7.04780578613281,
+      0.0,
+      -7.11851835250854
+    ],
+    "size": [
+      13.810001373291,
+      9.07463073730469,
+      11.3983268737793
+    ]
+  },
+  "res://assets/environment/environment/trees/broadleaf_tree_03.glb": {
+    "origin": [
+      -2.95644927024841,
+      0.0,
+      -2.36768388748169
+    ],
+    "size": [
+      5.76141262054443,
+      15.775972366333,
+      5.16417503356934
+    ]
+  },
+  "res://assets/environment/environment/trees/broadleaf_tree_03_lod1.glb": {
+    "origin": [
+      -2.42030310630798,
+      0.0,
+      -2.12951707839966
+    ],
+    "size": [
+      4.67403793334961,
+      15.681300163269,
+      4.60554599761963
+    ]
+  },
+  "res://assets/environment/environment/trees/bushy_tree_short_01.glb": {
+    "origin": [
+      -3.34775400161743,
+      0.0,
+      -3.78006744384766
+    ],
+    "size": [
+      7.11837196350098,
+      4.62515926361084,
+      7.42866611480713
+    ]
+  },
+  "res://assets/environment/environment/trees/bushy_tree_short_01_lod1.glb": {
+    "origin": [
+      -3.5113263130188,
+      0.0,
+      -2.4162905216217
+    ],
+    "size": [
+      6.94656181335449,
+      4.44829940795898,
+      5.84437847137451
+    ]
+  },
+  "res://assets/environment/environment/trees/bushy_tree_short_02.glb": {
+    "origin": [
+      -3.43982458114624,
+      0.0,
+      -2.60278820991516
+    ],
+    "size": [
+      6.92648887634277,
+      4.10921430587769,
+      6.15485763549805
+    ]
+  },
+  "res://assets/environment/environment/trees/bushy_tree_short_02_lod1.glb": {
+    "origin": [
+      -3.36879062652588,
+      0.0,
+      -2.38836455345154
+    ],
+    "size": [
+      5.94254016876221,
+      4.10921430587769,
+      4.40248680114746
+    ]
+  },
+  "res://assets/environment/environment/trees/dead_tree_01.glb": {
+    "origin": [
+      -2.0168309211731,
+      0.0,
+      -0.823873043060303
+    ],
+    "size": [
+      3.93404769897461,
+      10.0027275085449,
+      1.74933278560638
+    ]
+  },
+  "res://assets/environment/environment/trees/dead_tree_01_lod1.glb": {
+    "origin": [
+      -2.0168309211731,
+      0.0,
+      -0.380422592163086
+    ],
+    "size": [
+      3.93404769897461,
+      10.0027856826782,
+      0.809528350830078
+    ]
+  },
+  "res://assets/environment/environment/trees/dead_tree_02.glb": {
+    "origin": [
+      -0.827920794487,
+      0.0,
+      -0.536210358142853
+    ],
+    "size": [
+      1.76021885871887,
+      5.21999979019165,
+      1.07242071628571
+    ]
+  },
+  "res://assets/environment/environment/trees/dead_tree_02_lod1.glb": {
+    "origin": [
+      -0.827920794487,
+      0.0,
+      -0.536210358142853
+    ],
+    "size": [
+      1.76021885871887,
+      5.21999979019165,
+      1.07242071628571
+    ]
+  },
+  "res://assets/environment/environment/trees/dead_tree_03.glb": {
+    "origin": [
+      -1.49837863445282,
+      0.0,
+      -1.6182826757431
+    ],
+    "size": [
+      5.82013082504272,
+      6.78258466720581,
+      3.33409404754639
+    ]
+  },
+  "res://assets/environment/environment/trees/dead_tree_03_lod1.glb": {
+    "origin": [
+      -1.69595336914063,
+      0.0,
+      -1.6182826757431
+    ],
+    "size": [
+      6.01770544052124,
+      6.78258466720581,
+      3.33409404754639
+    ]
+  },
+  "res://assets/environment/environment/trees/dry_tree_sparse_01.glb": {
+    "origin": [
+      -4.48219394683838,
+      0.0,
+      -4.37075138092041
+    ],
+    "size": [
+      8.87046241760254,
+      7.48396492004395,
+      8.60033988952637
+    ]
+  },
+  "res://assets/environment/environment/trees/dry_tree_sparse_01_lod1.glb": {
+    "origin": [
+      -4.42856121063232,
+      0.0,
+      -4.21910333633423
+    ],
+    "size": [
+      8.52964973449707,
+      7.27827167510986,
+      6.84041929244995
+    ]
+  },
+  "res://assets/environment/environment/trees/dry_tree_sparse_02.glb": {
+    "origin": [
+      -2.18575763702393,
+      0.0,
+      -1.39538609981537
+    ],
+    "size": [
+      5.90447044372559,
+      6.64111804962158,
+      2.61340689659119
+    ]
+  },
+  "res://assets/environment/environment/trees/dry_tree_sparse_02_lod1.glb": {
+    "origin": [
+      -2.18575763702393,
+      0.0,
+      -1.39538609981537
+    ],
+    "size": [
+      5.90447044372559,
+      6.32679796218872,
+      2.61340689659119
+    ]
+  },
+  "res://assets/environment/environment/trees/forest_tree_dense_01.glb": {
+    "origin": [
+      -1.9987508058548,
+      0.0,
+      -2.02695083618164
+    ],
+    "size": [
+      4.0955638885498,
+      14.1999998092651,
+      4.00337028503418
+    ]
+  },
+  "res://assets/environment/environment/trees/forest_tree_dense_01_lod1.glb": {
+    "origin": [
+      -1.84631633758545,
+      0.0,
+      -2.21178817749023
+    ],
+    "size": [
+      3.94312953948975,
+      15.2000007629395,
+      4.03312110900879
+    ]
+  },
+  "res://assets/environment/environment/trees/forest_tree_dense_02.glb": {
+    "origin": [
+      -2.73802900314331,
+      0.0,
+      -2.33073854446411
+    ],
+    "size": [
+      5.15159797668457,
+      17.977388381958,
+      4.75775098800659
+    ]
+  },
+  "res://assets/environment/environment/trees/forest_tree_dense_02_lod1.glb": {
+    "origin": [
+      -2.61456203460693,
+      0.0,
+      -2.30851864814758
+    ],
+    "size": [
+      5.04261589050293,
+      16.9986114501953,
+      4.84601593017578
+    ]
+  },
+  "res://assets/environment/environment/trees/forest_tree_dense_03.glb": {
+    "origin": [
+      -1.74653136730194,
+      0.0,
+      -1.70524740219116
+    ],
+    "size": [
+      3.5299596786499,
+      14.6090650558472,
+      3.40500736236572
+    ]
+  },
+  "res://assets/environment/environment/trees/forest_tree_dense_03_lod1.glb": {
+    "origin": [
+      -1.60628712177277,
+      0.0,
+      -1.44263255596161
+    ],
+    "size": [
+      3.27929067611694,
+      14.4916915893555,
+      3.15477705001831
+    ]
+  },
+  "res://assets/environment/environment/trees/landmark_tree_01.glb": {
+    "origin": [
+      -11.1978673934937,
+      0.0,
+      -11.2403240203857
+    ],
+    "size": [
+      22.4748115539551,
+      24.0886917114258,
+      22.1044769287109
+    ]
+  },
+  "res://assets/environment/environment/trees/landmark_tree_01_lod1.glb": {
+    "origin": [
+      -10.8590593338013,
+      0.0,
+      -10.1891651153564
+    ],
+    "size": [
+      21.1027050018311,
+      23.4284839630127,
+      19.6944847106934
+    ]
+  },
+  "res://assets/environment/environment/trees/landmark_tree_02.glb": {
+    "origin": [
+      -9.95405864715576,
+      0.0,
+      -8.21143913269043
+    ],
+    "size": [
+      19.7902412414551,
+      28.0022811889648,
+      16.514009475708
+    ]
+  },
+  "res://assets/environment/environment/trees/landmark_tree_02_lod1.glb": {
+    "origin": [
+      -9.13105010986328,
+      0.0,
+      -8.12046241760254
+    ],
+    "size": [
+      17.8950309753418,
+      28.0022792816162,
+      12.409481048584
+    ]
+  },
+  "res://assets/environment/environment/trees/pine_tree_tall_01.glb": {
+    "origin": [
+      -2.35483431816101,
+      0.0,
+      -2.16658568382263
+    ],
+    "size": [
+      4.92399978637695,
+      16.2000007629395,
+      4.73814344406128
+    ]
+  },
+  "res://assets/environment/environment/trees/pine_tree_tall_01_lod1.glb": {
+    "origin": [
+      -2.45124053955078,
+      0.0,
+      -1.94511365890503
+    ],
+    "size": [
+      4.68442916870117,
+      17.7999992370605,
+      4.26611614227295
+    ]
+  },
+  "res://assets/environment/environment/trees/pine_tree_tall_02.glb": {
+    "origin": [
+      -3.80765914916992,
+      0.0,
+      -3.70182466506958
+    ],
+    "size": [
+      7.41973924636841,
+      20.7999992370605,
+      7.67868041992188
+    ]
+  },
+  "res://assets/environment/environment/trees/pine_tree_tall_02_lod1.glb": {
+    "origin": [
+      -3.50056910514832,
+      0.0,
+      -3.12250256538391
+    ],
+    "size": [
+      7.40251588821411,
+      22.6000003814697,
+      6.10331916809082
+    ]
+  },
+  "res://assets/environment/environment/trees/pine_tree_tall_03.glb": {
+    "origin": [
+      -2.99185585975647,
+      0.0,
+      -2.81872773170471
+    ],
+    "size": [
+      5.75757932662964,
+      13.3999996185303,
+      5.34713363647461
+    ]
+  },
+  "res://assets/environment/environment/trees/pine_tree_tall_03_lod1.glb": {
+    "origin": [
+      -1.64938569068909,
+      0.0,
+      -2.37132906913757
+    ],
+    "size": [
+      4.2002010345459,
+      13.3999996185303,
+      4.80555057525635
+    ]
+  },
+  "res://assets/environment/environment/trees/roadside_tree_small_01.glb": {
+    "origin": [
+      -1.05156183242798,
+      0.0,
+      -0.938284456729889
+    ],
+    "size": [
+      2.1637487411499,
+      5.61322498321533,
+      2.01753211021423
+    ]
+  },
+  "res://assets/environment/environment/trees/roadside_tree_small_01_lod1.glb": {
+    "origin": [
+      -0.893938064575195,
+      0.0,
+      -0.919837057590485
+    ],
+    "size": [
+      1.92374169826508,
+      5.61322498321533,
+      2.00460171699524
+    ]
+  },
+  "res://assets/environment/environment/trees/roadside_tree_small_02.glb": {
+    "origin": [
+      -1.9319314956665,
+      0.0,
+      -1.57879185676575
+    ],
+    "size": [
+      3.59465479850769,
+      5.07150411605835,
+      3.12494897842407
+    ]
+  },
+  "res://assets/environment/environment/trees/roadside_tree_small_02_lod1.glb": {
+    "origin": [
+      -1.52267169952393,
+      0.0,
+      -1.67441952228546
+    ],
+    "size": [
+      3.13324618339539,
+      5.07150411605835,
+      3.23184204101563
+    ]
+  },
+  "res://assets/environment/environment/vegetation/bush_small_01.glb": {
+    "origin": [
+      -1.05791783332825,
+      0.0,
+      -1.10830998420715
+    ],
+    "size": [
+      2.11583566665649,
+      1.15897917747498,
+      2.21661996841431
+    ]
+  },
+  "res://assets/environment/environment/vegetation/bush_small_02.glb": {
+    "origin": [
+      -1.5587842464447,
+      0.0,
+      -1.34648418426514
+    ],
+    "size": [
+      3.1175684928894,
+      1.07195544242859,
+      2.69296836853027
+    ]
+  },
+  "res://assets/environment/environment/vegetation/fallen_branches_01.glb": {
+    "origin": [
+      -1.30598878860474,
+      0.0,
+      -0.8658087849617
+    ],
+    "size": [
+      2.61197757720947,
+      0.248673647642136,
+      1.7316175699234
+    ]
+  },
+  "res://assets/environment/environment/vegetation/fallen_branches_02.glb": {
+    "origin": [
+      -1.85928988456726,
+      0.0,
+      -0.864261984825134
+    ],
+    "size": [
+      3.71857976913452,
+      0.277188539505005,
+      1.72852396965027
+    ]
+  },
+  "res://assets/environment/environment/vegetation/fern_cluster_01.glb": {
+    "origin": [
+      -0.949254333972931,
+      0.0,
+      -0.931131184101105
+    ],
+    "size": [
+      1.89850866794586,
+      0.310702502727509,
+      1.86226236820221
+    ]
+  },
+  "res://assets/environment/environment/vegetation/fern_cluster_02.glb": {
+    "origin": [
+      -1.10635304450989,
+      0.0,
+      -1.08564352989197
+    ],
+    "size": [
+      2.21270608901978,
+      1.45468807220459,
+      2.17128705978394
+    ]
+  },
+  "res://assets/environment/environment/vegetation/grass_dry_clump_01.glb": {
+    "origin": [
+      -0.765474498271942,
+      0.0,
+      -0.623238265514374
+    ],
+    "size": [
+      1.53094899654388,
+      0.735655665397644,
+      1.24647653102875
+    ]
+  },
+  "res://assets/environment/environment/vegetation/grass_dry_clump_02.glb": {
+    "origin": [
+      -0.776331305503845,
+      0.0,
+      -0.735992074012756
+    ],
+    "size": [
+      1.55266261100769,
+      1.24777901172638,
+      1.47198414802551
+    ]
+  },
+  "res://assets/environment/environment/vegetation/grass_dry_clump_03.glb": {
+    "origin": [
+      -1.0129189491272,
+      0.0,
+      -1.04915797710419
+    ],
+    "size": [
+      2.02583789825439,
+      0.84561675786972,
+      2.09831595420837
+    ]
+  },
+  "res://assets/environment/environment/vegetation/shrub_dense_01.glb": {
+    "origin": [
+      -1.5914603471756,
+      0.0,
+      -1.57258403301239
+    ],
+    "size": [
+      3.18292093276978,
+      1.80735635757446,
+      3.1451678276062
+    ]
+  },
+  "res://assets/environment/environment/vegetation/shrub_dense_02.glb": {
+    "origin": [
+      -2.0493266582489,
+      0.0,
+      -0.758567094802856
+    ],
+    "size": [
+      4.09865283966064,
+      1.3296332359314,
+      1.51713418960571
+    ]
+  },
+  "res://assets/environment/environment/vegetation/small_plants_01.glb": {
+    "origin": [
+      -0.623345851898193,
+      0.0,
+      -0.511480987071991
+    ],
+    "size": [
+      1.24669170379639,
+      0.659065663814545,
+      1.02296197414398
+    ]
+  },
+  "res://assets/environment/environment/vegetation/small_plants_02.glb": {
+    "origin": [
+      -0.71354216337204,
+      0.0,
+      -0.575909554958344
+    ],
+    "size": [
+      1.42708432674408,
+      0.901109337806702,
+      1.15181910991669
+    ]
+  },
+  "res://assets/environment/environment/vegetation/undergrowth_forest_01.glb": {
+    "origin": [
+      -1.68403077125549,
+      0.0,
+      -1.41004681587219
+    ],
+    "size": [
+      3.36806154251099,
+      0.455092042684555,
+      2.82009363174438
+    ]
+  },
+  "res://assets/environment/environment/vegetation/undergrowth_forest_02.glb": {
+    "origin": [
+      -1.43355667591095,
+      0.0,
+      -1.33360755443573
+    ],
+    "size": [
+      2.8671133518219,
+      0.859032094478607,
+      2.66721510887146
+    ]
+  },
+  "res://assets/furniture/furniture/PROP_ARMCHAIR_01.glb": {
+    "origin": [
+      -0.430000007152557,
+      0.0,
+      -0.419999986886978
+    ],
+    "size": [
+      0.860000014305115,
+      0.829999983310699,
+      0.839999973773956
+    ]
+  },
+  "res://assets/furniture/furniture/PROP_BATH_TUB_01.glb": {
+    "origin": [
+      -0.850000023841858,
+      0.0,
+      -0.370000004768372
+    ],
+    "size": [
+      1.70000004768372,
+      0.730000019073486,
+      0.740000009536743
+    ]
+  },
+  "res://assets/furniture/furniture/PROP_BED_01.glb": {
+    "origin": [
+      -0.519999980926514,
+      0.0,
+      -1.07000005245209
+    ],
+    "size": [
+      1.03999996185303,
+      1.16999995708466,
+      2.07000017166138
+    ]
+  },
+  "res://assets/furniture/furniture/PROP_BED_02.glb": {
+    "origin": [
+      -0.819999992847443,
+      0.0,
+      -1.09500002861023
+    ],
+    "size": [
+      1.63999998569489,
+      1.16999995708466,
+      2.11999988555908
+    ]
+  },
+  "res://assets/furniture/furniture/PROP_BIN_01.glb": {
+    "origin": [
+      -0.200000002980232,
+      0.0,
+      -0.190211296081543
+    ],
+    "size": [
+      0.400000005960464,
+      0.504999995231628,
+      0.380422592163086
+    ]
+  },
+  "res://assets/furniture/furniture/PROP_BOOKSHELF_01.glb": {
+    "origin": [
+      -0.509999990463257,
+      0.0,
+      -0.180000007152557
+    ],
+    "size": [
+      1.01999998092651,
+      2.1949999332428,
+      0.350000023841858
+    ]
+  },
+  "res://assets/furniture/furniture/PROP_BOOKS_01.glb": {
+    "origin": [
+      -0.131354764103889,
+      0.00249999994412065,
+      -0.101978115737438
+    ],
+    "size": [
+      0.262709528207779,
+      0.140000000596046,
+      0.203956231474876
+    ]
+  },
+  "res://assets/furniture/furniture/PROP_BOTTLE_01.glb": {
+    "origin": [
+      -0.0350000001490116,
+      0.0,
+      -0.0332869775593281
+    ],
+    "size": [
+      0.0700000002980232,
+      0.234999999403954,
+      0.0665739551186562
+    ]
+  },
+  "res://assets/furniture/furniture/PROP_BOX_01.glb": {
+    "origin": [
+      -0.219999998807907,
+      0.0,
+      -0.170000001788139
+    ],
+    "size": [
+      0.439999997615814,
+      0.33500000834465,
+      0.340000003576279
+    ]
+  },
+  "res://assets/furniture/furniture/PROP_CABINET_01.glb": {
+    "origin": [
+      -0.600000023841858,
+      0.0,
+      -0.224999994039536
+    ],
+    "size": [
+      1.20000004768372,
+      1.79999995231628,
+      0.484999984502792
+    ]
+  },
+  "res://assets/furniture/furniture/PROP_CAN_01.glb": {
+    "origin": [
+      -0.0329999998211861,
+      0.0,
+      -0.0313848666846752
+    ],
+    "size": [
+      0.0659999996423721,
+      0.122500002384186,
+      0.0627697333693504
+    ]
+  },
+  "res://assets/furniture/furniture/PROP_CEILING_LIGHT_01.glb": {
+    "origin": [
+      -0.310000002384186,
+      -0.0900000035762787,
+      -0.109999999403954
+    ],
+    "size": [
+      0.620000004768372,
+      0.0900000035762787,
+      0.219999998807907
+    ]
+  },
+  "res://assets/furniture/furniture/PROP_CLOCK_01.glb": {
+    "origin": [
+      -0.159999996423721,
+      -0.159999996423721,
+      -0.025000000372529
+    ],
+    "size": [
+      0.319999992847443,
+      0.319999992847443,
+      0.0600000023841858
+    ]
+  },
+  "res://assets/furniture/furniture/PROP_COUNTER_01.glb": {
+    "origin": [
+      -1.01999998092651,
+      0.0,
+      -0.330000013113022
+    ],
+    "size": [
+      2.03999996185303,
+      0.944999992847443,
+      0.660000026226044
+    ]
+  },
+  "res://assets/furniture/furniture/PROP_CUPBOARD_01.glb": {
+    "origin": [
+      -0.449999988079071,
+      0.0,
+      -0.200000002980232
+    ],
+    "size": [
+      0.899999976158142,
+      2.0,
+      0.444999992847443
+    ]
+  },
+  "res://assets/furniture/furniture/PROP_CUP_01.glb": {
+    "origin": [
+      -0.0419999994337559,
+      0.0,
+      -0.0399443730711937
+    ],
+    "size": [
+      0.0839999988675117,
+      0.0900000035762787,
+      0.0798887461423874
+    ]
+  },
+  "res://assets/furniture/furniture/PROP_DESKTOP_01.glb": {
+    "origin": [
+      -0.230000004172325,
+      0.0,
+      -0.230000004172325
+    ],
+    "size": [
+      0.550000011920929,
+      0.517286658287048,
+      0.600000023841858
+    ]
+  },
+  "res://assets/furniture/furniture/PROP_DESK_01.glb": {
+    "origin": [
+      -0.800000011920929,
+      0.0,
+      -0.400000005960464
+    ],
+    "size": [
+      1.60000002384186,
+      0.745000004768372,
+      0.800000011920929
+    ]
+  },
+  "res://assets/furniture/furniture/PROP_DINING_CHAIR_01.glb": {
+    "origin": [
+      -0.219999998807907,
+      0.0,
+      -0.219999998807907
+    ],
+    "size": [
+      0.439999997615814,
+      1.05999994277954,
+      0.439999997615814
+    ]
+  },
+  "res://assets/furniture/furniture/PROP_DINING_TABLE_01.glb": {
+    "origin": [
+      -0.800000011920929,
+      0.0,
+      -0.449999988079071
+    ],
+    "size": [
+      1.60000002384186,
+      0.769999980926514,
+      0.899999976158142
+    ]
+  },
+  "res://assets/furniture/furniture/PROP_DRAWER_01.glb": {
+    "origin": [
+      -0.5,
+      0.0,
+      -0.224999994039536
+    ],
+    "size": [
+      1.0,
+      0.800000011920929,
+      0.484999984502792
+    ]
+  },
+  "res://assets/furniture/furniture/PROP_FAN_01.glb": {
+    "origin": [
+      -0.200000002980232,
+      0.180000007152557,
+      -0.159999996423721
+    ],
+    "size": [
+      0.400000005960464,
+      0.494985580444336,
+      0.319999992847443
+    ]
+  },
+  "res://assets/furniture/furniture/PROP_FRIDGE_01.glb": {
+    "origin": [
+      -0.349999994039536,
+      0.0,
+      -0.340000003576279
+    ],
+    "size": [
+      0.699999988079071,
+      1.79999995231628,
+      0.715000033378601
+    ]
+  },
+  "res://assets/furniture/furniture/PROP_HOSPITAL_BED_01.glb": {
+    "origin": [
+      -0.524999976158142,
+      0.0,
+      -1.07500004768372
+    ],
+    "size": [
+      1.09500002861023,
+      1.54999995231628,
+      2.13000011444092
+    ]
+  },
+  "res://assets/furniture/furniture/PROP_KITCHEN_SINK_01.glb": {
+    "origin": [
+      -0.300000011920929,
+      0.790000021457672,
+      -0.310000002384186
+    ],
+    "size": [
+      0.600000023841858,
+      0.38999992609024,
+      0.620000004768372
+    ]
+  },
+  "res://assets/furniture/furniture/PROP_LAMP_01.glb": {
+    "origin": [
+      -0.159999996423721,
+      0.0,
+      -0.159999996423721
+    ],
+    "size": [
+      0.319999992847443,
+      1.69000005722046,
+      0.319999992847443
+    ]
+  },
+  "res://assets/furniture/furniture/PROP_LOUNGE_CHAIR_01.glb": {
+    "origin": [
+      -0.365000009536743,
+      0.0,
+      -0.362314939498901
+    ],
+    "size": [
+      0.730000019073486,
+      0.845001578330994,
+      0.702314972877502
+    ]
+  },
+  "res://assets/furniture/furniture/PROP_MATTRESS_01.glb": {
+    "origin": [
+      -0.699999988079071,
+      0.0199999995529652,
+      -1.0
+    ],
+    "size": [
+      1.39999997615814,
+      0.304999977350235,
+      2.0
+    ]
+  },
+  "res://assets/furniture/furniture/PROP_MED_CABINET_01.glb": {
+    "origin": [
+      -0.550000011920929,
+      0.0,
+      -0.224999994039536
+    ],
+    "size": [
+      1.10000002384186,
+      1.70000004768372,
+      0.474999994039536
+    ]
+  },
+  "res://assets/furniture/furniture/PROP_MICROWAVE_01.glb": {
+    "origin": [
+      -0.25,
+      0.0199999995529652,
+      -0.180000007152557
+    ],
+    "size": [
+      0.5,
+      0.299999982118607,
+      0.379999995231628
+    ]
+  },
+  "res://assets/furniture/furniture/PROP_MONITOR_01.glb": {
+    "origin": [
+      -0.270000010728836,
+      0.189999997615814,
+      -0.0700000002980232
+    ],
+    "size": [
+      0.540000021457672,
+      0.420000016689301,
+      0.140000000596046
+    ]
+  },
+  "res://assets/furniture/furniture/PROP_NIGHTSTAND_01.glb": {
+    "origin": [
+      -0.230000004172325,
+      0.0,
+      -0.209999993443489
+    ],
+    "size": [
+      0.46000000834465,
+      0.639999985694885,
+      0.435000002384186
+    ]
+  },
+  "res://assets/furniture/furniture/PROP_OFFICE_CHAIR_01.glb": {
+    "origin": [
+      -0.308879673480988,
+      0.0299999993294477,
+      -0.35165086388588
+    ],
+    "size": [
+      0.668879687786102,
+      1.07000005245209,
+      0.703301727771759
+    ]
+  },
+  "res://assets/furniture/furniture/PROP_OVEN_01.glb": {
+    "origin": [
+      -0.300000011920929,
+      0.0,
+      -0.28999999165535
+    ],
+    "size": [
+      0.600000023841858,
+      0.899999976158142,
+      0.644999980926514
+    ]
+  },
+  "res://assets/furniture/furniture/PROP_PAINTING_01.glb": {
+    "origin": [
+      -0.349999994039536,
+      -0.25,
+      -0.0199999995529652
+    ],
+    "size": [
+      0.699999988079071,
+      0.5,
+      0.0450100004673004
+    ]
+  },
+  "res://assets/furniture/furniture/PROP_PAPERS_01.glb": {
+    "origin": [
+      -0.204999998211861,
+      0.00300000002607703,
+      -0.194999992847443
+    ],
+    "size": [
+      0.482170820236206,
+      0.00999999977648258,
+      0.401344835758209
+    ]
+  },
+  "res://assets/furniture/furniture/PROP_PLANT_01.glb": {
+    "origin": [
+      -0.238656431436539,
+      0.0,
+      -0.257760047912598
+    ],
+    "size": [
+      0.494332641363144,
+      0.987510442733765,
+      0.515520095825195
+    ]
+  },
+  "res://assets/furniture/furniture/PROP_PLATE_01.glb": {
+    "origin": [
+      -0.129999995231628,
+      0.00100000004749745,
+      -0.126740634441376
+    ],
+    "size": [
+      0.259999990463257,
+      0.0219999998807907,
+      0.253481268882751
+    ]
+  },
+  "res://assets/furniture/furniture/PROP_RECEPTION_01.glb": {
+    "origin": [
+      -1.25,
+      0.0,
+      -0.425000011920929
+    ],
+    "size": [
+      2.5,
+      1.1599999666214,
+      0.850000023841858
+    ]
+  },
+  "res://assets/furniture/furniture/PROP_RUG_01.glb": {
+    "origin": [
+      -1.10000002384186,
+      0.0,
+      -0.800000011920929
+    ],
+    "size": [
+      2.20000004768372,
+      0.0240000002086163,
+      1.60000002384186
+    ]
+  },
+  "res://assets/furniture/furniture/PROP_SHELF_01.glb": {
+    "origin": [
+      -0.5,
+      0.0,
+      -0.150000005960464
+    ],
+    "size": [
+      1.0,
+      1.79999995231628,
+      0.300000011920929
+    ]
+  },
+  "res://assets/furniture/furniture/PROP_SHOWER_01.glb": {
+    "origin": [
+      -0.449999988079071,
+      0.0,
+      -0.449999988079071
+    ],
+    "size": [
+      0.899999976158142,
+      2.15000009536743,
+      0.899999976158142
+    ]
+  },
+  "res://assets/furniture/furniture/PROP_SINK_01.glb": {
+    "origin": [
+      -0.28999999165535,
+      0.0,
+      -0.230000004172325
+    ],
+    "size": [
+      0.579999983310699,
+      1.5,
+      0.46000000834465
+    ]
+  },
+  "res://assets/furniture/furniture/PROP_SOFA_01.glb": {
+    "origin": [
+      -1.02499997615814,
+      0.0,
+      -0.449999988079071
+    ],
+    "size": [
+      2.04999995231628,
+      0.900138437747955,
+      0.899999976158142
+    ]
+  },
+  "res://assets/furniture/furniture/PROP_SOFA_02.glb": {
+    "origin": [
+      -0.875,
+      0.0,
+      -0.409999996423721
+    ],
+    "size": [
+      1.75,
+      0.810000002384186,
+      0.819999992847443
+    ]
+  },
+  "res://assets/furniture/furniture/PROP_STORAGE_RACK_01.glb": {
+    "origin": [
+      -1.0,
+      0.0,
+      -0.455000013113022
+    ],
+    "size": [
+      2.0,
+      2.20000004768372,
+      0.910000026226044
+    ]
+  },
+  "res://assets/furniture/furniture/PROP_STOVE_01.glb": {
+    "origin": [
+      -0.310000002384186,
+      0.0,
+      -0.310000002384186
+    ],
+    "size": [
+      0.620000004768372,
+      0.959999978542328,
+      0.629999995231628
+    ]
+  },
+  "res://assets/furniture/furniture/PROP_TOILET_01.glb": {
+    "origin": [
+      -0.200000002980232,
+      0.0,
+      -0.330000013113022
+    ],
+    "size": [
+      0.400000005960464,
+      0.819999992847443,
+      0.850000023841858
+    ]
+  },
+  "res://assets/furniture/furniture/PROP_TV_01.glb": {
+    "origin": [
+      -0.600000023841858,
+      0.00999999977648258,
+      -0.129999995231628
+    ],
+    "size": [
+      1.20000004768372,
+      0.939999997615814,
+      0.259999990463257
+    ]
+  },
+  "res://assets/furniture/furniture/PROP_TV_STAND_01.glb": {
+    "origin": [
+      -0.75,
+      0.0,
+      -0.209999993443489
+    ],
+    "size": [
+      1.5,
+      0.5,
+      0.419999986886978
+    ]
+  },
+  "res://assets/furniture/furniture/PROP_WARDROBE_01.glb": {
+    "origin": [
+      -0.819999992847443,
+      0.0,
+      -0.310000002384186
+    ],
+    "size": [
+      1.63999998569489,
+      2.15000009536743,
+      0.654999971389771
+    ]
+  },
+  "res://assets/furniture/furniture/PROP_WASHER_01.glb": {
+    "origin": [
+      -0.300000011920929,
+      0.0,
+      -0.300000011920929
+    ],
+    "size": [
+      0.600000023841858,
+      0.860000014305115,
+      0.625
+    ]
+  },
+  "res://assets/furniture/furniture/PROP_WATER_COOLER_01.glb": {
+    "origin": [
+      -0.170000001788139,
+      0.0,
+      -0.170000001788139
+    ],
+    "size": [
+      0.340000003576279,
+      1.44000005722046,
+      0.370000004768372
+    ]
+  },
+  "res://assets/infrastructure/infrastructure/radio_tower_01.glb": {
+    "origin": [
+      -5.0,
+      0.0,
+      -5.0
+    ],
+    "size": [
+      14.5,
+      41.0,
+      10.0
+    ]
+  },
+  "res://assets/infrastructure/infrastructure/radio_tower_01_lod1.glb": {
+    "origin": [
+      -5.0,
+      0.0,
+      -5.0
+    ],
+    "size": [
+      14.5,
+      41.0,
+      10.0
+    ]
+  },
+  "res://assets/models/models/drone/drone.glb": {
+    "origin": [
+      -0.275000005960464,
+      -0.0945467799901962,
+      -0.178732797503471
+    ],
+    "size": [
+      0.550000011920929,
+      0.158234164118767,
+      0.386999994516373
+    ]
+  },
+  "res://assets/models/models/industrial/building-a.glb": {
+    "origin": [
+      -1.04106652736664,
+      0.0,
+      -0.620999991893768
+    ],
+    "size": [
+      2.08358812332153,
+      1.47000002861023,
+      1.24200010299683
+    ]
+  },
+  "res://assets/models/models/industrial/building-b.glb": {
+    "origin": [
+      -1.04106628894806,
+      -0.000000000000000424298337977025,
+      -0.638999938964844
+    ],
+    "size": [
+      2.08358812332153,
+      1.47000002861023,
+      1.26200008392334
+    ]
+  },
+  "res://assets/models/models/industrial/building-c.glb": {
+    "origin": [
+      -0.841793954372406,
+      -0.00000000000000227571304323452,
+      -0.91100001335144
+    ],
+    "size": [
+      1.87593483924866,
+      1.25,
+      2.10802125930786
+    ]
+  },
+  "res://assets/models/models/industrial/building-d.glb": {
+    "origin": [
+      -0.441793888807297,
+      -0.0000000000000000451194631754889,
+      -0.800000071525574
+    ],
+    "size": [
+      0.883587837219238,
+      1.41455221176147,
+      1.42000019550323
+    ]
+  },
+  "res://assets/models/models/industrial/building-e.glb": {
+    "origin": [
+      -0.841793894767761,
+      0.0,
+      -0.395999997854233
+    ],
+    "size": [
+      1.68358790874481,
+      1.64999997615814,
+      1.2900003194809
+    ]
+  },
+  "res://assets/models/models/industrial/building-f.glb": {
+    "origin": [
+      -1.34820628166199,
+      -0.000000000000000360955678934132,
+      -0.385999977588654
+    ],
+    "size": [
+      1.79000020027161,
+      1.92499995231628,
+      1.27999997138977
+    ]
+  },
+  "res://assets/models/models/industrial/building-g.glb": {
+    "origin": [
+      -0.839069128036499,
+      -0.00000000555104273658458,
+      -0.641793966293335
+    ],
+    "size": [
+      1.678138256073,
+      1.28000009059906,
+      1.28358817100525
+    ]
+  },
+  "res://assets/models/models/industrial/building-h.glb": {
+    "origin": [
+      -1.24179399013519,
+      -0.00000000000000411347066570653,
+      -0.376000046730042
+    ],
+    "size": [
+      1.32172572612762,
+      0.733541011810303,
+      1.31000006198883
+    ]
+  },
+  "res://assets/models/models/industrial/building-i.glb": {
+    "origin": [
+      -0.948206007480621,
+      0.000000000000000129938109891701,
+      -0.376000046730042
+    ],
+    "size": [
+      1.0281378030777,
+      0.733541011810303,
+      1.30000007152557
+    ]
+  },
+  "res://assets/models/models/industrial/building-j.glb": {
+    "origin": [
+      -0.948206067085266,
+      0.00000000000000012993813636148,
+      -0.375999987125397
+    ],
+    "size": [
+      1.02662181854248,
+      0.861145794391632,
+      1.29999995231628
+    ]
+  },
+  "res://assets/models/models/industrial/building-k.glb": {
+    "origin": [
+      -0.65142959356308,
+      0.0,
+      -0.463587880134583
+    ],
+    "size": [
+      1.30285918712616,
+      0.772741436958313,
+      0.913587927818298
+    ]
+  },
+  "res://assets/models/models/industrial/building-l.glb": {
+    "origin": [
+      -1.463587641716,
+      -0.0,
+      -0.711000084877014
+    ],
+    "size": [
+      2.08358764648438,
+      1.92499995231628,
+      1.87000012397766
+    ]
+  },
+  "res://assets/models/models/industrial/building-m.glb": {
+    "origin": [
+      -0.658137738704681,
+      0.0,
+      -0.850000023841858
+    ],
+    "size": [
+      1.31627547740936,
+      1.51900660991669,
+      1.70000004768372
+    ]
+  },
+  "res://assets/models/models/industrial/building-n.glb": {
+    "origin": [
+      -0.939999997615814,
+      -0.00000000685717083115378,
+      -0.150000095367432
+    ],
+    "size": [
+      0.976621806621552,
+      1.9045557975769,
+      1.42000007629395
+    ]
+  },
+  "res://assets/models/models/industrial/building-o.glb": {
+    "origin": [
+      -0.883587956428528,
+      0.0,
+      -0.0000000186264514923096
+    ],
+    "size": [
+      0.883588016033173,
+      0.917999982833862,
+      1.24000000953674
+    ]
+  },
+  "res://assets/models/models/industrial/building-p.glb": {
+    "origin": [
+      -0.841793894767761,
+      0.0,
+      -0.495999991893768
+    ],
+    "size": [
+      1.68358790874481,
+      0.714552164077759,
+      0.991999983787537
+    ]
+  },
+  "res://assets/models/models/industrial/building-q.glb": {
+    "origin": [
+      -1.29820597171783,
+      0.0,
+      -0.873891472816467
+    ],
+    "size": [
+      2.1399998664856,
+      0.879999995231628,
+      1.76989150047302
+    ]
+  },
+  "res://assets/models/models/industrial/building-r.glb": {
+    "origin": [
+      -1.24179399013519,
+      0.0,
+      -0.636000275611877
+    ],
+    "size": [
+      2.48358821868896,
+      1.39300000667572,
+      1.2720000743866
+    ]
+  },
+  "res://assets/models/models/industrial/building-s.glb": {
+    "origin": [
+      -1.07000005245209,
+      0.0,
+      -0.458137691020966
+    ],
+    "size": [
+      2.12000012397766,
+      0.836791038513184,
+      0.916275382041931
+    ]
+  },
+  "res://assets/models/models/industrial/building-t.glb": {
+    "origin": [
+      -0.860862851142883,
+      0.0,
+      -0.695000052452087
+    ],
+    "size": [
+      1.72172570228577,
+      1.01455211639404,
+      1.39000034332275
+    ]
+  },
+  "res://assets/models/models/industrial/chimney-basic.glb": {
+    "origin": [
+      -0.100000001490116,
+      0.0,
+      -0.100000001490116
+    ],
+    "size": [
+      0.200000002980232,
+      1.0,
+      0.200000002980232
+    ]
+  },
+  "res://assets/models/models/industrial/chimney-large.glb": {
+    "origin": [
+      -0.539999961853027,
+      0.0,
+      -0.539999961853027
+    ],
+    "size": [
+      1.07999992370605,
+      1.70000004768372,
+      1.07999992370605
+    ]
+  },
+  "res://assets/models/models/industrial/chimney-medium.glb": {
+    "origin": [
+      -0.224999994039536,
+      0.0,
+      -0.224999994039536
+    ],
+    "size": [
+      0.449999988079071,
+      1.92499995231628,
+      0.449999988079071
+    ]
+  },
+  "res://assets/models/models/industrial/chimney-small.glb": {
+    "origin": [
+      -0.150000005960464,
+      0.0,
+      -0.150000005960464
+    ],
+    "size": [
+      0.300000011920929,
+      0.75,
+      0.300000011920929
+    ]
+  },
+  "res://assets/models/models/industrial/detail-tank-large.glb": {
+    "origin": [
+      -0.754207968711853,
+      -0.000000000000000541433571340757,
+      -0.894207954406738
+    ],
+    "size": [
+      1.50841593742371,
+      0.961606025695801,
+      1.64841592311859
+    ]
+  },
+  "res://assets/models/models/industrial/detail-tank.glb": {
+    "origin": [
+      -0.424000233411789,
+      -0.00000000000000000281996644846806,
+      -0.257647633552551
+    ],
+    "size": [
+      0.848000407218933,
+      0.415295660495758,
+      0.515295684337616
+    ]
+  },
+  "res://assets/models/models/industrial/shipping-container-a.glb": {
+    "origin": [
+      -0.186300233006477,
+      0.000000000685730416893904,
+      -0.411300033330917
+    ],
+    "size": [
+      0.372600138187408,
+      0.348079979419708,
+      0.822600066661835
+    ]
+  },
+  "res://assets/models/models/industrial/shipping-container-b.glb": {
+    "origin": [
+      -0.186300188302994,
+      0.000000000685730416893904,
+      -0.411300033330917
+    ],
+    "size": [
+      0.372600138187408,
+      0.348079979419708,
+      0.822600066661835
+    ]
+  },
+  "res://assets/models/models/industrial/shipping-container-c.glb": {
+    "origin": [
+      -0.186300173401833,
+      0.000000000685730416893904,
+      -0.411300033330917
+    ],
+    "size": [
+      0.372600138187408,
+      0.348079979419708,
+      0.822600066661835
+    ]
+  },
+  "res://assets/models/models/industrial/solar-panel-landscape-group.glb": {
+    "origin": [
+      -0.756700217723846,
+      -0.000000146005916690228,
+      -0.447525262832642
+    ],
+    "size": [
+      1.51340079307556,
+      0.262360841035843,
+      0.89505010843277
+    ]
+  },
+  "res://assets/models/models/industrial/solar-panel-portrait-group.glb": {
+    "origin": [
+      -0.459100157022476,
+      -0.000000178813934326172,
+      -0.624286413192749
+    ],
+    "size": [
+      0.918200373649597,
+      0.409960627555847,
+      1.24857211112976
+    ]
+  },
+  "res://assets/models/models/industrial/water-tower.glb": {
+    "origin": [
+      -0.426107436418533,
+      -0.00000000000000000000000648319024,
+      -0.415899753570557
+    ],
+    "size": [
+      0.852215766906738,
+      2.1416654586792,
+      0.831799566745758
+    ]
+  },
+  "res://assets/models/models/industrial/windmill-low.glb": {
+    "origin": [
+      -0.315356761217117,
+      0.0,
+      -0.566668391227722
+    ],
+    "size": [
+      0.604687690734863,
+      1.79385328292847,
+      1.12686479091644
+    ]
+  },
+  "res://assets/models/models/industrial/windmill.glb": {
+    "origin": [
+      -0.315356731414795,
+      0.0,
+      -0.566668033599854
+    ],
+    "size": [
+      0.604687690734863,
+      2.31385326385498,
+      1.12686491012573
+    ]
+  },
+  "res://assets/models/models/nature/grass.glb": {
+    "origin": [
+      -0.198836594820023,
+      -0.0500000007450581,
+      -0.239338755607605
+    ],
+    "size": [
+      0.381074011325836,
+      0.254000008106232,
+      0.392182797193527
+    ]
+  },
+  "res://assets/models/models/nature/grass_large.glb": {
+    "origin": [
+      -0.199141770601273,
+      -0.0500000007450581,
+      -0.212095484137535
+    ],
+    "size": [
+      0.40899783372879,
+      0.254000008106232,
+      0.407888978719711
+    ]
+  },
+  "res://assets/models/models/nature/log.glb": {
+    "origin": [
+      -0.109243854880333,
+      -0.0500000007450581,
+      -0.354999989271164
+    ],
+    "size": [
+      0.233961015939713,
+      0.173205092549324,
+      0.709999978542328
+    ]
+  },
+  "res://assets/models/models/nature/mushroom_red.glb": {
+    "origin": [
+      -0.0860713273286819,
+      -0.0500000007450581,
+      -0.0954086408019066
+    ],
+    "size": [
+      0.173967212438583,
+      0.202800005674362,
+      0.200879991054535
+    ]
+  },
+  "res://assets/models/models/nature/plant_bush.glb": {
+    "origin": [
+      -0.197999998927116,
+      -0.0500000007450581,
+      -0.197999998927116
+    ],
+    "size": [
+      0.395999997854233,
+      0.244443580508232,
+      0.395999997854233
+    ]
+  },
+  "res://assets/models/models/nature/plant_bushLarge.glb": {
+    "origin": [
+      -0.187154993414879,
+      -0.0500000007450581,
+      -0.167843893170357
+    ],
+    "size": [
+      0.374309986829758,
+      0.242933019995689,
+      0.335687786340714
+    ]
+  },
+  "res://assets/models/models/nature/rock_largeA.glb": {
+    "origin": [
+      -0.392453342676163,
+      -0.0500000007450581,
+      -0.507730722427368
+    ],
+    "size": [
+      0.784906685352325,
+      0.259785979986191,
+      1.01546144485474
+    ]
+  },
+  "res://assets/models/models/nature/rock_largeB.glb": {
+    "origin": [
+      -0.383357554674149,
+      -0.0500000007450581,
+      -0.507730722427368
+    ],
+    "size": [
+      0.766715109348297,
+      0.43026402592659,
+      1.01546144485474
+    ]
+  },
+  "res://assets/models/models/nature/rock_largeC.glb": {
+    "origin": [
+      -0.532204926013947,
+      -0.0500000007450581,
+      -0.507831037044525
+    ],
+    "size": [
+      1.06440985202789,
+      0.321122020483017,
+      1.01566207408905
+    ]
+  },
+  "res://assets/models/models/nature/rock_smallA.glb": {
+    "origin": [
+      -0.180399999022484,
+      -0.0500000007450581,
+      -0.180399999022484
+    ],
+    "size": [
+      0.360799998044968,
+      0.19123400747776,
+      0.360799998044968
+    ]
+  },
+  "res://assets/models/models/nature/rock_smallB.glb": {
+    "origin": [
+      -0.180399999022484,
+      -0.0500000007450581,
+      -0.180399999022484
+    ],
+    "size": [
+      0.360799998044968,
+      0.176802009344101,
+      0.360799998044968
+    ]
+  },
+  "res://assets/models/models/nature/rock_tallA.glb": {
+    "origin": [
+      -0.491534441709518,
+      -0.0500000007450581,
+      -0.341605395078659
+    ],
+    "size": [
+      0.983068883419037,
+      0.995925903320313,
+      0.683210790157318
+    ]
+  },
+  "res://assets/models/models/nature/stump_round.glb": {
+    "origin": [
+      -0.160647675395012,
+      -0.0500000007450581,
+      -0.185499995946884
+    ],
+    "size": [
+      0.321295350790024,
+      0.206499993801117,
+      0.370999991893768
+    ]
+  },
+  "res://assets/models/models/nature/tree_cone.glb": {
+    "origin": [
+      -0.264831840991974,
+      -0.0500000007450581,
+      -0.264831840991974
+    ],
+    "size": [
+      0.529663681983948,
+      1.43033277988434,
+      0.529663681983948
+    ]
+  },
+  "res://assets/models/models/nature/tree_default.glb": {
+    "origin": [
+      -0.377500027418137,
+      -0.0500000007450581,
+      -0.326924502849579
+    ],
+    "size": [
+      0.755000054836273,
+      1.70788741111755,
+      0.653849005699158
+    ]
+  },
+  "res://assets/models/models/nature/tree_oak.glb": {
+    "origin": [
+      -0.320277065038681,
+      -0.0500000007450581,
+      -0.36982399225235
+    ],
+    "size": [
+      0.640554010868073,
+      1.22623991966248,
+      0.7396479845047
+    ]
+  },
+  "res://assets/models/models/nature/tree_pineRoundA.glb": {
+    "origin": [
+      -0.308509409427643,
+      -0.0500000007450581,
+      -0.356236010789871
+    ],
+    "size": [
+      0.617018818855286,
+      1.36643719673157,
+      0.712472021579742
+    ]
+  },
+  "res://assets/models/models/nature/tree_pineTallA.glb": {
+    "origin": [
+      -0.179179430007935,
+      -0.0500000007450581,
+      -0.193913504481316
+    ],
+    "size": [
+      0.38627290725708,
+      1.52960598468781,
+      0.391950011253357
+    ]
+  },
+  "res://assets/models/models/nature/tree_simple.glb": {
+    "origin": [
+      -0.177318677306175,
+      -0.0500000007450581,
+      -0.204749971628189
+    ],
+    "size": [
+      0.35463735461235,
+      1.51943683624268,
+      0.409499943256378
+    ]
+  },
+  "res://assets/models/models/nature/tree_small.glb": {
+    "origin": [
+      -0.177318677306175,
+      -0.0500000007450581,
+      -0.204749971628189
+    ],
+    "size": [
+      0.35463735461235,
+      1.11003744602203,
+      0.409499943256378
+    ]
+  },
+  "res://assets/models/models/nature/tree_tall.glb": {
+    "origin": [
+      -0.199791625142097,
+      -0.0500000007450581,
+      -0.230699509382248
+    ],
+    "size": [
+      0.399583250284195,
+      1.68771886825562,
+      0.461399018764496
+    ]
+  },
+  "res://assets/models/models/roads/construction-barrier.glb": {
+    "origin": [
+      -0.0677499994635582,
+      0.0,
+      -0.112499997019768
+    ],
+    "size": [
+      0.135499998927116,
+      0.129999995231628,
+      0.224999994039536
+    ]
+  },
+  "res://assets/models/models/roads/construction-cone.glb": {
+    "origin": [
+      -0.0375000014901161,
+      0.0,
+      -0.0375000014901161
+    ],
+    "size": [
+      0.0750000029802322,
+      0.09375,
+      0.0750000029802322
+    ]
+  },
+  "res://assets/models/models/roads/electricity-pole.glb": {
+    "origin": [
+      -0.297360002994537,
+      0.000000000000000451197510343421,
+      -0.107112497091293
+    ],
+    "size": [
+      0.579084992408752,
+      0.524999976158142,
+      0.214224994182587
+    ]
+  },
+  "res://assets/models/models/roads/electricity-wires.glb": {
+    "origin": [
+      -0.284950822591782,
+      0.437948644161224,
+      -0.091650202870369
+    ],
+    "size": [
+      0.505901634693146,
+      0.0646860599517822,
+      0.185000330209732
+    ]
+  },
+  "res://assets/models/models/roads/light-curved.glb": {
+    "origin": [
+      -0.025000000372529,
+      0.0,
+      -0.200000002980232
+    ],
+    "size": [
+      0.0500000007450581,
+      0.674999952316284,
+      0.225000008940697
+    ]
+  },
+  "res://assets/models/models/roads/light-square.glb": {
+    "origin": [
+      -0.025000000372529,
+      0.0,
+      -0.212500020861626
+    ],
+    "size": [
+      0.0500000007450581,
+      0.600000023841858,
+      0.23750002682209
+    ]
+  },
+  "res://assets/models/models/roads/road-bend.glb": {
+    "origin": [
+      -0.5,
+      0.0,
+      -0.5
+    ],
+    "size": [
+      1.0,
+      0.0199999995529652,
+      1.0
+    ]
+  },
+  "res://assets/models/models/roads/road-crossroad.glb": {
+    "origin": [
+      -0.5,
+      0.0,
+      -0.5
+    ],
+    "size": [
+      1.0,
+      0.0199999995529652,
+      1.0
+    ]
+  },
+  "res://assets/models/models/roads/road-curve.glb": {
+    "origin": [
+      -1.0,
+      0.0,
+      -1.0
+    ],
+    "size": [
+      2.0,
+      0.0199999995529652,
+      2.0
+    ]
+  },
+  "res://assets/models/models/roads/road-end.glb": {
+    "origin": [
+      -0.5,
+      0.0,
+      -0.5
+    ],
+    "size": [
+      1.0,
+      0.0199999995529652,
+      1.0
+    ]
+  },
+  "res://assets/models/models/roads/road-intersection.glb": {
+    "origin": [
+      -0.5,
+      0.0,
+      -0.5
+    ],
+    "size": [
+      1.0,
+      0.0199999995529652,
+      1.00000011920929
+    ]
+  },
+  "res://assets/models/models/roads/road-side.glb": {
+    "origin": [
+      -0.5,
+      -0.000000000000000265076843260865,
+      -0.809999942779541
+    ],
+    "size": [
+      1.0,
+      0.0199999995529652,
+      1.30999994277954
+    ]
+  },
+  "res://assets/models/models/roads/road-square.glb": {
+    "origin": [
+      -0.5,
+      0.0,
+      -0.5
+    ],
+    "size": [
+      1.0,
+      0.0199999995529652,
+      1.0
+    ]
+  },
+  "res://assets/models/models/roads/road-straight.glb": {
+    "origin": [
+      -0.5,
+      0.0,
+      -0.5
+    ],
+    "size": [
+      1.0,
+      0.0199999995529652,
+      1.0
+    ]
+  },
+  "res://assets/models/models/roads/tile-low.glb": {
+    "origin": [
+      -0.5,
+      0.0,
+      -0.5
+    ],
+    "size": [
+      1.0,
+      0.0199999995529652,
+      1.0
+    ]
+  },
+  "res://assets/models/models/roads/traffic-light.glb": {
+    "origin": [
+      -0.0725999996066093,
+      0.0000000000000000225581814512765,
+      -0.044999998062849
+    ],
+    "size": [
+      0.117599993944168,
+      0.514999985694885,
+      0.0899999961256981
+    ]
+  },
+  "res://assets/props/props/cargo_container_20ft_01.glb": {
+    "origin": [
+      -3.10400009155273,
+      0.0,
+      -1.24899995326996
+    ],
+    "size": [
+      6.20800018310547,
+      2.59100008010864,
+      2.49799990653992
+    ]
+  },
+  "res://assets/props/props/cargo_container_20ft_02.glb": {
+    "origin": [
+      -3.10400009155273,
+      0.0,
+      -1.24899995326996
+    ],
+    "size": [
+      6.20800018310547,
+      2.59100008010864,
+      2.49799990653992
+    ]
+  },
+  "res://assets/props/props/cargo_container_20ft_03.glb": {
+    "origin": [
+      -3.10400009155273,
+      0.0,
+      -1.24899995326996
+    ],
+    "size": [
+      6.20800018310547,
+      2.59100008010864,
+      2.49799990653992
+    ]
+  },
+  "res://assets/props/props/cargo_container_40ft_01.glb": {
+    "origin": [
+      -6.1710000038147,
+      0.0,
+      -1.24899995326996
+    ],
+    "size": [
+      12.3420000076294,
+      2.59100008010864,
+      2.49799990653992
+    ]
+  },
+  "res://assets/props/props/cargo_container_40ft_02.glb": {
+    "origin": [
+      -6.1710000038147,
+      0.0,
+      -1.24899995326996
+    ],
+    "size": [
+      12.3420000076294,
+      2.59100008010864,
+      2.49799990653992
+    ]
+  },
+  "res://assets/props/props/roadside_debris_01.glb": {
+    "origin": [
+      -1.41465961933136,
+      0.0,
+      -1.38737905025482
+    ],
+    "size": [
+      2.8293194770813,
+      0.610000014305115,
+      2.77475810050964
+    ]
+  },
+  "res://assets/props/props/roadside_debris_02.glb": {
+    "origin": [
+      -1.8731769323349,
+      0.0,
+      -1.17741560935974
+    ],
+    "size": [
+      3.7463538646698,
+      0.469021171331406,
+      2.35483121871948
+    ]
+  },
+  "res://assets/rocks/rocks/boulder_large_01.glb": {
+    "origin": [
+      -2.28621077537537,
+      0.0,
+      -1.75918471813202
+    ],
+    "size": [
+      4.57242155075073,
+      1.74572038650513,
+      3.51836943626404
+    ]
+  },
+  "res://assets/rocks/rocks/boulder_large_02.glb": {
+    "origin": [
+      -2.72178363800049,
+      0.0,
+      -2.12627410888672
+    ],
+    "size": [
+      5.44356727600098,
+      1.38142228126526,
+      4.25254821777344
+    ]
+  },
+  "res://assets/rocks/rocks/boulder_large_03.glb": {
+    "origin": [
+      -1.79833650588989,
+      0.0,
+      -1.56571066379547
+    ],
+    "size": [
+      3.59667301177979,
+      2.66127681732178,
+      3.13142132759094
+    ]
+  },
+  "res://assets/rocks/rocks/concrete_rubble_01.glb": {
+    "origin": [
+      -1.9049117565155,
+      0.0,
+      -1.70894229412079
+    ],
+    "size": [
+      3.80982351303101,
+      1.51590001583099,
+      3.41788458824158
+    ]
+  },
+  "res://assets/rocks/rocks/concrete_rubble_02.glb": {
+    "origin": [
+      -2.31247973442078,
+      0.0,
+      -1.40945637226105
+    ],
+    "size": [
+      4.62495946884155,
+      1.52881598472595,
+      2.81891274452209
+    ]
+  },
+  "res://assets/rocks/rocks/fallen_log_01.glb": {
+    "origin": [
+      -2.6264922618866,
+      0.0,
+      -0.548654615879059
+    ],
+    "size": [
+      5.25298452377319,
+      1.17323505878448,
+      1.09730923175812
+    ]
+  },
+  "res://assets/rocks/rocks/fallen_log_02.glb": {
+    "origin": [
+      -2.16701745986938,
+      0.0,
+      -0.756213247776031
+    ],
+    "size": [
+      4.33403491973877,
+      1.14029037952423,
+      1.51242649555206
+    ]
+  },
+  "res://assets/rocks/rocks/gravel_pile_01.glb": {
+    "origin": [
+      -2.17292904853821,
+      0.0,
+      -2.11318588256836
+    ],
+    "size": [
+      4.34585809707642,
+      1.4414336681366,
+      4.22637176513672
+    ]
+  },
+  "res://assets/rocks/rocks/gravel_pile_02.glb": {
+    "origin": [
+      -3.20907950401306,
+      0.0,
+      -1.40566539764404
+    ],
+    "size": [
+      6.41815900802612,
+      1.07372391223907,
+      2.81133079528809
+    ]
+  },
+  "res://assets/rocks/rocks/rock_cluster_01.glb": {
+    "origin": [
+      -2.30076837539673,
+      0.0,
+      -2.04976630210876
+    ],
+    "size": [
+      4.60153675079346,
+      0.906702637672424,
+      4.09953260421753
+    ]
+  },
+  "res://assets/rocks/rocks/rock_cluster_02.glb": {
+    "origin": [
+      -2.57127046585083,
+      0.0,
+      -1.7711945772171
+    ],
+    "size": [
+      5.14254093170166,
+      0.970324397087097,
+      3.5423891544342
+    ]
+  },
+  "res://assets/rocks/rocks/rock_small_01.glb": {
+    "origin": [
+      -0.547170698642731,
+      0.0,
+      -0.410342633724213
+    ],
+    "size": [
+      1.09434139728546,
+      0.346819311380386,
+      0.820685267448425
+    ]
+  },
+  "res://assets/rocks/rocks/rock_small_02.glb": {
+    "origin": [
+      -0.56472772359848,
+      0.0,
+      -0.435739368200302
+    ],
+    "size": [
+      1.12945544719696,
+      0.262576252222061,
+      0.871478796005249
+    ]
+  },
+  "res://assets/rocks/rocks/rock_small_03.glb": {
+    "origin": [
+      -0.410444557666779,
+      0.0,
+      -0.357708275318146
+    ],
+    "size": [
+      0.820889115333557,
+      0.463066548109055,
+      0.715416550636292
+    ]
+  },
+  "res://assets/survival/survival/SURV_BACKPACK_01.glb": {
+    "origin": [
+      -0.180000007152557,
+      0.0,
+      -0.159999996423721
+    ],
+    "size": [
+      0.360000014305115,
+      0.550000011920929,
+      0.329999983310699
+    ]
+  },
+  "res://assets/survival/survival/SURV_BANDAGE_01.glb": {
+    "origin": [
+      -0.0549999997019768,
+      0.0,
+      -0.0523081086575985
+    ],
+    "size": [
+      0.109999999403954,
+      0.10249999910593,
+      0.104616217315197
+    ]
+  },
+  "res://assets/survival/survival/SURV_BATTERY_01.glb": {
+    "origin": [
+      -0.0509999990463257,
+      0.0,
+      -0.0109999999403954
+    ],
+    "size": [
+      0.101999998092651,
+      0.0599999986588955,
+      0.0219999998807907
+    ]
+  },
+  "res://assets/survival/survival/SURV_CANNED_01.glb": {
+    "origin": [
+      -0.0430000014603138,
+      0.0,
+      -0.0408954285085201
+    ],
+    "size": [
+      0.0860000029206276,
+      0.119999997317791,
+      0.0817908570170403
+    ]
+  },
+  "res://assets/survival/survival/SURV_CRATE_01.glb": {
+    "origin": [
+      -0.41100001335144,
+      0.0,
+      -0.310000002384186
+    ],
+    "size": [
+      0.822000026702881,
+      0.639999985694885,
+      0.620000004768372
+    ]
+  },
+  "res://assets/survival/survival/SURV_FLASHLIGHT_01.glb": {
+    "origin": [
+      -0.0359999984502792,
+      -0.00423803459852934,
+      -0.0700000002980232
+    ],
+    "size": [
+      0.0719999969005585,
+      0.068476065993309,
+      0.185000002384186
+    ]
+  },
+  "res://assets/survival/survival/SURV_FOOD_PACKAGE_01.glb": {
+    "origin": [
+      -0.119999997317791,
+      0.0,
+      -0.0900000035762787
+    ],
+    "size": [
+      0.239999994635582,
+      0.119999997317791,
+      0.184500008821487
+    ]
+  },
+  "res://assets/survival/survival/SURV_FUEL_01.glb": {
+    "origin": [
+      -0.159999996423721,
+      0.0,
+      -0.119999997317791
+    ],
+    "size": [
+      0.319999992847443,
+      0.479999989271164,
+      0.259314388036728
+    ]
+  },
+  "res://assets/survival/survival/SURV_GENERATOR_01.glb": {
+    "origin": [
+      -0.620000004768372,
+      0.0,
+      -0.370000004768372
+    ],
+    "size": [
+      1.24000000953674,
+      1.5,
+      0.75
+    ]
+  },
+  "res://assets/survival/survival/SURV_KEYCARD_01.glb": {
+    "origin": [
+      -0.0430000014603138,
+      0.0,
+      -0.0270000007003546
+    ],
+    "size": [
+      0.0860000029206276,
+      0.00600000005215406,
+      0.0540000014007092
+    ]
+  },
+  "res://assets/survival/survival/SURV_LOCKER_01.glb": {
+    "origin": [
+      -0.449999988079071,
+      0.0,
+      -0.239999994635582
+    ],
+    "size": [
+      0.899999976158142,
+      1.89999997615814,
+      0.524999976158142
+    ]
+  },
+  "res://assets/survival/survival/SURV_MEDKIT_01.glb": {
+    "origin": [
+      -0.180000007152557,
+      0.0,
+      -0.129999995231628
+    ],
+    "size": [
+      0.360000014305115,
+      0.209999993443489,
+      0.264499992132187
+    ]
+  },
+  "res://assets/survival/survival/SURV_RADIO_01.glb": {
+    "origin": [
+      -0.170000001788139,
+      0.0,
+      -0.0799999982118607
+    ],
+    "size": [
+      0.340000003576279,
+      0.399999976158142,
+      0.170000001788139
+    ]
+  },
+  "res://assets/survival/survival/SURV_REPAIRKIT_01.glb": {
+    "origin": [
+      -0.209999993443489,
+      0.0,
+      -0.150000005960464
+    ],
+    "size": [
+      0.419999986886978,
+      0.219999998807907,
+      0.300000011920929
+    ]
+  },
+  "res://assets/survival/survival/SURV_SUPPLY_CABINET_01.glb": {
+    "origin": [
+      -0.5,
+      0.0,
+      -0.219999998807907
+    ],
+    "size": [
+      1.0,
+      1.60000002384186,
+      0.495000004768372
+    ]
+  },
+  "res://assets/survival/survival/SURV_TERMINAL_01.glb": {
+    "origin": [
+      -0.330000013113022,
+      0.0,
+      -0.280000001192093
+    ],
+    "size": [
+      0.660000026226044,
+      1.31090021133423,
+      0.529999971389771
+    ]
+  },
+  "res://assets/survival/survival/SURV_WATER_01.glb": {
+    "origin": [
+      -0.0500000007450581,
+      0.0,
+      -0.0475528240203857
+    ],
+    "size": [
+      0.100000001490116,
+      0.294999986886978,
+      0.0951056480407715
+    ]
+  },
+  "res://assets/trees/trees/broadleaf_tree_01.glb": {
+    "origin": [
+      -4.90359449386597,
+      0.0,
+      -4.19961595535278
+    ],
+    "size": [
+      9.94068908691406,
+      12.5551624298096,
+      8.77116966247559
+    ]
+  },
+  "res://assets/trees/trees/broadleaf_tree_01_lod1.glb": {
+    "origin": [
+      -4.62202835083008,
+      0.0,
+      -2.95230627059937
+    ],
+    "size": [
+      9.06189727783203,
+      12.5551624298096,
+      5.67591428756714
+    ]
+  },
+  "res://assets/trees/trees/broadleaf_tree_02.glb": {
+    "origin": [
+      -7.69374990463257,
+      0.0,
+      -7.83837747573853
+    ],
+    "size": [
+      15.7820739746094,
+      9.07463073730469,
+      15.1805057525635
+    ]
+  },
+  "res://assets/trees/trees/broadleaf_tree_02_lod1.glb": {
+    "origin": [
+      -7.04780578613281,
+      0.0,
+      -7.11851835250854
+    ],
+    "size": [
+      13.810001373291,
+      9.07463073730469,
+      11.3983268737793
+    ]
+  },
+  "res://assets/trees/trees/broadleaf_tree_03.glb": {
+    "origin": [
+      -2.95644927024841,
+      0.0,
+      -2.36768388748169
+    ],
+    "size": [
+      5.76141262054443,
+      15.775972366333,
+      5.16417503356934
+    ]
+  },
+  "res://assets/trees/trees/broadleaf_tree_03_lod1.glb": {
+    "origin": [
+      -2.42030310630798,
+      0.0,
+      -2.12951707839966
+    ],
+    "size": [
+      4.67403793334961,
+      15.681300163269,
+      4.60554599761963
+    ]
+  },
+  "res://assets/trees/trees/bushy_tree_short_01.glb": {
+    "origin": [
+      -3.34775400161743,
+      0.0,
+      -3.78006744384766
+    ],
+    "size": [
+      7.11837196350098,
+      4.62515926361084,
+      7.42866611480713
+    ]
+  },
+  "res://assets/trees/trees/bushy_tree_short_01_lod1.glb": {
+    "origin": [
+      -3.5113263130188,
+      0.0,
+      -2.4162905216217
+    ],
+    "size": [
+      6.94656181335449,
+      4.44829940795898,
+      5.84437847137451
+    ]
+  },
+  "res://assets/trees/trees/bushy_tree_short_02.glb": {
+    "origin": [
+      -3.43982458114624,
+      0.0,
+      -2.60278820991516
+    ],
+    "size": [
+      6.92648887634277,
+      4.10921430587769,
+      6.15485763549805
+    ]
+  },
+  "res://assets/trees/trees/bushy_tree_short_02_lod1.glb": {
+    "origin": [
+      -3.36879062652588,
+      0.0,
+      -2.38836455345154
+    ],
+    "size": [
+      5.94254016876221,
+      4.10921430587769,
+      4.40248680114746
+    ]
+  },
+  "res://assets/trees/trees/dead_tree_01.glb": {
+    "origin": [
+      -2.0168309211731,
+      0.0,
+      -0.823873043060303
+    ],
+    "size": [
+      3.93404769897461,
+      10.0027275085449,
+      1.74933278560638
+    ]
+  },
+  "res://assets/trees/trees/dead_tree_01_lod1.glb": {
+    "origin": [
+      -2.0168309211731,
+      0.0,
+      -0.380422592163086
+    ],
+    "size": [
+      3.93404769897461,
+      10.0027856826782,
+      0.809528350830078
+    ]
+  },
+  "res://assets/trees/trees/dead_tree_02.glb": {
+    "origin": [
+      -0.827920794487,
+      0.0,
+      -0.536210358142853
+    ],
+    "size": [
+      1.76021885871887,
+      5.21999979019165,
+      1.07242071628571
+    ]
+  },
+  "res://assets/trees/trees/dead_tree_02_lod1.glb": {
+    "origin": [
+      -0.827920794487,
+      0.0,
+      -0.536210358142853
+    ],
+    "size": [
+      1.76021885871887,
+      5.21999979019165,
+      1.07242071628571
+    ]
+  },
+  "res://assets/trees/trees/dead_tree_03.glb": {
+    "origin": [
+      -1.49837863445282,
+      0.0,
+      -1.6182826757431
+    ],
+    "size": [
+      5.82013082504272,
+      6.78258466720581,
+      3.33409404754639
+    ]
+  },
+  "res://assets/trees/trees/dead_tree_03_lod1.glb": {
+    "origin": [
+      -1.69595336914063,
+      0.0,
+      -1.6182826757431
+    ],
+    "size": [
+      6.01770544052124,
+      6.78258466720581,
+      3.33409404754639
+    ]
+  },
+  "res://assets/trees/trees/dry_tree_sparse_01.glb": {
+    "origin": [
+      -4.48219394683838,
+      0.0,
+      -4.37075138092041
+    ],
+    "size": [
+      8.87046241760254,
+      7.48396492004395,
+      8.60033988952637
+    ]
+  },
+  "res://assets/trees/trees/dry_tree_sparse_01_lod1.glb": {
+    "origin": [
+      -4.42856121063232,
+      0.0,
+      -4.21910333633423
+    ],
+    "size": [
+      8.52964973449707,
+      7.27827167510986,
+      6.84041929244995
+    ]
+  },
+  "res://assets/trees/trees/dry_tree_sparse_02.glb": {
+    "origin": [
+      -2.18575763702393,
+      0.0,
+      -1.39538609981537
+    ],
+    "size": [
+      5.90447044372559,
+      6.64111804962158,
+      2.61340689659119
+    ]
+  },
+  "res://assets/trees/trees/dry_tree_sparse_02_lod1.glb": {
+    "origin": [
+      -2.18575763702393,
+      0.0,
+      -1.39538609981537
+    ],
+    "size": [
+      5.90447044372559,
+      6.32679796218872,
+      2.61340689659119
+    ]
+  },
+  "res://assets/trees/trees/forest_tree_dense_01.glb": {
+    "origin": [
+      -1.9987508058548,
+      0.0,
+      -2.02695083618164
+    ],
+    "size": [
+      4.0955638885498,
+      14.1999998092651,
+      4.00337028503418
+    ]
+  },
+  "res://assets/trees/trees/forest_tree_dense_01_lod1.glb": {
+    "origin": [
+      -1.84631633758545,
+      0.0,
+      -2.21178817749023
+    ],
+    "size": [
+      3.94312953948975,
+      15.2000007629395,
+      4.03312110900879
+    ]
+  },
+  "res://assets/trees/trees/forest_tree_dense_02.glb": {
+    "origin": [
+      -2.73802900314331,
+      0.0,
+      -2.33073854446411
+    ],
+    "size": [
+      5.15159797668457,
+      17.977388381958,
+      4.75775098800659
+    ]
+  },
+  "res://assets/trees/trees/forest_tree_dense_02_lod1.glb": {
+    "origin": [
+      -2.61456203460693,
+      0.0,
+      -2.30851864814758
+    ],
+    "size": [
+      5.04261589050293,
+      16.9986114501953,
+      4.84601593017578
+    ]
+  },
+  "res://assets/trees/trees/forest_tree_dense_03.glb": {
+    "origin": [
+      -1.74653136730194,
+      0.0,
+      -1.70524740219116
+    ],
+    "size": [
+      3.5299596786499,
+      14.6090650558472,
+      3.40500736236572
+    ]
+  },
+  "res://assets/trees/trees/forest_tree_dense_03_lod1.glb": {
+    "origin": [
+      -1.60628712177277,
+      0.0,
+      -1.44263255596161
+    ],
+    "size": [
+      3.27929067611694,
+      14.4916915893555,
+      3.15477705001831
+    ]
+  },
+  "res://assets/trees/trees/landmark_tree_01.glb": {
+    "origin": [
+      -11.1978673934937,
+      0.0,
+      -11.2403240203857
+    ],
+    "size": [
+      22.4748115539551,
+      24.0886917114258,
+      22.1044769287109
+    ]
+  },
+  "res://assets/trees/trees/landmark_tree_01_lod1.glb": {
+    "origin": [
+      -10.8590593338013,
+      0.0,
+      -10.1891651153564
+    ],
+    "size": [
+      21.1027050018311,
+      23.4284839630127,
+      19.6944847106934
+    ]
+  },
+  "res://assets/trees/trees/landmark_tree_02.glb": {
+    "origin": [
+      -9.95405864715576,
+      0.0,
+      -8.21143913269043
+    ],
+    "size": [
+      19.7902412414551,
+      28.0022811889648,
+      16.514009475708
+    ]
+  },
+  "res://assets/trees/trees/landmark_tree_02_lod1.glb": {
+    "origin": [
+      -9.13105010986328,
+      0.0,
+      -8.12046241760254
+    ],
+    "size": [
+      17.8950309753418,
+      28.0022792816162,
+      12.409481048584
+    ]
+  },
+  "res://assets/trees/trees/pine_tree_tall_01.glb": {
+    "origin": [
+      -2.35483431816101,
+      0.0,
+      -2.16658568382263
+    ],
+    "size": [
+      4.92399978637695,
+      16.2000007629395,
+      4.73814344406128
+    ]
+  },
+  "res://assets/trees/trees/pine_tree_tall_01_lod1.glb": {
+    "origin": [
+      -2.45124053955078,
+      0.0,
+      -1.94511365890503
+    ],
+    "size": [
+      4.68442916870117,
+      17.7999992370605,
+      4.26611614227295
+    ]
+  },
+  "res://assets/trees/trees/pine_tree_tall_02.glb": {
+    "origin": [
+      -3.80765914916992,
+      0.0,
+      -3.70182466506958
+    ],
+    "size": [
+      7.41973924636841,
+      20.7999992370605,
+      7.67868041992188
+    ]
+  },
+  "res://assets/trees/trees/pine_tree_tall_02_lod1.glb": {
+    "origin": [
+      -3.50056910514832,
+      0.0,
+      -3.12250256538391
+    ],
+    "size": [
+      7.40251588821411,
+      22.6000003814697,
+      6.10331916809082
+    ]
+  },
+  "res://assets/trees/trees/pine_tree_tall_03.glb": {
+    "origin": [
+      -2.99185585975647,
+      0.0,
+      -2.81872773170471
+    ],
+    "size": [
+      5.75757932662964,
+      13.3999996185303,
+      5.34713363647461
+    ]
+  },
+  "res://assets/trees/trees/pine_tree_tall_03_lod1.glb": {
+    "origin": [
+      -1.64938569068909,
+      0.0,
+      -2.37132906913757
+    ],
+    "size": [
+      4.2002010345459,
+      13.3999996185303,
+      4.80555057525635
+    ]
+  },
+  "res://assets/trees/trees/roadside_tree_small_01.glb": {
+    "origin": [
+      -1.05156183242798,
+      0.0,
+      -0.938284456729889
+    ],
+    "size": [
+      2.1637487411499,
+      5.61322498321533,
+      2.01753211021423
+    ]
+  },
+  "res://assets/trees/trees/roadside_tree_small_01_lod1.glb": {
+    "origin": [
+      -0.893938064575195,
+      0.0,
+      -0.919837057590485
+    ],
+    "size": [
+      1.92374169826508,
+      5.61322498321533,
+      2.00460171699524
+    ]
+  },
+  "res://assets/trees/trees/roadside_tree_small_02.glb": {
+    "origin": [
+      -1.9319314956665,
+      0.0,
+      -1.57879185676575
+    ],
+    "size": [
+      3.59465479850769,
+      5.07150411605835,
+      3.12494897842407
+    ]
+  },
+  "res://assets/trees/trees/roadside_tree_small_02_lod1.glb": {
+    "origin": [
+      -1.52267169952393,
+      0.0,
+      -1.67441952228546
+    ],
+    "size": [
+      3.13324618339539,
+      5.07150411605835,
+      3.23184204101563
+    ]
+  },
+  "res://assets/vegetation/vegetation/bush_small_01.glb": {
+    "origin": [
+      -1.05791783332825,
+      0.0,
+      -1.10830998420715
+    ],
+    "size": [
+      2.11583566665649,
+      1.15897917747498,
+      2.21661996841431
+    ]
+  },
+  "res://assets/vegetation/vegetation/bush_small_02.glb": {
+    "origin": [
+      -1.5587842464447,
+      0.0,
+      -1.34648418426514
+    ],
+    "size": [
+      3.1175684928894,
+      1.07195544242859,
+      2.69296836853027
+    ]
+  },
+  "res://assets/vegetation/vegetation/fallen_branches_01.glb": {
+    "origin": [
+      -1.30598878860474,
+      0.0,
+      -0.8658087849617
+    ],
+    "size": [
+      2.61197757720947,
+      0.248673647642136,
+      1.7316175699234
+    ]
+  },
+  "res://assets/vegetation/vegetation/fallen_branches_02.glb": {
+    "origin": [
+      -1.85928988456726,
+      0.0,
+      -0.864261984825134
+    ],
+    "size": [
+      3.71857976913452,
+      0.277188539505005,
+      1.72852396965027
+    ]
+  },
+  "res://assets/vegetation/vegetation/fern_cluster_01.glb": {
+    "origin": [
+      -0.949254333972931,
+      0.0,
+      -0.931131184101105
+    ],
+    "size": [
+      1.89850866794586,
+      0.310702502727509,
+      1.86226236820221
+    ]
+  },
+  "res://assets/vegetation/vegetation/fern_cluster_02.glb": {
+    "origin": [
+      -1.10635304450989,
+      0.0,
+      -1.08564352989197
+    ],
+    "size": [
+      2.21270608901978,
+      1.45468807220459,
+      2.17128705978394
+    ]
+  },
+  "res://assets/vegetation/vegetation/grass_dry_clump_01.glb": {
+    "origin": [
+      -0.765474498271942,
+      0.0,
+      -0.623238265514374
+    ],
+    "size": [
+      1.53094899654388,
+      0.735655665397644,
+      1.24647653102875
+    ]
+  },
+  "res://assets/vegetation/vegetation/grass_dry_clump_02.glb": {
+    "origin": [
+      -0.776331305503845,
+      0.0,
+      -0.735992074012756
+    ],
+    "size": [
+      1.55266261100769,
+      1.24777901172638,
+      1.47198414802551
+    ]
+  },
+  "res://assets/vegetation/vegetation/grass_dry_clump_03.glb": {
+    "origin": [
+      -1.0129189491272,
+      0.0,
+      -1.04915797710419
+    ],
+    "size": [
+      2.02583789825439,
+      0.84561675786972,
+      2.09831595420837
+    ]
+  },
+  "res://assets/vegetation/vegetation/shrub_dense_01.glb": {
+    "origin": [
+      -1.5914603471756,
+      0.0,
+      -1.57258403301239
+    ],
+    "size": [
+      3.18292093276978,
+      1.80735635757446,
+      3.1451678276062
+    ]
+  },
+  "res://assets/vegetation/vegetation/shrub_dense_02.glb": {
+    "origin": [
+      -2.0493266582489,
+      0.0,
+      -0.758567094802856
+    ],
+    "size": [
+      4.09865283966064,
+      1.3296332359314,
+      1.51713418960571
+    ]
+  },
+  "res://assets/vegetation/vegetation/small_plants_01.glb": {
+    "origin": [
+      -0.623345851898193,
+      0.0,
+      -0.511480987071991
+    ],
+    "size": [
+      1.24669170379639,
+      0.659065663814545,
+      1.02296197414398
+    ]
+  },
+  "res://assets/vegetation/vegetation/small_plants_02.glb": {
+    "origin": [
+      -0.71354216337204,
+      0.0,
+      -0.575909554958344
+    ],
+    "size": [
+      1.42708432674408,
+      0.901109337806702,
+      1.15181910991669
+    ]
+  },
+  "res://assets/vegetation/vegetation/undergrowth_forest_01.glb": {
+    "origin": [
+      -1.68403077125549,
+      0.0,
+      -1.41004681587219
+    ],
+    "size": [
+      3.36806154251099,
+      0.455092042684555,
+      2.82009363174438
+    ]
+  },
+  "res://assets/vegetation/vegetation/undergrowth_forest_02.glb": {
+    "origin": [
+      -1.43355667591095,
+      0.0,
+      -1.33360755443573
+    ],
+    "size": [
+      2.8671133518219,
+      0.859032094478607,
+      2.66721510887146
+    ]
+  }
+}

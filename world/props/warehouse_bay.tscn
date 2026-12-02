@@ -1,0 +1,23 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://world/props/industrial_hall.gd" id="1_hall"]
+
+[node name="WarehouseBay" type="Node3D"]
+script = ExtResource("1_hall")
+hall_width = 20.0
+hall_depth = 16.0
+hall_height = 6.0
+hall_group = &"warehouse_bay"
+sign_text = "WAREHOUSE BAY 3"
+open_prompt = "OPEN BAY 3"
+locked_prompt = "SEALED — DISTRICT POWER REQUIRED"
+open_message = "BAY 3 UNLOCKED"
+closed_message = "BAY 3 SEALED"
+terminal_id = "warehouse_bay_terminal"
+log_title = "BAY 3 MANIFEST"
+log_body = "OUTBOUND — BAY 3, sealed 02:31.
+
+Eleven pallets of cable, four crates of relay coils, one sealed drum. Destination: the tower transmitter. Never loaded.
+
+The tower gate answers to the same district feed. Close the loop and the mast will take a diagnostic ping. Somebody has to be listening."
+log_flag = "warehouse_bay_log"

@@ -1,0 +1,105 @@
+{
+  "id": "DS_Infected_Brute",
+  "size": [
+    1024,
+    512
+  ],
+  "layout": "4x2 cells: skin, hair, eye, jacket, trousers, leather, canvas, metal",
+  "regions": {
+    "skin": [
+      0,
+      0.5,
+      0.25,
+      0.5
+    ],
+    "hair": [
+      0.25,
+      0.5,
+      0.25,
+      0.5
+    ],
+    "eye": [
+      0.5,
+      0.5,
+      0.25,
+      0.5
+    ],
+    "jacket": [
+      0.75,
+      0.5,
+      0.25,
+      0.5
+    ],
+    "trousers": [
+      0,
+      0,
+      0.25,
+      0.5
+    ],
+    "leather": [
+      0.25,
+      0,
+      0.25,
+      0.5
+    ],
+    "canvas": [
+      0.5,
+      0,
+      0.25,
+      0.5
+    ],
+    "metal": [
+      0.75,
+      0,
+      0.25,
+      0.5
+    ]
+  },
+  "averageColor": {
+    "skin": [
+      107,
+      110,
+      93
+    ],
+    "hair": [
+      40,
+      38,
+      34
+    ],
+    "eye": [
+      209,
+      202,
+      194
+    ],
+    "jacket": [
+      54,
+      51,
+      44
+    ],
+    "trousers": [
+      45,
+      45,
+      42
+    ],
+    "leather": [
+      54,
+      45,
+      37
+    ],
+    "canvas": [
+      67,
+      64,
+      54
+    ],
+    "metal": [
+      86,
+      86,
+      84
+    ]
+  },
+  "files": {
+    "basecolor": "DS_Infected_Brute_BaseColor.png",
+    "normal": "DS_Infected_Brute_Normal.png",
+    "orm": "DS_Infected_Brute_ORM.png"
+  }
+}

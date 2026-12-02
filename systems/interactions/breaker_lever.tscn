@@ -1,0 +1,60 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="Script" path="res://systems/interactions/breaker_lever.gd" id="1_lever"]
+
+[sub_resource type="BoxShape3D" id="shape_lever"]
+size = Vector3(0.32, 0.46, 0.2)
+
+[sub_resource type="StandardMaterial3D" id="mat_plate"]
+albedo_color = Color(0.12, 0.13, 0.13, 1)
+metallic = 0.6
+roughness = 0.5
+
+[sub_resource type="StandardMaterial3D" id="mat_handle"]
+albedo_color = Color(0.58, 0.24, 0.18, 1)
+metallic = 0.25
+roughness = 0.55
+
+[sub_resource type="BoxMesh" id="mesh_plate"]
+material = SubResource("mat_plate")
+size = Vector3(0.16, 0.3, 0.03)
+
+[sub_resource type="BoxMesh" id="mesh_handle"]
+material = SubResource("mat_handle")
+size = Vector3(0.05, 0.18, 0.05)
+
+[sub_resource type="BoxMesh" id="mesh_knob"]
+material = SubResource("mat_handle")
+size = Vector3(0.09, 0.06, 0.09)
+
+[node name="BreakerLever" type="Area3D"]
+collision_layer = 8
+collision_mask = 0
+monitoring = false
+script = ExtResource("1_lever")
+
+[node name="Shape" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2, 0.04)
+shape = SubResource("shape_lever")
+
+[node name="Plate" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.15, 0.015)
+mesh = SubResource("mesh_plate")
+
+[node name="Pivot" type="Node3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.14, 0.03)
+
+[node name="Handle" type="MeshInstance3D" parent="Pivot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.09, 0)
+mesh = SubResource("mesh_handle")
+
+[node name="Knob" type="MeshInstance3D" parent="Pivot"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.19, 0)
+mesh = SubResource("mesh_knob")
+
+[node name="Label" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.44, 0.02)
+modulate = Color(0.78, 0.84, 0.82, 1)
+pixel_size = 0.0016
+text = "1"
+font_size = 48

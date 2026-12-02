@@ -1,0 +1,23 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://world/props/industrial_hall.gd" id="1_hall"]
+
+[node name="FieldClinic" type="Node3D"]
+script = ExtResource("1_hall")
+hall_width = 20.0
+hall_depth = 14.0
+hall_height = 4.6
+light_energy = 2.2
+hall_group = &"clinic"
+required_flag = &""
+sign_text = "FIELD CLINIC"
+open_prompt = "OPEN CLINIC"
+locked_prompt = "SEALED â€” DISTRICT POWER REQUIRED"
+open_message = "CLINIC OPEN"
+closed_message = "CLINIC SEALED"
+terminal_id = "clinic_terminal"
+log_title = "TRIAGE BOARD"
+log_body = "Two rows of beds and one working autoclave. The pharmacy shelf behind the partition still has sealed bottles, which is more than the ward ever had.
+
+Whoever ran this place kept the lights on until the feeder tripped. The board still lists four names as TRANSFERRED, in the same handwriting as the transfer order pinned above it. Nobody signed the order out."
+log_flag = "clinic_log"
